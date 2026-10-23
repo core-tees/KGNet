@@ -1,0 +1,43 @@
+{
+  "box": "tight",
+  "accurate": {
+    "spec": {
+      "box": "tight",
+      "q": 16,
+      "K": 5,
+      "enrichment": true
+    },
+    "case_id": "tight_q16_K5_e1",
+    "E_tune": 0.0019452713736928175,
+    "selection_cost_s": 331.58102450000297,
+    "corrector_median_tune": 0.00568790802747423,
+    "corrector_p95_tune": 0.024188823825904274
+  },
+  "cheap": {
+    "spec": {
+      "box": "tight",
+      "q": 8,
+      "K": 5,
+      "enrichment": false
+    },
+    "case_id": "tight_q8_K5_e0",
+    "E_tune": 0.014360428833508155,
+    "selection_cost_s": 32.21814279999671,
+    "corrector_median_tune": 0.023993561403561833,
+    "corrector_p95_tune": 0.06504801251514399
+  },
+  "E_star": 0.0019452713736928175,
+  "gate_decision": "PASS",
+  "complete_sweep_rows": 60,
+  "failed_configurations": 0,
+  "cost_definition": "fit_s + plan_s; no test-load error or timing used in selection",
+  "E4_started": false,
+  "E4_requires_new_user_decision": true,
+  "box_bounds": [
+    -0.8078166040621453,
+    0.949999999413984,
+    -0.9130541724497503,
+    0.9130541724497504
+  ],
+  "box_coordinate_order": "xmin,xmax,ymin,ymax"
+}

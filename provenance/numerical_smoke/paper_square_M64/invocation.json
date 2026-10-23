@@ -1,0 +1,28 @@
+{
+  "args": {
+    "command": "run",
+    "case": "grid",
+    "domain": "square",
+    "q": null,
+    "K": null,
+    "M": 64,
+    "grids": null,
+    "grid3d": null,
+    "count": 50,
+    "Ns": null,
+    "eta": null,
+    "mode": "both",
+    "method": "Geo-FNO",
+    "field": "H1",
+    "role": "accurate",
+    "seed": null,
+    "output": "outputs\\paper_square_M64",
+    "refit": false,
+    "allow_training": false,
+    "all": false,
+    "save_fields": false
+  },
+  "recorded_utc": "2026-10-23T01:25:29.751392+00:00",
+  "fresh_computation": true,
+  "accepted_inputs_modified": false
+}

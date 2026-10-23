@@ -1,0 +1,9 @@
+{
+  "python": "3.13.3 (tags/v3.13.3:6280bb5, Apr  8 2025, 14:47:33) [MSC v.1943 64 bit (AMD64)]",
+  "numpy": "2.3.3",
+  "torch": "2.8.0+cu126",
+  "gpu": "NVIDIA GeForce RTX 3070 Laptop GPU",
+  "dtype": "float64",
+  "tf32": false,
+  "cpu_threads": 8
+}

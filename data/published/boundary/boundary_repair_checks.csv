@@ -1,0 +1,12 @@
+check,value,status
+Nonpolynomial boundary reference 4096 vs 8192,6.110001096702601e-17,pass
+Polynomial reproduced using boundary values only,7.048080331918093e-17,pass
+Analytic source derivative vs safe central differences q=4,3.24079709356827e-07,pass
+"Analytic image derivative independent check q=4, Nb=128",5.42029958454342e-14,pass
+"Analytic image derivative independent check q=4, Nb=512",2.73925963306239e-14,pass
+Analytic source derivative vs safe central differences q=16,5.040978524744782e-06,pass
+"Analytic image derivative independent check q=16, Nb=128",5.173563530363553e-12,pass
+"Analytic image derivative independent check q=16, Nb=512",2.354889400782718e-12,pass
+Frozen model bytes unchanged q=4,632f664d45c9fb4c118363499a3bf41fa082d9ee43745f07eea25986ad9c352f,pass
+Frozen model bytes unchanged q=16,433004ba4c42922500255cdd03937c1a35a321cb528f9f33007489415a74c184,pass
+Historical failed diagnostic unchanged,6057c21c773a2264f94b98d6c43b99626511805d459849b4368ff092f3a8b54d,pass

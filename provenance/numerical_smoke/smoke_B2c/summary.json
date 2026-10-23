@@ -1,0 +1,10 @@
+{
+  "method": "B2c",
+  "M": 32,
+  "evaluation_grid_M": 128,
+  "sources": 2,
+  "median": 4.8404167320156665e-05,
+  "p95": 5.489936574266897e-05,
+  "factorization": "Shortley-Weller, reused COLAMD sparse LU (not AMG)",
+  "formal_timing": false
+}

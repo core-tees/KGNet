@@ -1,0 +1,7 @@
+# Preserve deposited byte hashes across Windows/Linux checkouts.
+* -text
+*.pt binary
+*.npz binary
+*.npy binary
+# Large optional neural checkpoints belong in a Release or data archive, not Git.
+

@@ -1,0 +1,221 @@
+{
+  "passed": true,
+  "records": [
+    {
+      "stage": "E1a",
+      "domain": "circle",
+      "q": 16,
+      "K": 3,
+      "samples": 1000,
+      "passed": true
+    },
+    {
+      "stage": "E1a",
+      "domain": "triangle",
+      "q": 16,
+      "K": 5,
+      "samples": 1000,
+      "passed": true
+    },
+    {
+      "stage": "E1a",
+      "domain": "square",
+      "q": 16,
+      "K": 3,
+      "samples": 1000,
+      "passed": true
+    },
+    {
+      "stage": "E1a",
+      "domain": "square",
+      "q": 1,
+      "K": 3,
+      "samples": 1000,
+      "passed": true
+    },
+    {
+      "stage": "E1b",
+      "domain": "circle",
+      "q": 1,
+      "K": 3,
+      "samples": 200,
+      "cold_repeats": 3,
+      "passed": true
+    },
+    {
+      "stage": "E1b",
+      "domain": "circle",
+      "q": 2,
+      "K": 3,
+      "samples": 200,
+      "cold_repeats": 3,
+      "passed": true
+    },
+    {
+      "stage": "E1b",
+      "domain": "circle",
+      "q": 4,
+      "K": 3,
+      "samples": 200,
+      "cold_repeats": 3,
+      "passed": true
+    },
+    {
+      "stage": "E1b",
+      "domain": "circle",
+      "q": 8,
+      "K": 3,
+      "samples": 200,
+      "cold_repeats": 3,
+      "passed": true
+    },
+    {
+      "stage": "E1b",
+      "domain": "circle",
+      "q": 16,
+      "K": 3,
+      "samples": 200,
+      "cold_repeats": 3,
+      "passed": true
+    },
+    {
+      "stage": "E1b",
+      "domain": "triangle",
+      "q": 1,
+      "K": 5,
+      "samples": 200,
+      "cold_repeats": 3,
+      "passed": true
+    },
+    {
+      "stage": "E1b",
+      "domain": "triangle",
+      "q": 2,
+      "K": 5,
+      "samples": 200,
+      "cold_repeats": 3,
+      "passed": true
+    },
+    {
+      "stage": "E1b",
+      "domain": "triangle",
+      "q": 4,
+      "K": 5,
+      "samples": 200,
+      "cold_repeats": 3,
+      "passed": true
+    },
+    {
+      "stage": "E1b",
+      "domain": "triangle",
+      "q": 8,
+      "K": 5,
+      "samples": 200,
+      "cold_repeats": 3,
+      "passed": true
+    },
+    {
+      "stage": "E1b",
+      "domain": "triangle",
+      "q": 16,
+      "K": 5,
+      "samples": 200,
+      "cold_repeats": 3,
+      "passed": true
+    },
+    {
+      "stage": "E1b",
+      "domain": "square",
+      "q": 1,
+      "K": 3,
+      "samples": 200,
+      "cold_repeats": 3,
+      "passed": true
+    },
+    {
+      "stage": "E1b",
+      "domain": "square",
+      "q": 2,
+      "K": 3,
+      "samples": 200,
+      "cold_repeats": 3,
+      "passed": true
+    },
+    {
+      "stage": "E1b",
+      "domain": "square",
+      "q": 4,
+      "K": 3,
+      "samples": 200,
+      "cold_repeats": 3,
+      "passed": true
+    },
+    {
+      "stage": "E1b",
+      "domain": "square",
+      "q": 8,
+      "K": 3,
+      "samples": 200,
+      "cold_repeats": 3,
+      "passed": true
+    },
+    {
+      "stage": "E1b",
+      "domain": "square",
+      "q": 16,
+      "K": 3,
+      "samples": 200,
+      "cold_repeats": 3,
+      "passed": true
+    }
+  ],
+  "diagnostics": [
+    {
+      "domain": "circle",
+      "supplemental_log_slope_p": 1.9243988618251942,
+      "raw_residual_and_field_order_identical": true
+    },
+    {
+      "domain": "triangle",
+      "supplemental_log_slope_p": 1.861399791650584,
+      "raw_residual_and_field_order_identical": true
+    },
+    {
+      "domain": "square",
+      "supplemental_log_slope_p": 0.38236874510096236,
+      "raw_residual_and_field_order_identical": false
+    }
+  ],
+  "cell_position": [
+    {
+      "domain": "circle",
+      "q": 16,
+      "K": 3,
+      "samples": 1000,
+      "spearman_theta_distance_error_ratio": 0.0555947355947356
+    },
+    {
+      "domain": "triangle",
+      "q": 16,
+      "K": 5,
+      "samples": 1000,
+      "spearman_theta_distance_error_ratio": 0.16161964161964162
+    },
+    {
+      "domain": "square",
+      "q": 16,
+      "K": 3,
+      "samples": 1000,
+      "spearman_theta_distance_error_ratio": 0.11469389469389471
+    },
+    {
+      "domain": "square",
+      "q": 1,
+      "K": 3,
+      "samples": 1000,
+      "spearman_theta_distance_error_ratio": 0.18840749640749643
+    }
+  ],
+  "accepted_models_replaced": false,
+  "purpose": "Read-only postprocessing of completed E1; no new numerical solves"
+}

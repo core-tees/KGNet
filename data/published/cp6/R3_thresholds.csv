@@ -1,0 +1,7 @@
+configuration,M,phi_max,tau,fixed_before_reclassification
+accurate,64,1.6042878245622067e-07,1e-06,True
+accurate,128,8.67186155855156e-08,1e-06,True
+accurate,256,4.7109722383403766e-08,1e-06,True
+cheap,64,2.705819823297669e-07,1.3529099116488345e-06,True
+cheap,128,1.6247542078411576e-07,1e-06,True
+cheap,256,1.5172598190369697e-07,1e-06,True

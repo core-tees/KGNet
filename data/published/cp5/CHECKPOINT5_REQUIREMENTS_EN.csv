@@ -1,0 +1,10 @@
+item,status,evidence,updated
+E5a,delivered,"96 accepted configurations rescored, fields saved; three new M+I rows tuned independently and timed",2026-10-07T19:33:59
+E5b,delivered,"10 configurations, three cold repeats and twenty warm batches each",2026-10-07T19:39:28
+E5c,delivered,"30 configurations, three cold repeats and twenty warm batches each",2026-10-07T19:52:50
+E5d,delivered,"Complete-pool accuracy-constrained selections, all dominators and N=1000 minima retained",2026-10-07T19:54:57
+E3.1,delivered,Original 30000-epoch gate passed; best test MSE ratio=1.1329,2026-10-08T06:08:15
+E3.2,delivered,"1000 physical point sources and 50 frozen loads at M64/M128; online tiled network sum, declared diagonal sensitivity, predictions and 20-batch timings retained",2026-10-10T15:32:37
+E1,delivered,24/24 seeded configurations; three cold repeats each; failures retained as rows,2026-10-10T04:29:28
+E2,delivered,7/7 seeded configurations; three cold repeats each; failures retained as rows,2026-10-10T15:13:05
+E4,partial,"LGNN-only local release (10 frozen models, six table-family scripts) and full Paper1 code archive prepared; only R. M. Younis ORCID remains administrative pending",2026-10-10T19:43:24

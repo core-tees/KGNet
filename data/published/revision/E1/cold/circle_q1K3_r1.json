@@ -1,0 +1,21 @@
+{
+  "protocol": "paper1-revision-E1-20261022-v1",
+  "domain": "circle",
+  "q": 1,
+  "K": 3,
+  "repeat": 1,
+  "pid": 8236,
+  "fit_s": 1.339419599971734,
+  "plan_s": 0.051630300004035234,
+  "A_s": 1.3910498999757692,
+  "solver_backend": "bounding_box_mfs_svd_arnoldi",
+  "retained_ranks": [
+    48
+  ],
+  "training_sources": 1024,
+  "heldout_sources": 256,
+  "peak_memory_bytes": 900806656,
+  "worker_sha256": "6d46e6ac93a6c4be518f47e9a102bdfbf516d711b8f75cc2507380d2fd21fe46",
+  "timing_origin": "new_independent_cold_process",
+  "model_file": "C:\\Users\\Zexuan Xu\\Documents\\Codex\\2026-05-25\\files-mentioned-by-the-user-bin\\paper1_revision_20261021\\E1_results\\20261022_001338\\models\\circle_q1K3_repeat1.pt"
+}

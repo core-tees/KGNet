@@ -1,0 +1,6 @@
+Field,M,V_inf_over_Lambda1,V_inf,epsilon0_HS_estimate,epsilon0_HS_upper95_approx,reference_HS_change_4_to_6,kappa_V_estimate,Product,Below1,Product_with_reference_change,literal_area_scaled_epsilon,status,parameters
+H1,128,0.0943,1,0.00207,0.00214,3.08e-05,1,0.00207,True,0.00211,2.9e-05,estimated,"{'family': 'H1', 'theta': 1.0}"
+H2_theta64,128,6.02,63.8,0.00207,0.00214,3.08e-05,1.08,0.143,True,0.145,2.9e-05,estimated,"{'family': 'H2', 'theta': 64.0}"
+H3_beta0.6,128,1.48,15.7,0.00207,0.00214,3.08e-05,1.47,0.0478,True,0.0485,2.9e-05,estimated,"{'family': 'H3', 'beta': 0.6}"
+H4_s1_l0.25_seed2026101720,128,6.06,64.3,0.00207,0.00214,3.08e-05,2.38,0.317,True,0.322,2.9e-05,estimated,"{'family': 'H4', 'sigma': 1.0, 'ell': 0.25, 'seed': 2026101720, 'n_features': 256}"
+H4_s2_l0.1_seed2026101750,128,162,1.72e+03,0.00207,0.00214,3.08e-05,154,549,False,557,2.9e-05,estimated,"{'family': 'H4', 'sigma': 2.0, 'ell': 0.1, 'seed': 2026101750, 'n_features': 256}"

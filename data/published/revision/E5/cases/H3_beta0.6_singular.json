@@ -1,0 +1,10 @@
+{
+  "status": "estimated",
+  "kappa_V": 1.4668062021704589,
+  "sigma_min": 0.6817533212774002,
+  "singular_residual": 8.46813756370723e-16,
+  "adjoint_gap": 8.203063969315186e-18,
+  "matvec_calls": 2002,
+  "svds_solver": "propack",
+  "svds_tol": 0.0001
+}

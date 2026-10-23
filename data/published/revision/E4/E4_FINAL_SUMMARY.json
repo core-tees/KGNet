@@ -1,0 +1,634 @@
+{
+  "T5": [
+    {
+      "case": "dirichlet",
+      "grid": "50x50x25",
+      "q": 1,
+      "K": 2,
+      "N_qK": 124,
+      "status": "ok",
+      "A_s": 3.3247169999522157,
+      "b_per_load_ms": 26.927600003546104,
+      "peak_GPU_GiB": 0.6269221305847168,
+      "scatter_map_cached": false,
+      "E": 0.0008822117867298023,
+      "padded_xyz": "300x300x150",
+      "rfft_array_MiB": 103.6834716796875,
+      "hypothetical_cached_scatter_MiB": 118.255615234375
+    },
+    {
+      "case": "mixed",
+      "grid": "50x50x25",
+      "q": 1,
+      "K": 2,
+      "N_qK": 124,
+      "status": "ok",
+      "A_s": 3.146732499997597,
+      "b_per_load_ms": 74.67055000597611,
+      "peak_GPU_GiB": 0.7176122665405273,
+      "scatter_map_cached": false,
+      "E": 0.0006916583552886907,
+      "padded_xyz": "300x300x150",
+      "rfft_array_MiB": 103.6834716796875,
+      "hypothetical_cached_scatter_MiB": 118.255615234375
+    },
+    {
+      "case": "dirichlet",
+      "grid": "100x100x50",
+      "q": 1,
+      "K": 2,
+      "N_qK": 124,
+      "status": "memory_guard_rejected",
+      "A_s": null,
+      "b_per_load_ms": null,
+      "peak_GPU_GiB": 0.3599357604980469,
+      "scatter_map_cached": false,
+      "E": null,
+      "padded_xyz": "600x600x300",
+      "rfft_array_MiB": 826.72119140625,
+      "hypothetical_cached_scatter_MiB": 946.044921875
+    },
+    {
+      "case": "mixed",
+      "grid": "100x100x50",
+      "q": 1,
+      "K": 2,
+      "N_qK": 124,
+      "status": "memory_guard_rejected",
+      "A_s": null,
+      "b_per_load_ms": null,
+      "peak_GPU_GiB": 0.3599357604980469,
+      "scatter_map_cached": false,
+      "E": null,
+      "padded_xyz": "600x600x300",
+      "rfft_array_MiB": 826.72119140625,
+      "hypothetical_cached_scatter_MiB": 946.044921875
+    }
+  ],
+  "records": [
+    {
+      "mode": "dirichlet",
+      "grid": [
+        50,
+        50,
+        25
+      ],
+      "q": 1,
+      "K": 2,
+      "N_qK": 124,
+      "repeat": 0,
+      "pid": 25292,
+      "dimensions": {
+        "padded_xyz": [
+          300,
+          300,
+          150
+        ],
+        "padded_points": 13500000,
+        "rfft_bytes": 108720000,
+        "scatter_entries": 7750000,
+        "hypothetical_cached_scatter_bytes": 124000000,
+        "original_peak_estimate_bytes": 866880000
+      },
+      "scatter_map_cached": false,
+      "gpu": "NVIDIA GeForce RTX 3070 Laptop GPU",
+      "precision": "float64",
+      "tf32": false,
+      "source_sha256": "876548713b44fc27dcde5621db2b69f378d7947547fca9aca177c29d456ce616",
+      "status": "ok",
+      "A_s": 3.5032491999445483,
+      "fit_s": 3.2009353999746963,
+      "plan_s": 0.30231379996985197,
+      "peak_GPU_bytes": 673152512,
+      "persistent_bytes": 108723968,
+      "actual_padded_xyz": [
+        300,
+        300,
+        150
+      ],
+      "internal_fit_residual": 5.30682757524176e-07,
+      "heldout_fit_residual": 5.387678506710596e-07,
+      "b_s": 0.026927600003546104,
+      "online_repeats_s": [
+        0.027567100012674928,
+        0.027370400028303266,
+        0.027472500049043447,
+        0.027554500033147633,
+        0.027668600028846413,
+        0.026843999978154898,
+        0.026930399995762855,
+        0.02680220000911504,
+        0.02715470001567155,
+        0.027285899966955185,
+        0.026888800028245896,
+        0.026705700031016022,
+        0.02675189997535199,
+        0.026865300023928285,
+        0.026924800011329353,
+        0.026944799988996238,
+        0.026860999991185963,
+        0.026840400008950382,
+        0.026787000009790063,
+        0.028023599996231496
+      ],
+      "E": 0.0008822117867298023,
+      "first_apply_s": 0.18652749998727813,
+      "A_plus_first_apply_s": 3.6897766999318264,
+      "warmups": 3,
+      "batch_size": 1,
+      "b_scope": "Host RHS transfer, unchanged volume scatter/FFT, mixed top-flux scatter/kernel/FFT, result transfer",
+      "top_flux_kernel_cached": false,
+      "first_apply_excluded_from_reported_A_and_b": true
+    },
+    {
+      "mode": "dirichlet",
+      "grid": [
+        50,
+        50,
+        25
+      ],
+      "q": 1,
+      "K": 2,
+      "N_qK": 124,
+      "repeat": 1,
+      "pid": 26828,
+      "dimensions": {
+        "padded_xyz": [
+          300,
+          300,
+          150
+        ],
+        "padded_points": 13500000,
+        "rfft_bytes": 108720000,
+        "scatter_entries": 7750000,
+        "hypothetical_cached_scatter_bytes": 124000000,
+        "original_peak_estimate_bytes": 866880000
+      },
+      "scatter_map_cached": false,
+      "gpu": "NVIDIA GeForce RTX 3070 Laptop GPU",
+      "precision": "float64",
+      "tf32": false,
+      "source_sha256": "876548713b44fc27dcde5621db2b69f378d7947547fca9aca177c29d456ce616",
+      "status": "ok",
+      "A_s": 3.3247169999522157,
+      "fit_s": 3.168207199953031,
+      "plan_s": 0.1565097999991849,
+      "peak_GPU_bytes": 440692736,
+      "persistent_bytes": 108723968,
+      "actual_padded_xyz": [
+        300,
+        300,
+        150
+      ],
+      "internal_fit_residual": 5.30682757524176e-07,
+      "heldout_fit_residual": 5.387678506710596e-07
+    },
+    {
+      "mode": "dirichlet",
+      "grid": [
+        50,
+        50,
+        25
+      ],
+      "q": 1,
+      "K": 2,
+      "N_qK": 124,
+      "repeat": 2,
+      "pid": 34260,
+      "dimensions": {
+        "padded_xyz": [
+          300,
+          300,
+          150
+        ],
+        "padded_points": 13500000,
+        "rfft_bytes": 108720000,
+        "scatter_entries": 7750000,
+        "hypothetical_cached_scatter_bytes": 124000000,
+        "original_peak_estimate_bytes": 866880000
+      },
+      "scatter_map_cached": false,
+      "gpu": "NVIDIA GeForce RTX 3070 Laptop GPU",
+      "precision": "float64",
+      "tf32": false,
+      "source_sha256": "876548713b44fc27dcde5621db2b69f378d7947547fca9aca177c29d456ce616",
+      "status": "ok",
+      "A_s": 3.165620499989018,
+      "fit_s": 3.1416364000178874,
+      "plan_s": 0.02398409997113049,
+      "peak_GPU_bytes": 440692736,
+      "persistent_bytes": 108723968,
+      "actual_padded_xyz": [
+        300,
+        300,
+        150
+      ],
+      "internal_fit_residual": 5.30682757524176e-07,
+      "heldout_fit_residual": 5.387678506710596e-07
+    },
+    {
+      "mode": "mixed",
+      "grid": [
+        50,
+        50,
+        25
+      ],
+      "q": 1,
+      "K": 2,
+      "N_qK": 124,
+      "repeat": 0,
+      "pid": 35296,
+      "dimensions": {
+        "padded_xyz": [
+          300,
+          300,
+          150
+        ],
+        "padded_points": 13500000,
+        "rfft_bytes": 108720000,
+        "scatter_entries": 7750000,
+        "hypothetical_cached_scatter_bytes": 124000000,
+        "original_peak_estimate_bytes": 866880000
+      },
+      "scatter_map_cached": false,
+      "gpu": "NVIDIA GeForce RTX 3070 Laptop GPU",
+      "precision": "float64",
+      "tf32": false,
+      "source_sha256": "876548713b44fc27dcde5621db2b69f378d7947547fca9aca177c29d456ce616",
+      "status": "ok",
+      "A_s": 3.2155179999535903,
+      "fit_s": 3.1918274000054225,
+      "plan_s": 0.0236905999481678,
+      "peak_GPU_bytes": 770530304,
+      "persistent_bytes": 108723968,
+      "actual_padded_xyz": [
+        300,
+        300,
+        150
+      ],
+      "internal_fit_residual": 1.4452325961928845e-05,
+      "heldout_fit_residual": 1.7038411697862432e-05,
+      "b_s": 0.07467055000597611,
+      "online_repeats_s": [
+        0.07423640001798049,
+        0.07568279997212812,
+        0.07592179998755455,
+        0.07470080000348389,
+        0.07448319997638464,
+        0.07455169997410849,
+        0.074519700021483,
+        0.07477710000239313,
+        0.07444960001157597,
+        0.07502609997754917,
+        0.07441120001021773,
+        0.07466819998808205,
+        0.07515679998323321,
+        0.07457200001226738,
+        0.07434250001097098,
+        0.07519519998459145,
+        0.07438720000209287,
+        0.07467290002387017,
+        0.07810650003375486,
+        0.08251440001185983
+      ],
+      "E": 0.0006916583552886907,
+      "first_apply_s": 0.09479689999716356,
+      "A_plus_first_apply_s": 3.310314899950754,
+      "warmups": 3,
+      "batch_size": 1,
+      "b_scope": "Host RHS transfer, unchanged volume scatter/FFT, mixed top-flux scatter/kernel/FFT, result transfer",
+      "top_flux_kernel_cached": false,
+      "first_apply_excluded_from_reported_A_and_b": true
+    },
+    {
+      "mode": "mixed",
+      "grid": [
+        50,
+        50,
+        25
+      ],
+      "q": 1,
+      "K": 2,
+      "N_qK": 124,
+      "repeat": 1,
+      "pid": 20192,
+      "dimensions": {
+        "padded_xyz": [
+          300,
+          300,
+          150
+        ],
+        "padded_points": 13500000,
+        "rfft_bytes": 108720000,
+        "scatter_entries": 7750000,
+        "hypothetical_cached_scatter_bytes": 124000000,
+        "original_peak_estimate_bytes": 866880000
+      },
+      "scatter_map_cached": false,
+      "gpu": "NVIDIA GeForce RTX 3070 Laptop GPU",
+      "precision": "float64",
+      "tf32": false,
+      "source_sha256": "876548713b44fc27dcde5621db2b69f378d7947547fca9aca177c29d456ce616",
+      "status": "ok",
+      "A_s": 3.146732499997597,
+      "fit_s": 3.122235999966506,
+      "plan_s": 0.024496500031091273,
+      "peak_GPU_bytes": 440692736,
+      "persistent_bytes": 108723968,
+      "actual_padded_xyz": [
+        300,
+        300,
+        150
+      ],
+      "internal_fit_residual": 1.4452325961928845e-05,
+      "heldout_fit_residual": 1.7038411697862432e-05
+    },
+    {
+      "mode": "mixed",
+      "grid": [
+        50,
+        50,
+        25
+      ],
+      "q": 1,
+      "K": 2,
+      "N_qK": 124,
+      "repeat": 2,
+      "pid": 17444,
+      "dimensions": {
+        "padded_xyz": [
+          300,
+          300,
+          150
+        ],
+        "padded_points": 13500000,
+        "rfft_bytes": 108720000,
+        "scatter_entries": 7750000,
+        "hypothetical_cached_scatter_bytes": 124000000,
+        "original_peak_estimate_bytes": 866880000
+      },
+      "scatter_map_cached": false,
+      "gpu": "NVIDIA GeForce RTX 3070 Laptop GPU",
+      "precision": "float64",
+      "tf32": false,
+      "source_sha256": "876548713b44fc27dcde5621db2b69f378d7947547fca9aca177c29d456ce616",
+      "status": "ok",
+      "A_s": 3.0886161000235006,
+      "fit_s": 3.064684200042393,
+      "plan_s": 0.023931899981107563,
+      "peak_GPU_bytes": 440692736,
+      "persistent_bytes": 108723968,
+      "actual_padded_xyz": [
+        300,
+        300,
+        150
+      ],
+      "internal_fit_residual": 1.4452325961928845e-05,
+      "heldout_fit_residual": 1.7038411697862432e-05
+    },
+    {
+      "mode": "dirichlet",
+      "grid": [
+        100,
+        100,
+        50
+      ],
+      "q": 1,
+      "K": 2,
+      "N_qK": 124,
+      "repeat": 0,
+      "pid": 12440,
+      "dimensions": {
+        "padded_xyz": [
+          600,
+          600,
+          300
+        ],
+        "padded_points": 108000000,
+        "rfft_bytes": 866880000,
+        "scatter_entries": 62000000,
+        "hypothetical_cached_scatter_bytes": 992000000,
+        "original_peak_estimate_bytes": 6923520000
+      },
+      "scatter_map_cached": false,
+      "gpu": "NVIDIA GeForce RTX 3070 Laptop GPU",
+      "precision": "float64",
+      "tf32": false,
+      "source_sha256": "876548713b44fc27dcde5621db2b69f378d7947547fca9aca177c29d456ce616",
+      "status": "memory_guard_rejected",
+      "A_s": null,
+      "b_s": null,
+      "E": null,
+      "partial_fit_s": 3.197125800012145,
+      "elapsed_before_failure_s": 3.1972176000126638,
+      "peak_GPU_bytes": 386478080,
+      "failure": "3D all-image FFT estimated peak 6.45 GiB exceeds budget 4.17 GiB.",
+      "allocation_attempted": false,
+      "parameters_or_grid_reduced": false
+    },
+    {
+      "mode": "dirichlet",
+      "grid": [
+        100,
+        100,
+        50
+      ],
+      "q": 1,
+      "K": 2,
+      "N_qK": 124,
+      "repeat": 1,
+      "pid": 30932,
+      "dimensions": {
+        "padded_xyz": [
+          600,
+          600,
+          300
+        ],
+        "padded_points": 108000000,
+        "rfft_bytes": 866880000,
+        "scatter_entries": 62000000,
+        "hypothetical_cached_scatter_bytes": 992000000,
+        "original_peak_estimate_bytes": 6923520000
+      },
+      "scatter_map_cached": false,
+      "gpu": "NVIDIA GeForce RTX 3070 Laptop GPU",
+      "precision": "float64",
+      "tf32": false,
+      "source_sha256": "876548713b44fc27dcde5621db2b69f378d7947547fca9aca177c29d456ce616",
+      "status": "memory_guard_rejected",
+      "A_s": null,
+      "b_s": null,
+      "E": null,
+      "partial_fit_s": 3.1958313999930397,
+      "elapsed_before_failure_s": 3.1959209999768063,
+      "peak_GPU_bytes": 386478080,
+      "failure": "3D all-image FFT estimated peak 6.45 GiB exceeds budget 4.17 GiB.",
+      "allocation_attempted": false,
+      "parameters_or_grid_reduced": false
+    },
+    {
+      "mode": "dirichlet",
+      "grid": [
+        100,
+        100,
+        50
+      ],
+      "q": 1,
+      "K": 2,
+      "N_qK": 124,
+      "repeat": 2,
+      "pid": 27380,
+      "dimensions": {
+        "padded_xyz": [
+          600,
+          600,
+          300
+        ],
+        "padded_points": 108000000,
+        "rfft_bytes": 866880000,
+        "scatter_entries": 62000000,
+        "hypothetical_cached_scatter_bytes": 992000000,
+        "original_peak_estimate_bytes": 6923520000
+      },
+      "scatter_map_cached": false,
+      "gpu": "NVIDIA GeForce RTX 3070 Laptop GPU",
+      "precision": "float64",
+      "tf32": false,
+      "source_sha256": "876548713b44fc27dcde5621db2b69f378d7947547fca9aca177c29d456ce616",
+      "status": "memory_guard_rejected",
+      "A_s": null,
+      "b_s": null,
+      "E": null,
+      "partial_fit_s": 3.1521363999927416,
+      "elapsed_before_failure_s": 3.1522365999990143,
+      "peak_GPU_bytes": 386478080,
+      "failure": "3D all-image FFT estimated peak 6.45 GiB exceeds budget 4.17 GiB.",
+      "allocation_attempted": false,
+      "parameters_or_grid_reduced": false
+    },
+    {
+      "mode": "mixed",
+      "grid": [
+        100,
+        100,
+        50
+      ],
+      "q": 1,
+      "K": 2,
+      "N_qK": 124,
+      "repeat": 0,
+      "pid": 19196,
+      "dimensions": {
+        "padded_xyz": [
+          600,
+          600,
+          300
+        ],
+        "padded_points": 108000000,
+        "rfft_bytes": 866880000,
+        "scatter_entries": 62000000,
+        "hypothetical_cached_scatter_bytes": 992000000,
+        "original_peak_estimate_bytes": 6923520000
+      },
+      "scatter_map_cached": false,
+      "gpu": "NVIDIA GeForce RTX 3070 Laptop GPU",
+      "precision": "float64",
+      "tf32": false,
+      "source_sha256": "876548713b44fc27dcde5621db2b69f378d7947547fca9aca177c29d456ce616",
+      "status": "memory_guard_rejected",
+      "A_s": null,
+      "b_s": null,
+      "E": null,
+      "partial_fit_s": 3.1384936000104062,
+      "elapsed_before_failure_s": 3.1385851000086404,
+      "peak_GPU_bytes": 386478080,
+      "failure": "3D all-image FFT estimated peak 6.45 GiB exceeds budget 4.17 GiB.",
+      "allocation_attempted": false,
+      "parameters_or_grid_reduced": false
+    },
+    {
+      "mode": "mixed",
+      "grid": [
+        100,
+        100,
+        50
+      ],
+      "q": 1,
+      "K": 2,
+      "N_qK": 124,
+      "repeat": 1,
+      "pid": 25172,
+      "dimensions": {
+        "padded_xyz": [
+          600,
+          600,
+          300
+        ],
+        "padded_points": 108000000,
+        "rfft_bytes": 866880000,
+        "scatter_entries": 62000000,
+        "hypothetical_cached_scatter_bytes": 992000000,
+        "original_peak_estimate_bytes": 6923520000
+      },
+      "scatter_map_cached": false,
+      "gpu": "NVIDIA GeForce RTX 3070 Laptop GPU",
+      "precision": "float64",
+      "tf32": false,
+      "source_sha256": "876548713b44fc27dcde5621db2b69f378d7947547fca9aca177c29d456ce616",
+      "status": "memory_guard_rejected",
+      "A_s": null,
+      "b_s": null,
+      "E": null,
+      "partial_fit_s": 3.2810474000289105,
+      "elapsed_before_failure_s": 3.2811391000286676,
+      "peak_GPU_bytes": 386478080,
+      "failure": "3D all-image FFT estimated peak 6.45 GiB exceeds budget 4.17 GiB.",
+      "allocation_attempted": false,
+      "parameters_or_grid_reduced": false
+    },
+    {
+      "mode": "mixed",
+      "grid": [
+        100,
+        100,
+        50
+      ],
+      "q": 1,
+      "K": 2,
+      "N_qK": 124,
+      "repeat": 2,
+      "pid": 11120,
+      "dimensions": {
+        "padded_xyz": [
+          600,
+          600,
+          300
+        ],
+        "padded_points": 108000000,
+        "rfft_bytes": 866880000,
+        "scatter_entries": 62000000,
+        "hypothetical_cached_scatter_bytes": 992000000,
+        "original_peak_estimate_bytes": 6923520000
+      },
+      "scatter_map_cached": false,
+      "gpu": "NVIDIA GeForce RTX 3070 Laptop GPU",
+      "precision": "float64",
+      "tf32": false,
+      "source_sha256": "876548713b44fc27dcde5621db2b69f378d7947547fca9aca177c29d456ce616",
+      "status": "memory_guard_rejected",
+      "A_s": null,
+      "b_s": null,
+      "E": null,
+      "partial_fit_s": 3.095045299967751,
+      "elapsed_before_failure_s": 3.095135700015817,
+      "peak_GPU_bytes": 386478080,
+      "failure": "3D all-image FFT estimated peak 6.45 GiB exceeds budget 4.17 GiB.",
+      "allocation_attempted": false,
+      "parameters_or_grid_reduced": false
+    }
+  ],
+  "unchanged_qK": true,
+  "unchanged_memory_guard": true,
+  "no_MOOSE_recomputation": true,
+  "note": "The design's doubled mixed z-padding does not match the frozen code; actual dimensions are reported. Memory-guard rejection is not called an actual allocation OOM."
+}

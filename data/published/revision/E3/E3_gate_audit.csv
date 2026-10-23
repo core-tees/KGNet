@@ -1,0 +1,4 @@
+gate,value,maximum,ratio_to_Dirichlet,passed,ratio_RN_RD
+Field error at M512,0.00391,0.00214,5.48,False,
+Far corrector median,0.000126,0.000397,0.954,True,
+Heldout Neumann residual,0.787,0.00107,,False,7.33e+03

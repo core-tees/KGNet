@@ -1,0 +1,40 @@
+{
+  "mode": "mixed",
+  "grid": [
+    100,
+    100,
+    50
+  ],
+  "q": 1,
+  "K": 2,
+  "N_qK": 124,
+  "repeat": 0,
+  "pid": 19196,
+  "dimensions": {
+    "padded_xyz": [
+      600,
+      600,
+      300
+    ],
+    "padded_points": 108000000,
+    "rfft_bytes": 866880000,
+    "scatter_entries": 62000000,
+    "hypothetical_cached_scatter_bytes": 992000000,
+    "original_peak_estimate_bytes": 6923520000
+  },
+  "scatter_map_cached": false,
+  "gpu": "NVIDIA GeForce RTX 3070 Laptop GPU",
+  "precision": "float64",
+  "tf32": false,
+  "source_sha256": "876548713b44fc27dcde5621db2b69f378d7947547fca9aca177c29d456ce616",
+  "status": "memory_guard_rejected",
+  "A_s": null,
+  "b_s": null,
+  "E": null,
+  "partial_fit_s": 3.1384936000104062,
+  "elapsed_before_failure_s": 3.1385851000086404,
+  "peak_GPU_bytes": 386478080,
+  "failure": "3D all-image FFT estimated peak 6.45 GiB exceeds budget 4.17 GiB.",
+  "allocation_attempted": false,
+  "parameters_or_grid_reduced": false
+}

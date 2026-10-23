@@ -1,0 +1,10 @@
+domain,q,K,training_sources_per_occupied_cell,validation_sources_per_cell,N_b,Arnoldi_order,SVD_relative_threshold,trace_basis,deviates_from_max16_ceil1024_q2,seed,note
+circle,2,3,256,0,2000,128,1e-12,box-complex-arnoldi,False,2026,Fixed-configuration reusable fit; original training samples unchanged; no additional validation fit during timing
+circle,4,3,64,0,2000,128,1e-12,box-complex-arnoldi,False,2026,Fixed-configuration reusable fit; original training samples unchanged; no additional validation fit during timing
+circle,16,3,16,0,2000,128,1e-12,box-complex-arnoldi,False,2026,Fixed-configuration reusable fit; original training samples unchanged; no additional validation fit during timing
+square,1,3,1024,0,2000,128,1e-12,four-side-arnoldi,False,2026,Fixed-configuration reusable fit; original training samples unchanged; no additional validation fit during timing
+square,16,3,16,0,2000,128,1e-12,four-side-arnoldi,False,2026,Fixed-configuration reusable fit; original training samples unchanged; no additional validation fit during timing
+triangle,2,3,256,0,2000,128,1e-12,box-complex-arnoldi,False,2026,Fixed-configuration reusable fit; original training samples unchanged; no additional validation fit during timing
+triangle,4,5,64,0,2000,128,1e-12,box-complex-arnoldi,False,2026,Fixed-configuration reusable fit; original training samples unchanged; no additional validation fit during timing
+triangle,16,3,16,0,2000,128,1e-12,box-complex-arnoldi,False,2026,Fixed-configuration reusable fit; original training samples unchanged; no additional validation fit during timing
+triangle,16,5,16,0,2000,218,1e-12,box-complex-arnoldi,False,2026,Fixed-configuration reusable fit; original training samples unchanged; no additional validation fit during timing

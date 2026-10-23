@@ -1,0 +1,10 @@
+Domain,q,K,Source,x,y,cell_r1,cell_r2,n_Q,polynomial_order,basis_kind,N_qK_plus_1,cell_training_sources,rho_y,rho_B,rank_tolerance,figure10_tolerance,figure10_unnormalized_rank,r_single_raw,r_single_raw_tol1e10,r_single_comp,r_single_comp_tol1e10,r_cell_raw,r_cell_raw_tol1e10,r_cell_comp,r_cell_comp_tol1e10
+circle,16,3,centre,266,266,8,8,257,128,box-complex-arnoldi,229,16,5.86e-16,8.65e-07,1e-12,1e-10,144,160,144,160,144,229,229,229,229
+circle,16,3,boundary,455,107,14,3,257,128,box-complex-arnoldi,229,16,0.00991,2.97e-07,1e-12,1e-10,140,164,140,164,140,229,229,229,229
+circle,16,3,face,250,155,8,4,257,128,box-complex-arnoldi,229,16,5.86e-16,0.00235,1e-12,1e-10,118,138,117,138,117,229,229,229,229
+triangle,16,5,centre,234,234,7,7,437,218,box-complex-arnoldi,421,16,2e-08,1.68e-07,1e-12,1e-10,137,161,137,161,137,348,317,348,317
+triangle,16,5,boundary,0.0283,138,0,4,437,218,box-complex-arnoldi,421,16,0.00698,0.0109,1e-12,1e-10,132,153,133,153,133,347,318,347,318
+triangle,16,5,face,319,93.7,10,2,437,218,box-complex-arnoldi,421,16,1.36e-15,8.59e-05,1e-12,1e-10,121,152,121,152,121,350,320,350,320
+square,1,3,centre,250,250,0,0,516,128,four-side-arnoldi,49,1024,2.44e-16,1.13e-15,1e-12,1e-10,28,33,28,33,28,49,49,49,49
+square,1,3,boundary,500,210,0,0,516,128,four-side-arnoldi,49,1024,0.0101,0.0101,1e-12,1e-10,26,29,26,29,26,49,49,49,49
+square,1,3,face,500,210,0,0,516,128,four-side-arnoldi,49,1024,0.0101,0.0101,1e-12,1e-10,26,29,26,29,26,49,49,49,49

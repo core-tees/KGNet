@@ -1,0 +1,28 @@
+{
+  "args": {
+    "command": "run",
+    "case": "backend",
+    "domain": "square",
+    "q": null,
+    "K": null,
+    "M": 16,
+    "grids": null,
+    "grid3d": null,
+    "count": 1,
+    "Ns": null,
+    "eta": null,
+    "mode": "both",
+    "method": "Geo-FNO",
+    "field": "H1",
+    "role": "accurate",
+    "seed": null,
+    "output": "outputs\\smoke_backend",
+    "refit": false,
+    "allow_training": false,
+    "all": false,
+    "save_fields": false
+  },
+  "recorded_utc": "2026-10-23T01:11:42.332844+00:00",
+  "fresh_computation": true,
+  "accepted_inputs_modified": false
+}

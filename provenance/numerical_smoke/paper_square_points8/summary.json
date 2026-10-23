@@ -1,0 +1,26 @@
+[
+  {
+    "group": "all",
+    "samples": 8,
+    "corrector_median": 8.735154002179056e-08,
+    "corrector_p95": 2.456870310920976e-07,
+    "masked_median": 1.6074922001601175e-06,
+    "masked_p95": 1.2559906706549053e-05
+  },
+  {
+    "group": "far",
+    "samples": 7,
+    "corrector_median": 8.296803248638591e-08,
+    "corrector_p95": 1.255736790783482e-07,
+    "masked_median": 1.5591598433714006e-06,
+    "masked_p95": 3.127892317241906e-06
+  },
+  {
+    "group": "near",
+    "samples": 1,
+    "corrector_median": 3.0256934013412203e-07,
+    "corrector_p95": 3.0256934013412203e-07,
+    "masked_median": 1.7364168466323362e-05,
+    "masked_p95": 1.7364168466323362e-05
+  }
+]

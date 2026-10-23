@@ -1,0 +1,39 @@
+group,lower,upper,n,median,metric
+Kelvin outside box,2,5,2,0.0008412683731705999,plot_corrector_error
+Kelvin outside box,5,15,28,0.0005344688715531001,plot_corrector_error
+Kelvin outside box,15,60,221,0.0002547172057899,plot_corrector_error
+Kelvin outside box,60,250,581,7.33954574987757e-05,plot_corrector_error
+Kelvin inside box,0,2,13,0.0037611763466925,plot_corrector_error
+Kelvin inside box,2,5,21,0.0020817805706427,plot_corrector_error
+Kelvin inside box,5,15,38,0.001464947688226,plot_corrector_error
+Kelvin inside box,15,60,89,0.0004446793401407,plot_corrector_error
+Kelvin inside box,60,250,7,0.0005885830025184,plot_corrector_error
+Kelvin outside box,2,5,2,0.22256099793690173,plot_masked_error
+Kelvin outside box,5,15,28,0.03350997629721025,plot_masked_error
+Kelvin outside box,15,60,221,0.0056967670189615,plot_masked_error
+Kelvin outside box,60,250,581,0.0007928896332181,plot_masked_error
+Kelvin inside box,0,2,13,3.6587322340680255,plot_masked_error
+Kelvin inside box,2,5,21,0.32021281270616,plot_masked_error
+Kelvin inside box,5,15,38,0.08982020994793515,plot_masked_error
+Kelvin inside box,15,60,89,0.0126618359090064,plot_masked_error
+Kelvin inside box,60,250,7,0.0092037985941574,plot_masked_error
+Triangle legs,0,2,14,1.0499047830441135e-05,plot_corrector_error
+Triangle legs,2,5,19,1.3964087292267346e-05,plot_corrector_error
+Triangle legs,5,15,88,1.38430912953694e-05,plot_corrector_error
+Triangle legs,15,60,256,3.68678041884783e-05,plot_corrector_error
+Triangle legs,60,250,219,8.76210384464261e-05,plot_corrector_error
+Triangle hypotenuse,0,2,14,0.00358264061918405,plot_corrector_error
+Triangle hypotenuse,2,5,21,0.0026426005662196,plot_corrector_error
+Triangle hypotenuse,5,15,53,0.0020729751407925,plot_corrector_error
+Triangle hypotenuse,15,60,169,0.0006291758183457,plot_corrector_error
+Triangle hypotenuse,60,250,147,0.0002170691104387,plot_corrector_error
+"Square, $q=1$",0,2,13,3.941670181708115e-07,plot_corrector_error
+"Square, $q=1$",2,5,21,3.4810729327703026e-07,plot_corrector_error
+"Square, $q=1$",5,15,70,3.2582512455157896e-07,plot_corrector_error
+"Square, $q=1$",15,60,303,1.727377321629071e-07,plot_corrector_error
+"Square, $q=1$",60,250,593,5.1682414698398384e-08,plot_corrector_error
+"Disc, $q=16$",0,2,13,0.0037611763466925,plot_corrector_error
+"Disc, $q=16$",2,5,23,0.0020664327690908,plot_corrector_error
+"Disc, $q=16$",5,15,66,0.0010438881432411,plot_corrector_error
+"Disc, $q=16$",15,60,310,0.00029921510059815,plot_corrector_error
+"Disc, $q=16$",60,250,588,7.479881013235257e-05,plot_corrector_error

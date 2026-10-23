@@ -1,0 +1,5 @@
+method,example,paper_value,our_value,ratio,pass,gpu_hours,notes,protocol
+Sun-original,author_checkpoint_TestLoss,4.87e-06,7.744683394036213e-06,1.590284064483822,1.0,0.0,"Own original-script 10000-pair test sampler; author model_best selects training loss, not minimum logged test loss",review-v7-paper1-20261007
+Sun-original,retrain_best_TestLoss,4.87e-06,5.517210414836748e-06,1.1328974157775662,1.0,10.217698767944434,Full 30000 epochs; no early stopping; original FP64; gate based on best test MSE,review-v7-paper1-20261007
+Sun-original,retrain_final_TestLoss,7.2e-06,7.975765690244533e-06,1.1077452347561851,,10.217698767944434,Full 30000 epochs; no early stopping; original FP64; gate based on best test MSE,review-v7-paper1-20261007
+Sun-original,MATLAB_preconditioner_optional,,,,,0.0,Not run: optional MATLAB reproduction is separate from mandatory learned-Green gate,review-v7-paper1-20261007

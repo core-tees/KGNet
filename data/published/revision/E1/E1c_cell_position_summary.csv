@@ -1,0 +1,5 @@
+domain,q,K,samples,spearman_theta_distance_error_ratio
+circle,16,3,1000,0.0556
+triangle,16,5,1000,0.162
+square,16,3,1000,0.115
+square,1,3,1000,0.188

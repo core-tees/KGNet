@@ -1,0 +1,49 @@
+{
+  "protocol": "paper1-revision-E0-20261021-v1",
+  "accepted_snapshot": "C:\\Users\\Zexuan Xu\\Documents\\Codex\\2026-05-25\\files-mentioned-by-the-user-bin\\paper1_checkpoint4_results\\20261006_184904",
+  "specs": [
+    [
+      "circle",
+      16,
+      3
+    ],
+    [
+      "triangle",
+      16,
+      5
+    ],
+    [
+      "square",
+      1,
+      3
+    ]
+  ],
+  "boundary_points": 2000,
+  "tau_svd": 1e-12,
+  "rank_tolerance": 1e-12,
+  "extra_rank_tolerance": 1e-10,
+  "factors": [
+    0.5,
+    1,
+    2
+  ],
+  "cold_repeats": 3,
+  "distributed_grid": 256,
+  "point_receiver_grid": 128,
+  "near_distance": 15.0,
+  "physical_mask_radius": 11.71875,
+  "load_seed": 20260924,
+  "source_seed": 20260926,
+  "training_sources_per_cell": "max(16,ceil(1024/q^2))",
+  "validation_sources_per_cell": "max(4,ceil(256/q^2))",
+  "source_seed_policy": "Unchanged frozen SEED and SEED+7919 validation sampling",
+  "basis_change": "Only polynomial order changes; original projection/SVD/shared-a0 solve retained",
+  "rank_policy": "Each of four matrices independently column-normalized; TSQR then SVD, never normal equations",
+  "old_figure_policy": "Also report unnormalized single-source SVD rank at frozen RANK_TOL",
+  "A_scope": "Post-import cold fit including validation plus merged FFT kernel/scatter preparation at M=256; no scoring/file I/O",
+  "b": "Not a requested E0 endpoint; no invented online timing. Later E2 uses 3 warmups/20 batches.",
+  "stop_after_E0": true,
+  "accepted_files_immutable": true,
+  "predictions": "Cold repeat 0 is scored, never a best-of-repeats selection",
+  "output": "CSV 3 significant digits; summary JSON and NPZ retain full precision"
+}

@@ -1,0 +1,136 @@
+{
+  "protocol": "paper1-revision-E1-20261022-v1",
+  "accepted_snapshot": "C:\\Users\\Zexuan Xu\\Documents\\Codex\\2026-05-25\\files-mentioned-by-the-user-bin\\paper1_checkpoint4_results\\20261006_184904",
+  "accepted_E0": "C:\\Users\\Zexuan Xu\\Documents\\Codex\\2026-05-25\\files-mentioned-by-the-user-bin\\paper1_revision_20261021\\results\\20261021_224138",
+  "main_specs": [
+    [
+      "circle",
+      16,
+      3
+    ],
+    [
+      "triangle",
+      16,
+      5
+    ],
+    [
+      "square",
+      16,
+      3
+    ],
+    [
+      "square",
+      1,
+      3
+    ]
+  ],
+  "sweep_specs": [
+    [
+      "circle",
+      1,
+      3
+    ],
+    [
+      "circle",
+      2,
+      3
+    ],
+    [
+      "circle",
+      4,
+      3
+    ],
+    [
+      "circle",
+      8,
+      3
+    ],
+    [
+      "circle",
+      16,
+      3
+    ],
+    [
+      "triangle",
+      1,
+      5
+    ],
+    [
+      "triangle",
+      2,
+      5
+    ],
+    [
+      "triangle",
+      4,
+      5
+    ],
+    [
+      "triangle",
+      8,
+      5
+    ],
+    [
+      "triangle",
+      16,
+      5
+    ],
+    [
+      "square",
+      1,
+      3
+    ],
+    [
+      "square",
+      2,
+      3
+    ],
+    [
+      "square",
+      4,
+      3
+    ],
+    [
+      "square",
+      8,
+      3
+    ],
+    [
+      "square",
+      16,
+      3
+    ]
+  ],
+  "collocation_points": 2000,
+  "tau_svd": 1e-12,
+  "source_seed": 20260926,
+  "load_seed": 20260924,
+  "queries": 1000,
+  "distributed_queries": 50,
+  "E1a_receiver_M": 128,
+  "E1b_receiver_M": 256,
+  "E1b_distributed_M": 256,
+  "E1b_refit_sources": 200,
+  "near_distance": 15.0,
+  "mask_radius": 11.71875,
+  "S1": "Original cellwise projected B solve with two RHS [y,1], followed by the same raw-residual scalar a0 elimination, independently per source.",
+  "S2": "Uncompressed [1,B], independently column normalized, truncated SVD at 1e-12.",
+  "rank_S1": "Retained rank of Q_b^T B, excluding the separately eliminated scalar.",
+  "rank_S2": "Retained rank of column-normalized raw [1,B], including the scalar column.",
+  "attribution": "S1/S2 also differ in column scaling and constant elimination. Their difference alone does not isolate projection.",
+  "references": "Disk closed form; square 1024-term separated series; triangle antisymmetric reflected square series.",
+  "ratio_policy": "Ratio column divides medians rounded to two significant digits; CSV values have three significant digits.",
+  "test_data_selection": false,
+  "main_models_replaced": false,
+  "source_batch": 4,
+  "cold_repeats": 3,
+  "A_scope": "Post-import fit including heldout validation plus merged kernel/scatter preparation at M256.",
+  "offline_reuse": "Reuse the three accepted E0 baseline cold records for circle(16,3) and triangle(16,5); label origins.",
+  "point_timing": "Per-source fitting/evaluation times are diagnostics, not b. No online b is requested in E1.",
+  "b_protocol_for_later_stages": "Three warmups then 20 synchronized host-to-host batches.",
+  "sequencing": "E1 only in this worker. E3, E2, E4 and E5 are not dispatched here.",
+  "optional_experiments": false,
+  "csv_precision": 3,
+  "authorization": "User approved retaining existing main-table models and proceeding sequentially through E1-E5 after E0.",
+  "numerical_kernel_sha256": "74e8cd9451f1077962aa7588b5048de2ea4f4e3fd0c9cd45fdcb440588189cd2"
+}

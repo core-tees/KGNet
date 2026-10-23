@@ -1,0 +1,43 @@
+{
+  "mode": "mixed",
+  "grid": [
+    50,
+    50,
+    25
+  ],
+  "q": 1,
+  "K": 2,
+  "N_qK": 124,
+  "repeat": 1,
+  "pid": 20192,
+  "dimensions": {
+    "padded_xyz": [
+      300,
+      300,
+      150
+    ],
+    "padded_points": 13500000,
+    "rfft_bytes": 108720000,
+    "scatter_entries": 7750000,
+    "hypothetical_cached_scatter_bytes": 124000000,
+    "original_peak_estimate_bytes": 866880000
+  },
+  "scatter_map_cached": false,
+  "gpu": "NVIDIA GeForce RTX 3070 Laptop GPU",
+  "precision": "float64",
+  "tf32": false,
+  "source_sha256": "876548713b44fc27dcde5621db2b69f378d7947547fca9aca177c29d456ce616",
+  "status": "ok",
+  "A_s": 3.146732499997597,
+  "fit_s": 3.122235999966506,
+  "plan_s": 0.024496500031091273,
+  "peak_GPU_bytes": 440692736,
+  "persistent_bytes": 108723968,
+  "actual_padded_xyz": [
+    300,
+    300,
+    150
+  ],
+  "internal_fit_residual": 1.4452325961928845e-05,
+  "heldout_fit_residual": 1.7038411697862432e-05
+}

@@ -1,0 +1,451 @@
+domain,q,K,raw_numerical_rank,rel_l2_error,N_columns,N_images,N_standard,extra_images,reference
+circle,1,1,9,0.006260194,9,8,8,0,disc_closed_form
+circle,1,2,24,2.17192e-05,25,24,24,0,disc_closed_form
+circle,1,3,25,2.475189e-06,49,48,48,0,disc_closed_form
+circle,1,4,25,2.560732e-06,81,80,80,0,disc_closed_form
+circle,1,5,25,2.582722e-06,121,120,120,0,disc_closed_form
+circle,1,6,25,2.591523e-06,169,168,168,0,disc_closed_form
+circle,1,7,25,2.595797e-06,225,224,224,0,disc_closed_form
+circle,1,8,25,2.59812e-06,289,288,288,0,disc_closed_form
+circle,1,9,25,2.599613e-06,361,360,360,0,disc_closed_form
+circle,1,10,25,2.600625e-06,441,440,440,0,disc_closed_form
+circle,2,1,13,0.002828124,13,12,12,0,disc_closed_form
+circle,2,2,33,3.240603e-07,33,32,32,0,disc_closed_form
+circle,2,3,37,2.275036e-08,61,60,60,0,disc_closed_form
+circle,2,4,36,2.270646e-08,97,96,96,0,disc_closed_form
+circle,2,5,36,2.264009e-08,141,140,140,0,disc_closed_form
+circle,2,6,35,2.261755e-08,193,192,192,0,disc_closed_form
+circle,2,7,35,5.118009e-08,253,252,252,0,disc_closed_form
+circle,2,8,35,6.896791e-08,321,320,320,0,disc_closed_form
+circle,2,9,34,6.895308e-08,397,396,396,0,disc_closed_form
+circle,2,10,34,6.894213e-08,481,480,480,0,disc_closed_form
+circle,4,1,21,0.0005248085,21,20,20,0,disc_closed_form
+circle,4,2,49,3.828128e-07,49,48,48,0,disc_closed_form
+circle,4,3,54,1.962048e-10,85,84,84,0,disc_closed_form
+circle,4,4,54,1.779678e-10,129,128,128,0,disc_closed_form
+circle,4,5,54,2.544451e-10,181,180,180,0,disc_closed_form
+circle,4,6,54,2.554166e-10,241,240,240,0,disc_closed_form
+circle,4,7,52,3.733222e-10,309,308,308,0,disc_closed_form
+circle,4,8,52,3.73802e-10,385,384,384,0,disc_closed_form
+circle,4,9,52,3.741996e-10,469,468,468,0,disc_closed_form
+circle,4,10,52,3.744718e-10,561,560,560,0,disc_closed_form
+circle,6,1,29,0.0004287994,29,28,28,0,disc_closed_form
+circle,6,2,64,1.016958e-07,65,64,64,0,disc_closed_form
+circle,6,3,74,6.831938e-11,109,108,108,0,disc_closed_form
+circle,6,4,74,8.983973e-12,161,160,160,0,disc_closed_form
+circle,6,5,74,9.936636e-12,221,220,220,0,disc_closed_form
+circle,6,6,72,1.037821e-11,289,288,288,0,disc_closed_form
+circle,6,7,72,1.063286e-11,365,364,364,0,disc_closed_form
+circle,6,8,72,1.079704e-11,449,448,448,0,disc_closed_form
+circle,6,9,72,2.71806e-11,541,540,540,0,disc_closed_form
+circle,6,10,72,3.806223e-11,641,640,640,0,disc_closed_form
+circle,8,1,37,0.0007701724,37,36,36,0,disc_closed_form
+circle,8,2,76,1.284693e-08,81,80,80,0,disc_closed_form
+circle,8,3,88,9.746837e-12,133,132,132,0,disc_closed_form
+circle,8,4,88,6.024129e-12,193,192,192,0,disc_closed_form
+circle,8,5,86,4.962611e-12,261,260,260,0,disc_closed_form
+circle,8,6,86,5.1539e-12,337,336,336,0,disc_closed_form
+circle,8,7,86,5.039951e-12,421,420,420,0,disc_closed_form
+circle,8,8,86,5.212814e-12,513,512,512,0,disc_closed_form
+circle,8,9,86,5.179229e-12,613,612,612,0,disc_closed_form
+circle,8,10,86,5.18375e-12,721,720,720,0,disc_closed_form
+circle,10,1,45,0.0003097507,45,44,44,0,disc_closed_form
+circle,10,2,91,1.293217e-09,97,96,96,0,disc_closed_form
+circle,10,3,104,6.318501e-13,157,156,156,0,disc_closed_form
+circle,10,4,104,3.441443e-13,225,224,224,0,disc_closed_form
+circle,10,5,104,2.779102e-13,301,300,300,0,disc_closed_form
+circle,10,6,104,5.471309e-13,385,384,384,0,disc_closed_form
+circle,10,7,104,6.338662e-13,477,476,476,0,disc_closed_form
+circle,10,8,104,6.834878e-13,577,576,576,0,disc_closed_form
+circle,10,9,104,7.275138e-13,685,684,684,0,disc_closed_form
+circle,10,10,104,1.951931e-12,801,800,800,0,disc_closed_form
+circle,12,1,53,0.0001152485,53,52,52,0,disc_closed_form
+circle,12,2,101,5.547911e-09,113,112,112,0,disc_closed_form
+circle,12,3,111,5.845266e-12,181,180,180,0,disc_closed_form
+circle,12,4,111,4.351903e-12,257,256,256,0,disc_closed_form
+circle,12,5,110,3.245087e-12,341,340,340,0,disc_closed_form
+circle,12,6,108,2.650057e-12,433,432,432,0,disc_closed_form
+circle,12,7,108,2.367586e-12,533,532,532,0,disc_closed_form
+circle,12,8,108,2.173524e-12,641,640,640,0,disc_closed_form
+circle,12,9,108,2.060144e-12,757,756,756,0,disc_closed_form
+circle,12,10,108,1.991952e-12,881,880,880,0,disc_closed_form
+circle,14,1,61,0.0001081944,61,60,60,0,disc_closed_form
+circle,14,2,111,8.379809e-10,129,128,128,0,disc_closed_form
+circle,14,3,126,2.346865e-11,205,204,204,0,disc_closed_form
+circle,14,4,126,8.079619e-13,289,288,288,0,disc_closed_form
+circle,14,5,124,1.448596e-12,381,380,380,0,disc_closed_form
+circle,14,6,124,1.337587e-12,481,480,480,0,disc_closed_form
+circle,14,7,124,1.297827e-12,589,588,588,0,disc_closed_form
+circle,14,8,124,1.238688e-12,705,704,704,0,disc_closed_form
+circle,14,9,124,1.294703e-12,829,828,828,0,disc_closed_form
+circle,14,10,124,1.234781e-12,961,960,960,0,disc_closed_form
+circle,16,1,69,9.052128e-05,69,68,68,0,disc_closed_form
+circle,16,2,122,2.840045e-09,145,144,144,0,disc_closed_form
+circle,16,3,136,1.956663e-11,229,228,228,0,disc_closed_form
+circle,16,4,136,7.736794e-13,321,320,320,0,disc_closed_form
+circle,16,5,134,4.857371e-13,421,420,420,0,disc_closed_form
+circle,16,6,134,4.312424e-13,529,528,528,0,disc_closed_form
+circle,16,7,134,3.703741e-13,645,644,644,0,disc_closed_form
+circle,16,8,132,5.212476e-13,769,768,768,0,disc_closed_form
+circle,16,9,132,5.536114e-13,901,900,900,0,disc_closed_form
+circle,16,10,130,7.524563e-13,1041,1040,1040,0,disc_closed_form
+square,1,1,9,0.0001857394,9,8,8,0,512-term recorded series
+square,1,2,25,3.494783e-09,25,24,24,0,512-term recorded series
+square,1,3,28,6.491047e-12,49,48,48,0,512-term recorded series
+square,1,4,28,1.819506e-11,81,80,80,0,512-term recorded series
+square,1,5,28,1.801258e-11,121,120,120,0,512-term recorded series
+square,1,6,27,1.795867e-11,169,168,168,0,512-term recorded series
+square,1,7,27,1.793406e-11,225,224,224,0,512-term recorded series
+square,1,8,27,1.792496e-11,289,288,288,0,512-term recorded series
+square,1,9,27,1.793293e-11,361,360,360,0,512-term recorded series
+square,1,10,26,1.792657e-11,441,440,440,0,512-term recorded series
+square,2,1,13,0.00144762,13,12,12,0,512-term recorded series
+square,2,2,33,7.548999e-08,33,32,32,0,512-term recorded series
+square,2,3,42,4.642713e-12,61,60,60,0,512-term recorded series
+square,2,4,42,6.37506e-12,97,96,96,0,512-term recorded series
+square,2,5,42,6.980451e-12,141,140,140,0,512-term recorded series
+square,2,6,41,1.219144e-11,193,192,192,0,512-term recorded series
+square,2,7,41,2.151777e-11,253,252,252,0,512-term recorded series
+square,2,8,41,2.157346e-11,321,320,320,0,512-term recorded series
+square,2,9,40,2.160972e-11,397,396,396,0,512-term recorded series
+square,2,10,40,2.165139e-11,481,480,480,0,512-term recorded series
+square,4,1,21,0.004677475,21,20,20,0,512-term recorded series
+square,4,2,49,2.505767e-06,49,48,48,0,512-term recorded series
+square,4,3,66,1.788513e-11,85,84,84,0,512-term recorded series
+square,4,4,66,8.248385e-12,129,128,128,0,512-term recorded series
+square,4,5,66,7.917761e-12,181,180,180,0,512-term recorded series
+square,4,6,66,8.027856e-12,241,240,240,0,512-term recorded series
+square,4,7,66,9.177052e-12,309,308,308,0,512-term recorded series
+square,4,8,65,9.203261e-12,385,384,384,0,512-term recorded series
+square,4,9,64,9.23106e-12,469,468,468,0,512-term recorded series
+square,4,10,64,9.23567e-12,561,560,560,0,512-term recorded series
+square,6,1,29,0.002113278,29,28,28,0,512-term recorded series
+square,6,2,65,1.39637e-06,65,64,64,0,512-term recorded series
+square,6,3,96,8.615577e-12,109,108,108,0,512-term recorded series
+square,6,4,94,8.527416e-12,161,160,160,0,512-term recorded series
+square,6,5,94,8.591691e-12,221,220,220,0,512-term recorded series
+square,6,6,92,8.641354e-12,289,288,288,0,512-term recorded series
+square,6,7,92,8.662871e-12,365,364,364,0,512-term recorded series
+square,6,8,92,8.676672e-12,449,448,448,0,512-term recorded series
+square,6,9,92,8.68527e-12,541,540,540,0,512-term recorded series
+square,6,10,92,8.687628e-12,641,640,640,0,512-term recorded series
+square,8,1,37,0.006401712,37,36,36,0,512-term recorded series
+square,8,2,81,2.666699e-06,81,80,80,0,512-term recorded series
+square,8,3,114,2.113766e-10,133,132,132,0,512-term recorded series
+square,8,4,116,4.149216e-12,193,192,192,0,512-term recorded series
+square,8,5,115,4.408891e-12,261,260,260,0,512-term recorded series
+square,8,6,114,4.529947e-12,337,336,336,0,512-term recorded series
+square,8,7,114,4.761124e-12,421,420,420,0,512-term recorded series
+square,8,8,114,4.807444e-12,513,512,512,0,512-term recorded series
+square,8,9,113,4.842604e-12,613,612,612,0,512-term recorded series
+square,8,10,112,4.864451e-12,721,720,720,0,512-term recorded series
+square,10,1,45,0.001798452,45,44,44,0,512-term recorded series
+square,10,2,97,3.938512e-06,97,96,96,0,512-term recorded series
+square,10,3,140,3.744933e-10,157,156,156,0,512-term recorded series
+square,10,4,144,1.97438e-12,225,224,224,0,512-term recorded series
+square,10,5,144,2.002904e-12,301,300,300,0,512-term recorded series
+square,10,6,144,2.058761e-12,385,384,384,0,512-term recorded series
+square,10,7,144,2.073026e-12,477,476,476,0,512-term recorded series
+square,10,8,144,2.092244e-12,577,576,576,0,512-term recorded series
+square,10,9,140,2.118259e-12,685,684,684,0,512-term recorded series
+square,10,10,139,2.103333e-12,801,800,800,0,512-term recorded series
+square,12,1,53,0.0006562546,53,52,52,0,512-term recorded series
+square,12,2,113,2.168034e-06,113,112,112,0,512-term recorded series
+square,12,3,156,8.93558e-11,181,180,180,0,512-term recorded series
+square,12,4,156,1.780822e-12,257,256,256,0,512-term recorded series
+square,12,5,154,2.630526e-12,341,340,340,0,512-term recorded series
+square,12,6,154,2.661869e-12,433,432,432,0,512-term recorded series
+square,12,7,154,2.693997e-12,533,532,532,0,512-term recorded series
+square,12,8,154,3.676658e-12,641,640,640,0,512-term recorded series
+square,12,9,154,4.274226e-12,757,756,756,0,512-term recorded series
+square,12,10,154,4.306588e-12,881,880,880,0,512-term recorded series
+square,14,1,61,0.001592205,61,60,60,0,512-term recorded series
+square,14,2,129,4.034977e-06,129,128,128,0,512-term recorded series
+square,14,3,185,1.935217e-10,205,204,204,0,512-term recorded series
+square,14,4,188,1.232122e-12,289,288,288,0,512-term recorded series
+square,14,5,188,2.93287e-12,381,380,380,0,512-term recorded series
+square,14,6,188,4.23006e-12,481,480,480,0,512-term recorded series
+square,14,7,188,4.938237e-12,589,588,588,0,512-term recorded series
+square,14,8,188,5.221026e-12,705,704,704,0,512-term recorded series
+square,14,9,186,5.240423e-12,829,828,828,0,512-term recorded series
+square,14,10,186,5.253733e-12,961,960,960,0,512-term recorded series
+square,16,1,69,0.005287468,69,68,68,0,512-term recorded series
+square,16,2,145,4.312829e-06,145,144,144,0,512-term recorded series
+square,16,3,204,1.642003e-09,229,228,228,0,512-term recorded series
+square,16,4,208,1.37195e-11,321,320,320,0,512-term recorded series
+square,16,5,208,2.302463e-12,421,420,420,0,512-term recorded series
+square,16,6,208,2.396954e-12,529,528,528,0,512-term recorded series
+square,16,7,206,2.423723e-12,645,644,644,0,512-term recorded series
+square,16,8,204,2.601581e-12,769,768,768,0,512-term recorded series
+square,16,9,204,2.829996e-12,901,900,900,0,512-term recorded series
+square,16,10,202,2.842312e-12,1041,1040,1040,0,512-term recorded series
+triangle,1,1,9,0.01910884,9,8,8,0,512-term recorded series
+triangle,1,2,24,0.0002013436,25,24,24,0,512-term recorded series
+triangle,1,3,24,5.262767e-05,49,48,48,0,512-term recorded series
+triangle,1,4,24,5.234054e-05,81,80,80,0,512-term recorded series
+triangle,1,5,24,5.224287e-05,121,120,120,0,512-term recorded series
+triangle,1,6,24,8.467956e-05,169,168,168,0,512-term recorded series
+triangle,1,7,24,8.468069e-05,225,224,224,0,512-term recorded series
+triangle,1,8,24,8.467468e-05,289,288,288,0,512-term recorded series
+triangle,1,9,24,8.467783e-05,361,360,360,0,512-term recorded series
+triangle,1,10,24,8.467935e-05,441,440,440,0,512-term recorded series
+triangle,2,1,13,0.005657232,13,12,12,0,512-term recorded series
+triangle,2,2,31,1.393946e-05,33,32,32,0,512-term recorded series
+triangle,2,3,36,1.187976e-06,61,60,60,0,512-term recorded series
+triangle,2,4,36,4.982775e-06,97,96,96,0,512-term recorded series
+triangle,2,5,36,6.381444e-06,141,140,140,0,512-term recorded series
+triangle,2,6,35,6.392943e-06,193,192,192,0,512-term recorded series
+triangle,2,7,33,6.397139e-06,253,252,252,0,512-term recorded series
+triangle,2,8,33,6.398312e-06,321,320,320,0,512-term recorded series
+triangle,2,9,33,6.398595e-06,397,396,396,0,512-term recorded series
+triangle,2,10,33,9.179737e-06,481,480,480,0,512-term recorded series
+triangle,4,1,21,0.004202738,21,20,20,0,512-term recorded series
+triangle,4,2,46,2.557755e-07,49,48,48,0,512-term recorded series
+triangle,4,3,54,1.067659e-07,85,84,84,0,512-term recorded series
+triangle,4,4,53,1.055614e-07,129,128,128,0,512-term recorded series
+triangle,4,5,52,1.055124e-07,181,180,180,0,512-term recorded series
+triangle,4,6,52,1.054936e-07,241,240,240,0,512-term recorded series
+triangle,4,7,52,1.072328e-07,309,308,308,0,512-term recorded series
+triangle,4,8,51,1.072348e-07,385,384,384,0,512-term recorded series
+triangle,4,9,51,1.072363e-07,469,468,468,0,512-term recorded series
+triangle,4,10,51,1.072377e-07,561,560,560,0,512-term recorded series
+triangle,6,1,29,0.005311655,29,28,28,0,512-term recorded series
+triangle,6,2,57,6.230165e-08,65,64,64,0,512-term recorded series
+triangle,6,3,64,2.98851e-09,109,108,108,0,512-term recorded series
+triangle,6,4,66,3.097204e-09,161,160,160,0,512-term recorded series
+triangle,6,5,66,3.127972e-09,221,220,220,0,512-term recorded series
+triangle,6,6,66,3.132449e-09,289,288,288,0,512-term recorded series
+triangle,6,7,66,3.134843e-09,365,364,364,0,512-term recorded series
+triangle,6,8,65,3.1363e-09,449,448,448,0,512-term recorded series
+triangle,6,9,65,3.136848e-09,541,540,540,0,512-term recorded series
+triangle,6,10,65,3.137228e-09,641,640,640,0,512-term recorded series
+triangle,8,1,37,0.0006224404,37,36,36,0,512-term recorded series
+triangle,8,2,69,7.420493e-07,81,80,80,0,512-term recorded series
+triangle,8,3,82,5.986478e-09,133,132,132,0,512-term recorded series
+triangle,8,4,82,6.131443e-09,193,192,192,0,512-term recorded series
+triangle,8,5,81,6.146596e-09,261,260,260,0,512-term recorded series
+triangle,8,6,80,6.154761e-09,337,336,336,0,512-term recorded series
+triangle,8,7,79,1.023607e-08,421,420,420,0,512-term recorded series
+triangle,8,8,78,1.023858e-08,513,512,512,0,512-term recorded series
+triangle,8,9,78,1.024001e-08,613,612,612,0,512-term recorded series
+triangle,8,10,78,1.02411e-08,721,720,720,0,512-term recorded series
+triangle,10,1,44,0.0003924388,45,44,44,0,512-term recorded series
+triangle,10,2,79,1.318495e-06,97,96,96,0,512-term recorded series
+triangle,10,3,96,7.916955e-10,157,156,156,0,512-term recorded series
+triangle,10,4,95,1.389233e-09,225,224,224,0,512-term recorded series
+triangle,10,5,95,1.394636e-09,301,300,300,0,512-term recorded series
+triangle,10,6,95,1.397185e-09,385,384,384,0,512-term recorded series
+triangle,10,7,94,1.443475e-09,477,476,476,0,512-term recorded series
+triangle,10,8,94,1.444042e-09,577,576,576,0,512-term recorded series
+triangle,10,9,93,1.444486e-09,685,684,684,0,512-term recorded series
+triangle,10,10,92,1.444842e-09,801,800,800,0,512-term recorded series
+triangle,12,1,48,0.001531768,53,52,52,0,512-term recorded series
+triangle,12,2,88,1.714016e-06,113,112,112,0,512-term recorded series
+triangle,12,3,100,1.971012e-09,181,180,180,0,512-term recorded series
+triangle,12,4,104,1.070335e-09,257,256,256,0,512-term recorded series
+triangle,12,5,105,1.124689e-09,341,340,340,0,512-term recorded series
+triangle,12,6,105,1.127764e-09,433,432,432,0,512-term recorded series
+triangle,12,7,105,1.182926e-09,533,532,532,0,512-term recorded series
+triangle,12,8,104,1.190401e-09,641,640,640,0,512-term recorded series
+triangle,12,9,104,1.189605e-09,757,756,756,0,512-term recorded series
+triangle,12,10,104,1.188967e-09,881,880,880,0,512-term recorded series
+triangle,14,1,56,0.001126548,61,60,60,0,512-term recorded series
+triangle,14,2,99,7.31342e-07,129,128,128,0,512-term recorded series
+triangle,14,3,121,5.429711e-10,205,204,204,0,512-term recorded series
+triangle,14,4,122,6.018752e-10,289,288,288,0,512-term recorded series
+triangle,14,5,122,7.925748e-10,381,380,380,0,512-term recorded series
+triangle,14,6,122,1.114533e-09,481,480,480,0,512-term recorded series
+triangle,14,7,121,1.226457e-09,589,588,588,0,512-term recorded series
+triangle,14,8,120,1.226705e-09,705,704,704,0,512-term recorded series
+triangle,14,9,120,1.226748e-09,829,828,828,0,512-term recorded series
+triangle,14,10,119,1.226807e-09,961,960,960,0,512-term recorded series
+triangle,16,1,61,0.001823594,69,68,68,0,512-term recorded series
+triangle,16,2,109,7.892817e-07,145,144,144,0,512-term recorded series
+triangle,16,3,137,2.868708e-10,229,228,228,0,512-term recorded series
+triangle,16,4,136,2.30812e-10,321,320,320,0,512-term recorded series
+triangle,16,5,135,4.446318e-10,421,420,420,0,512-term recorded series
+triangle,16,6,135,4.457994e-10,529,528,528,0,512-term recorded series
+triangle,16,7,135,4.464648e-10,645,644,644,0,512-term recorded series
+triangle,16,8,134,4.469325e-10,769,768,768,0,512-term recorded series
+triangle,16,9,134,4.472689e-10,901,900,900,0,512-term recorded series
+triangle,16,10,134,4.475589e-10,1041,1040,1040,0,512-term recorded series
+heptagon,1,1,9,0.02081152,9,8,8,0,recorded FDM
+heptagon,1,2,21,0.001540196,25,24,24,0,recorded FDM
+heptagon,1,3,22,0.001471066,49,48,48,0,recorded FDM
+heptagon,1,4,22,0.001515977,81,80,80,0,recorded FDM
+heptagon,1,5,21,0.00151607,121,120,120,0,recorded FDM
+heptagon,1,6,21,0.001516211,169,168,168,0,recorded FDM
+heptagon,1,7,21,0.001516175,225,224,224,0,recorded FDM
+heptagon,1,8,21,0.001516331,289,288,288,0,recorded FDM
+heptagon,1,9,21,0.001516375,361,360,360,0,recorded FDM
+heptagon,1,10,21,0.001516412,441,440,440,0,recorded FDM
+heptagon,2,1,13,0.01753001,13,12,12,0,recorded FDM
+heptagon,2,2,28,0.0009542022,33,32,32,0,recorded FDM
+heptagon,2,3,30,0.0008184093,61,60,60,0,recorded FDM
+heptagon,2,4,29,0.0008187417,97,96,96,0,recorded FDM
+heptagon,2,5,29,0.0008187893,141,140,140,0,recorded FDM
+heptagon,2,6,29,0.0008189081,193,192,192,0,recorded FDM
+heptagon,2,7,29,0.0008188343,253,252,252,0,recorded FDM
+heptagon,2,8,29,0.0008186328,321,320,320,0,recorded FDM
+heptagon,2,9,28,0.0008188982,397,396,396,0,recorded FDM
+heptagon,2,10,28,0.0008562244,481,480,480,0,recorded FDM
+heptagon,4,1,21,0.004601805,21,20,20,0,recorded FDM
+heptagon,4,2,44,0.0006999837,49,48,48,0,recorded FDM
+heptagon,4,3,45,0.0006864131,85,84,84,0,recorded FDM
+heptagon,4,4,45,0.0006808095,129,128,128,0,recorded FDM
+heptagon,4,5,45,0.0006889188,181,180,180,0,recorded FDM
+heptagon,4,6,45,0.0006888069,241,240,240,0,recorded FDM
+heptagon,4,7,45,0.0006902367,309,308,308,0,recorded FDM
+heptagon,4,8,44,0.0006902229,385,384,384,0,recorded FDM
+heptagon,4,9,44,0.0006901548,469,468,468,0,recorded FDM
+heptagon,4,10,44,0.0006901922,561,560,560,0,recorded FDM
+heptagon,6,1,29,0.00108254,29,28,28,0,recorded FDM
+heptagon,6,2,53,0.0006634883,65,64,64,0,recorded FDM
+heptagon,6,3,55,0.0006546698,109,108,108,0,recorded FDM
+heptagon,6,4,55,0.0006547852,161,160,160,0,recorded FDM
+heptagon,6,5,54,0.0006547551,221,220,220,0,recorded FDM
+heptagon,6,6,54,0.0006551671,289,288,288,0,recorded FDM
+heptagon,6,7,53,0.0006552117,365,364,364,0,recorded FDM
+heptagon,6,8,53,0.0006552158,449,448,448,0,recorded FDM
+heptagon,6,9,53,0.0006552159,541,540,540,0,recorded FDM
+heptagon,6,10,53,0.0006596812,641,640,640,0,recorded FDM
+heptagon,8,1,37,0.0008436456,37,36,36,0,recorded FDM
+heptagon,8,2,62,0.0006489639,81,80,80,0,recorded FDM
+heptagon,8,3,64,0.0006473274,133,132,132,0,recorded FDM
+heptagon,8,4,64,0.000647473,193,192,192,0,recorded FDM
+heptagon,8,5,64,0.0006474812,261,260,260,0,recorded FDM
+heptagon,8,6,63,0.0006478359,337,336,336,0,recorded FDM
+heptagon,8,7,63,0.0006478425,421,420,420,0,recorded FDM
+heptagon,8,8,63,0.000647906,513,512,512,0,recorded FDM
+heptagon,8,9,63,0.0006478435,613,612,612,0,recorded FDM
+heptagon,8,10,63,0.0006478496,721,720,720,0,recorded FDM
+heptagon,10,1,45,0.0007311278,45,44,44,0,recorded FDM
+heptagon,10,2,69,0.0006459392,97,96,96,0,recorded FDM
+heptagon,10,3,70,0.00064512,157,156,156,0,recorded FDM
+heptagon,10,4,70,0.0006452891,225,224,224,0,recorded FDM
+heptagon,10,5,70,0.0006453607,301,300,300,0,recorded FDM
+heptagon,10,6,69,0.000645346,385,384,384,0,recorded FDM
+heptagon,10,7,69,0.0006456249,477,476,476,0,recorded FDM
+heptagon,10,8,68,0.000645582,577,576,576,0,recorded FDM
+heptagon,10,9,68,0.0006456252,685,684,684,0,recorded FDM
+heptagon,10,10,68,0.00064562,801,800,800,0,recorded FDM
+heptagon,12,1,53,0.0006836212,53,52,52,0,recorded FDM
+heptagon,12,2,77,0.0006433264,113,112,112,0,recorded FDM
+heptagon,12,3,79,0.0006425393,181,180,180,0,recorded FDM
+heptagon,12,4,79,0.0006426593,257,256,256,0,recorded FDM
+heptagon,12,5,78,0.0006428084,341,340,340,0,recorded FDM
+heptagon,12,6,77,0.0006428599,433,432,432,0,recorded FDM
+heptagon,12,7,77,0.0006428498,533,532,532,0,recorded FDM
+heptagon,12,8,77,0.0006428531,641,640,640,0,recorded FDM
+heptagon,12,9,76,0.0006428225,757,756,756,0,recorded FDM
+heptagon,12,10,75,0.0006428482,881,880,880,0,recorded FDM
+heptagon,14,1,60,0.000660269,61,60,60,0,recorded FDM
+heptagon,14,2,80,0.0006419457,129,128,128,0,recorded FDM
+heptagon,14,3,81,0.0006415086,205,204,204,0,recorded FDM
+heptagon,14,4,80,0.0006415091,289,288,288,0,recorded FDM
+heptagon,14,5,80,0.0006416774,381,380,380,0,recorded FDM
+heptagon,14,6,79,0.0006417739,481,480,480,0,recorded FDM
+heptagon,14,7,79,0.0006417844,589,588,588,0,recorded FDM
+heptagon,14,8,79,0.0006417593,705,704,704,0,recorded FDM
+heptagon,14,9,78,0.000641765,829,828,828,0,recorded FDM
+heptagon,14,10,78,0.0006417478,961,960,960,0,recorded FDM
+heptagon,16,1,68,0.0006491806,69,68,68,0,recorded FDM
+heptagon,16,2,89,0.0006408325,145,144,144,0,recorded FDM
+heptagon,16,3,90,0.0006407917,229,228,228,0,recorded FDM
+heptagon,16,4,90,0.0006409646,321,320,320,0,recorded FDM
+heptagon,16,5,89,0.0006409639,421,420,420,0,recorded FDM
+heptagon,16,6,89,0.0006409636,529,528,528,0,recorded FDM
+heptagon,16,7,89,0.0006409849,645,644,644,0,recorded FDM
+heptagon,16,8,88,0.0006410642,769,768,768,0,recorded FDM
+heptagon,16,9,88,0.0006410761,901,900,900,0,recorded FDM
+heptagon,16,10,88,0.000641075,1041,1040,1040,0,recorded FDM
+engine_bracket,1,1,9,0.6669133,9,8,8,0,recorded FDM
+engine_bracket,1,2,23,0.6433389,25,24,24,0,recorded FDM
+engine_bracket,1,3,24,0.6430976,49,48,48,0,recorded FDM
+engine_bracket,1,4,24,0.6430984,81,80,80,0,recorded FDM
+engine_bracket,1,5,24,0.6430987,121,120,120,0,recorded FDM
+engine_bracket,1,6,24,0.6430988,169,168,168,0,recorded FDM
+engine_bracket,1,7,23,0.6431026,225,224,224,0,recorded FDM
+engine_bracket,1,8,23,0.6431027,289,288,288,0,recorded FDM
+engine_bracket,1,9,23,0.6431029,361,360,360,0,recorded FDM
+engine_bracket,1,10,23,0.6430984,441,440,440,0,recorded FDM
+engine_bracket,2,1,13,0.6633459,13,12,12,0,recorded FDM
+engine_bracket,2,2,33,0.6428915,33,32,32,0,recorded FDM
+engine_bracket,2,3,35,0.6425004,61,60,60,0,recorded FDM
+engine_bracket,2,4,33,0.6424908,97,96,96,0,recorded FDM
+engine_bracket,2,5,33,0.6424983,141,140,140,0,recorded FDM
+engine_bracket,2,6,33,0.642498,193,192,192,0,recorded FDM
+engine_bracket,2,7,32,0.6424982,253,252,252,0,recorded FDM
+engine_bracket,2,8,32,0.6424979,321,320,320,0,recorded FDM
+engine_bracket,2,9,32,0.6424983,397,396,396,0,recorded FDM
+engine_bracket,2,10,32,0.6424983,481,480,480,0,recorded FDM
+engine_bracket,4,1,21,0.6541116,21,20,20,0,recorded FDM
+engine_bracket,4,2,48,0.6423685,49,48,48,0,recorded FDM
+engine_bracket,4,3,52,0.6420915,85,84,84,0,recorded FDM
+engine_bracket,4,4,52,0.6420926,129,128,128,0,recorded FDM
+engine_bracket,4,5,52,0.6420923,181,180,180,0,recorded FDM
+engine_bracket,4,6,52,0.6420922,241,240,240,0,recorded FDM
+engine_bracket,4,7,52,0.6420923,309,308,308,0,recorded FDM
+engine_bracket,4,8,50,0.6420923,385,384,384,0,recorded FDM
+engine_bracket,4,9,50,0.6420915,469,468,468,0,recorded FDM
+engine_bracket,4,10,50,0.6420914,561,560,560,0,recorded FDM
+engine_bracket,6,1,33,0.4746072,33,32,28,4,recorded FDM
+engine_bracket,6,2,62,0.3711253,69,68,64,4,recorded FDM
+engine_bracket,6,3,68,0.3680284,113,112,108,4,recorded FDM
+engine_bracket,6,4,67,0.3680297,165,164,160,4,recorded FDM
+engine_bracket,6,5,67,0.368026,225,224,220,4,recorded FDM
+engine_bracket,6,6,67,0.3681507,293,292,288,4,recorded FDM
+engine_bracket,6,7,66,0.3681829,369,368,364,4,recorded FDM
+engine_bracket,6,8,66,0.3692529,453,452,448,4,recorded FDM
+engine_bracket,6,9,65,0.3695369,545,544,540,4,recorded FDM
+engine_bracket,6,10,65,0.3698901,645,644,640,4,recorded FDM
+engine_bracket,8,1,48,0.680811,48,47,36,11,recorded FDM
+engine_bracket,8,2,82,0.09950722,92,91,80,11,recorded FDM
+engine_bracket,8,3,87,0.1016275,144,143,132,11,recorded FDM
+engine_bracket,8,4,87,0.1013751,204,203,192,11,recorded FDM
+engine_bracket,8,5,86,0.1035425,272,271,260,11,recorded FDM
+engine_bracket,8,6,86,0.1029313,348,347,336,11,recorded FDM
+engine_bracket,8,7,86,0.1027493,432,431,420,11,recorded FDM
+engine_bracket,8,8,86,0.1026103,524,523,512,11,recorded FDM
+engine_bracket,8,9,85,0.102579,624,623,612,11,recorded FDM
+engine_bracket,8,10,85,0.1026035,732,731,720,11,recorded FDM
+engine_bracket,10,1,68,1.808491,68,67,44,23,recorded FDM
+engine_bracket,10,2,101,0.04946937,120,119,96,23,recorded FDM
+engine_bracket,10,3,106,0.09547612,180,179,156,23,recorded FDM
+engine_bracket,10,4,106,0.09697582,248,247,224,23,recorded FDM
+engine_bracket,10,5,105,0.09719989,324,323,300,23,recorded FDM
+engine_bracket,10,6,103,0.09572279,408,407,384,23,recorded FDM
+engine_bracket,10,7,103,0.09425858,500,499,476,23,recorded FDM
+engine_bracket,10,8,103,0.0913014,600,599,576,23,recorded FDM
+engine_bracket,10,9,103,0.09086194,708,707,684,23,recorded FDM
+engine_bracket,10,10,103,0.09077791,824,823,800,23,recorded FDM
+engine_bracket,12,1,91,2.861319,91,90,52,38,recorded FDM
+engine_bracket,12,2,125,0.9509884,151,150,112,38,recorded FDM
+engine_bracket,12,3,129,1.324084,219,218,180,38,recorded FDM
+engine_bracket,12,4,129,1.345687,295,294,256,38,recorded FDM
+engine_bracket,12,5,128,1.354049,379,378,340,38,recorded FDM
+engine_bracket,12,6,127,1.355501,471,470,432,38,recorded FDM
+engine_bracket,12,7,126,1.399717,571,570,532,38,recorded FDM
+engine_bracket,12,8,126,1.377067,679,678,640,38,recorded FDM
+engine_bracket,12,9,126,1.34046,795,794,756,38,recorded FDM
+engine_bracket,12,10,126,1.173479,919,918,880,38,recorded FDM
+engine_bracket,14,1,116,0.5199193,120,119,60,59,recorded FDM
+engine_bracket,14,2,142,1.497844,188,187,128,59,recorded FDM
+engine_bracket,14,3,144,1.506164,264,263,204,59,recorded FDM
+engine_bracket,14,4,146,1.568005,348,347,288,59,recorded FDM
+engine_bracket,14,5,146,1.575575,440,439,380,59,recorded FDM
+engine_bracket,14,6,145,1.584006,540,539,480,59,recorded FDM
+engine_bracket,14,7,145,1.586474,648,647,588,59,recorded FDM
+engine_bracket,14,8,143,1.561312,764,763,704,59,recorded FDM
+engine_bracket,14,9,143,1.492394,888,887,828,59,recorded FDM
+engine_bracket,14,10,143,1.210329,1020,1019,960,59,recorded FDM
+engine_bracket,16,1,156,3.011957,162,161,68,93,recorded FDM
+engine_bracket,16,2,181,3.344604,238,237,144,93,recorded FDM
+engine_bracket,16,3,182,3.336481,322,321,228,93,recorded FDM
+engine_bracket,16,4,181,3.301314,414,413,320,93,recorded FDM
+engine_bracket,16,5,181,3.307455,514,513,420,93,recorded FDM
+engine_bracket,16,6,179,3.313379,622,621,528,93,recorded FDM
+engine_bracket,16,7,179,3.35141,738,737,644,93,recorded FDM
+engine_bracket,16,8,179,3.327495,862,861,768,93,recorded FDM
+engine_bracket,16,9,179,3.344924,994,993,900,93,recorded FDM
+engine_bracket,16,10,179,3.34529,1134,1133,1040,93,recorded FDM

@@ -1,0 +1,23 @@
+{
+  "protocol": "paper1-revision-E1-20261022-v1",
+  "domain": "triangle",
+  "q": 2,
+  "K": 5,
+  "repeat": 1,
+  "pid": 14280,
+  "fit_s": 3.2902624999987893,
+  "plan_s": 0.07796279998729005,
+  "A_s": 3.3682252999860793,
+  "solver_backend": "bounding_box_mfs_svd_arnoldi",
+  "retained_ranks": [
+    131,
+    126,
+    126
+  ],
+  "training_sources": 768,
+  "heldout_sources": 192,
+  "peak_memory_bytes": 506410496,
+  "worker_sha256": "6d46e6ac93a6c4be518f47e9a102bdfbf516d711b8f75cc2507380d2fd21fe46",
+  "timing_origin": "new_independent_cold_process",
+  "model_file": "C:\\Users\\Zexuan Xu\\Documents\\Codex\\2026-05-25\\files-mentioned-by-the-user-bin\\paper1_revision_20261021\\E1_results\\20261022_001338\\models\\triangle_q2K5_repeat1.pt"
+}

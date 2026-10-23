@@ -1,0 +1,22 @@
+[Step 2/source audit] square: M=32, mean(f)=2.655288e-06, rms(f)=7.389010e-06, |mean|/rms=3.594e-01
+test_batched_gmres (test_release.ReleaseTests.test_batched_gmres) ... ok
+test_fixed_refinement_self_convention (test_release.ReleaseTests.test_fixed_refinement_self_convention) ... C:\Users\Zexuan Xu\Documents\Codex\2026-05-25\files-mentioned-by-the-user-bin\kgnet-paper1-v3\experiments\frozen\definitions_00.py:34: UserWarning: CUDA is not available; the notebook will run with torch on CPU.
+  warnings.warn('CUDA is not available; the notebook will run with torch on CPU.')
+ok
+test_flower_model_specifications (test_release.ReleaseTests.test_flower_model_specifications) ... ok
+test_frozen_positions (test_release.ReleaseTests.test_frozen_positions) ... ok
+test_load_family_count_invariance (test_release.ReleaseTests.test_load_family_count_invariance) ... ok
+test_manifest (test_release.ReleaseTests.test_manifest) ... ok
+test_merged_fft_grid (test_release.ReleaseTests.test_merged_fft_grid) ... ok
+test_notebook_syntax (test_release.ReleaseTests.test_notebook_syntax) ... ok
+test_point_vectorized_vs_scalar (test_release.ReleaseTests.test_point_vectorized_vs_scalar) ... ok
+test_portable_revision_import (test_release.ReleaseTests.test_portable_revision_import) ... ok
+test_runtime_independent (test_release.ReleaseTests.test_runtime_independent) ... ok
+test_theta_square_boundary (test_release.ReleaseTests.test_theta_square_boundary) ... ok
+test_theta_square_symmetry (test_release.ReleaseTests.test_theta_square_symmetry) ... ok
+test_theta_triangle_boundary (test_release.ReleaseTests.test_theta_triangle_boundary) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 4.449s
+
+OK

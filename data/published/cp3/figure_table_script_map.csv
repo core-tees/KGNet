@@ -1,0 +1,20 @@
+item,script,inputs,status
+F1,replot\figure_F1.py,data/figures/F1_sources.csv; data/figures/F1_bands.csv,accepted data and images retained
+F2,replot\figure_F2.py,data/figures/F2_sources.csv; data/figures/F2_bands.csv,accepted data and images retained
+F3,replot\figure_F3.py,data/figures/F3_plot.csv,accepted data and images retained
+F5,replot\figure_F5.py,data/archive/CP1/wp1_kelvin_table2.csv; reports/paper1_cp3_figures_F5_companion_q1K2.csv,accepted data and images retained
+P1,replot\figure_P1.py,data/current/WP1/cost_curves.csv,accepted data and images retained
+F4,replot/figure_F4.py,wp2c.csv; inputs/accepted/wp2_versioned.csv,new merged-backend measurements
+Table: LGNN_error_cost,replot\table_LGNN_error_cost.py,wp2c.csv,deposited CSV
+Table: backend_pairs,replot\table_backend_pairs.py,wp2c_backend_pairs.csv,deposited CSV
+Table: training,replot\table_training.py,training_protocol.csv,deposited CSV
+Table: B1_locked_configuration,replot\table_B1_locked_configuration.py,B1_locked_configurations.csv,deposited CSV
+Table: Dirichlet_diagnosis,replot\table_Dirichlet_diagnosis.py,dirichlet_diagnosis/dirichlet_decomposition.csv,deposited CSV
+Table: Dirichlet_repair,replot\table_Dirichlet_repair.py,dirichlet_repair/boundary_repair_summary.csv,deposited CSV
+Table: summary_A1_point_sources,replot\table_summary_A1_point_sources.py,data/accepted_CP2/summary_A1_point_sources.csv,"accepted CP2 measurement, unchanged"
+Table: summary_A2_high_resolution,replot\table_summary_A2_high_resolution.py,data/accepted_CP2/summary_A2_high_resolution.csv,"accepted CP2 measurement, unchanged"
+Table: summary_A3_boundary_data,replot\table_summary_A3_boundary_data.py,data/accepted_CP2/summary_A3_boundary_data.csv,"accepted CP2 measurement, unchanged"
+Table: summary_A5_existing_GeoFNO_fp32,replot\table_summary_A5_existing_GeoFNO_fp32.py,data/accepted_CP2/summary_A5_existing_GeoFNO_fp32.csv,"accepted CP2 measurement, unchanged"
+Table: summary_LGNN_WP1,replot\table_summary_LGNN_WP1.py,data/accepted_CP2/summary_LGNN_WP1.csv,"accepted CP2 measurement, unchanged"
+F6,not re-exported,reports/paper1_cp3_figures_F6_source_map.csv,native source projects mapped; Origin export unavailable
+Figure16,reports/source_excerpts/section46_current.py,original image and plotting source,unchanged-data re-export requires saved field arrays

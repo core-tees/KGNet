@@ -1,0 +1,3 @@
+configuration,M,repeat_relative_difference,addition_relative_difference,max_abs_image_coefficient,diagnostic_only,official_GMRES_changed,official_results_changed
+accurate,128,4.442862493388157e-08,5.04701440718133e-08,1500451582.0990365,True,False,False
+cheap,128,1.902707626681352e-07,2.079961136916512e-07,969726172.2025504,True,False,False

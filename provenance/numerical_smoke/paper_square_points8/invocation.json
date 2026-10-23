@@ -1,0 +1,28 @@
+{
+  "args": {
+    "command": "run",
+    "case": "points",
+    "domain": "square",
+    "q": null,
+    "K": null,
+    "M": 128,
+    "grids": null,
+    "grid3d": null,
+    "count": 8,
+    "Ns": null,
+    "eta": null,
+    "mode": "both",
+    "method": "Geo-FNO",
+    "field": "H1",
+    "role": "accurate",
+    "seed": null,
+    "output": "outputs\\paper_square_points8",
+    "refit": false,
+    "allow_training": false,
+    "all": false,
+    "save_fields": false
+  },
+  "recorded_utc": "2026-10-23T01:32:21.708891+00:00",
+  "fresh_computation": true,
+  "accepted_inputs_modified": false
+}

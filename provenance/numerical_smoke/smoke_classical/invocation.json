@@ -1,0 +1,28 @@
+{
+  "args": {
+    "command": "run",
+    "case": "classical",
+    "domain": "square",
+    "q": null,
+    "K": null,
+    "M": 32,
+    "grids": null,
+    "grid3d": null,
+    "count": 2,
+    "Ns": 16,
+    "eta": null,
+    "mode": "B1",
+    "method": "Geo-FNO",
+    "field": "H1",
+    "role": "accurate",
+    "seed": null,
+    "output": "outputs\\smoke_classical",
+    "refit": false,
+    "allow_training": false,
+    "all": false,
+    "save_fields": false
+  },
+  "recorded_utc": "2026-10-23T01:12:31.692642+00:00",
+  "fresh_computation": true,
+  "accepted_inputs_modified": false
+}

@@ -1,0 +1,5 @@
+case,grid,q,K,N_qK,status,A_s,b_per_load_ms,peak_GPU_GiB,scatter_map_cached,E,padded_xyz,rfft_array_MiB,hypothetical_cached_scatter_MiB
+dirichlet,50x50x25,1,2,124,ok,3.32,26.9,0.627,False,0.000882,300x300x150,104,118
+mixed,50x50x25,1,2,124,ok,3.15,74.7,0.718,False,0.000692,300x300x150,104,118
+dirichlet,100x100x50,1,2,124,memory_guard_rejected,,,0.36,False,,600x600x300,827,946
+mixed,100x100x50,1,2,124,memory_guard_rejected,,,0.36,False,,600x600x300,827,946

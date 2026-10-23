@@ -1,0 +1,10 @@
+{
+  "q": 4,
+  "K": 3,
+  "M": 32,
+  "samples": 2,
+  "source_derivative_lift_error": 0.12404903915012988,
+  "boundary_only_lift_error": 1.6283363038604788e-16,
+  "nonpolynomial_full_field_mean": 0.002009051626561399,
+  "formal_timing": false
+}

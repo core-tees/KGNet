@@ -1,0 +1,22 @@
+field,M_eval,M_ref,M_check,max_relative_load_difference,max_relative_corrector_difference,source_samples,load_samples,interpolation,censoring
+H1,64,960,832,6.652554027593012e-07,0.0008415639518186,1003,50,"none: coincident cell centres, odd refinement",method errors below twice the corresponding resolution are censored
+H1,128,1152,896,9.125844088527896e-07,0.0011485883269463,1003,50,"none: coincident cell centres, odd refinement",method errors below twice the corresponding resolution are censored
+H2_theta64,64,960,832,2.141773480212152e-06,,0,50,"none: coincident cell centres, odd refinement",method errors below twice the corresponding resolution are censored
+H2_theta64,128,1152,896,2.932493711980421e-06,8.072312159143291e-06,200,50,"none: coincident cell centres, odd refinement",method errors below twice the corresponding resolution are censored
+H3_beta0.6,64,960,832,7.413948401506277e-07,,0,50,"none: coincident cell centres, odd refinement",method errors below twice the corresponding resolution are censored
+H3_beta0.6,128,1152,896,1.00643617170091e-06,1.3747275534819784e-05,200,50,"none: coincident cell centres, odd refinement",method errors below twice the corresponding resolution are censored
+H4_s0.5_l0.25_seed2026101700,64,960,832,7.087549432753497e-07,,0,50,"none: coincident cell centres, odd refinement",method errors below twice the corresponding resolution are censored
+H4_s0.5_l0.25_seed2026101700,128,1152,896,9.681206265057354e-07,1.2526513571093625e-05,200,50,"none: coincident cell centres, odd refinement",method errors below twice the corresponding resolution are censored
+H4_s0.5_l0.1_seed2026101710,64,960,832,1.3243297440235643e-06,,0,50,"none: coincident cell centres, odd refinement",method errors below twice the corresponding resolution are censored
+H4_s0.5_l0.1_seed2026101710,128,1152,896,1.804255852201544e-06,2.9812857205854105e-05,200,50,"none: coincident cell centres, odd refinement",method errors below twice the corresponding resolution are censored
+H4_s0.5_l0.1_seed2026101710,256,1280,768,3.972549703482853e-06,,0,50,"none: coincident cell centres, odd refinement",method errors below twice the corresponding resolution are censored
+H4_s1_l0.25_seed2026101720,64,960,832,1.7389000703623836e-06,,0,50,"none: coincident cell centres, odd refinement",method errors below twice the corresponding resolution are censored
+H4_s1_l0.25_seed2026101720,128,1152,896,2.3809135472913904e-06,1.547348109164985e-05,200,50,"none: coincident cell centres, odd refinement",method errors below twice the corresponding resolution are censored
+H4_s1_l0.1_seed2026101730,64,960,832,3.281247849763687e-06,,0,50,"none: coincident cell centres, odd refinement",method errors below twice the corresponding resolution are censored
+H4_s1_l0.1_seed2026101730,128,1152,896,4.490098388395256e-06,3.392827907413955e-05,200,50,"none: coincident cell centres, odd refinement",method errors below twice the corresponding resolution are censored
+H4_s1_l0.1_seed2026101730,256,1280,768,9.897156062470347e-06,,0,50,"none: coincident cell centres, odd refinement",method errors below twice the corresponding resolution are censored
+H4_s2_l0.25_seed2026101740,64,960,832,4.349400589654063e-06,,0,50,"none: coincident cell centres, odd refinement",method errors below twice the corresponding resolution are censored
+H4_s2_l0.25_seed2026101740,128,1152,896,5.972401125179805e-06,7.4952596551883716e-06,200,50,"none: coincident cell centres, odd refinement",method errors below twice the corresponding resolution are censored
+H4_s2_l0.1_seed2026101750,64,960,832,6.747274474998775e-06,,0,50,"none: coincident cell centres, odd refinement",method errors below twice the corresponding resolution are censored
+H4_s2_l0.1_seed2026101750,128,1152,896,9.224729208283212e-06,6.342761226029542e-05,200,50,"none: coincident cell centres, odd refinement",method errors below twice the corresponding resolution are censored
+H4_s2_l0.1_seed2026101750,256,1280,768,2.033913574278031e-05,,0,50,"none: coincident cell centres, odd refinement",method errors below twice the corresponding resolution are censored

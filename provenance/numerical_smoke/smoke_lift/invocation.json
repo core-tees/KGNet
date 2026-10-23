@@ -1,0 +1,28 @@
+{
+  "args": {
+    "command": "run",
+    "case": "dirichlet",
+    "domain": "circle",
+    "q": 4,
+    "K": 3,
+    "M": 32,
+    "grids": null,
+    "grid3d": null,
+    "count": 2,
+    "Ns": null,
+    "eta": null,
+    "mode": "both",
+    "method": "Geo-FNO",
+    "field": "H1",
+    "role": "accurate",
+    "seed": null,
+    "output": "outputs\\smoke_lift",
+    "refit": false,
+    "allow_training": false,
+    "all": false,
+    "save_fields": false
+  },
+  "recorded_utc": "2026-10-23T01:17:50.518270+00:00",
+  "fresh_computation": true,
+  "accepted_inputs_modified": false
+}

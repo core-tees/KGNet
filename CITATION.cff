@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the associated KGNet manuscript and the upstream baseline methods."
+type: software
+title: "KGNet: a kaleidoscopic Green's network for elliptic problems on fixed domains"
+version: 0.3.0
+license: MIT
+authors:
+  - family-names: Xu
+    given-names: Zexuan
+    orcid: "https://orcid.org/0009-0002-3592-6623"
+  - family-names: Younis
+    given-names: Rami M.
+# No unpublished DOI, repository URL or second-author ORCID is invented.
+

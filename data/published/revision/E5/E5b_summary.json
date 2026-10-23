@@ -1,0 +1,173 @@
+{
+  "rows": [
+    {
+      "comparison": "Point source, circle",
+      "M": 64,
+      "A_Sun": 36783.71556459996,
+      "A_KGNet": 95.5327250000555,
+      "b_KGNet_s": 0.0006838266999693,
+      "Sun_online_assumed_s": 0.0,
+      "N_zero_online": 53651287.44058546,
+      "scope": "Uses archived same-grid point timing; no comparable-error assertion implied",
+      "source_Sun": "C:\\Users\\Zexuan Xu\\Documents\\Codex\\2026-05-25\\files-mentioned-by-the-user-bin\\paper1_checkpoint5_results\\20261007_185910\\e3_sun_timings.csv",
+      "source_KGNet": "C:\\Users\\Zexuan Xu\\Documents\\Codex\\2026-05-25\\files-mentioned-by-the-user-bin\\paper1_checkpoint4_results\\20261006_184904\\wp1b_timings.csv"
+    },
+    {
+      "comparison": "Point source, circle",
+      "M": 128,
+      "A_Sun": 36783.71556459996,
+      "A_KGNet": 95.5049617998302,
+      "b_KGNet_s": 0.0025081994000356,
+      "Sun_online_assumed_s": 0.0,
+      "N_zero_online": 14627310.174095167,
+      "scope": "Uses archived same-grid point timing; no comparable-error assertion implied",
+      "source_Sun": "C:\\Users\\Zexuan Xu\\Documents\\Codex\\2026-05-25\\files-mentioned-by-the-user-bin\\paper1_checkpoint5_results\\20261007_185910\\e3_sun_timings.csv",
+      "source_KGNet": "C:\\Users\\Zexuan Xu\\Documents\\Codex\\2026-05-25\\files-mentioned-by-the-user-bin\\paper1_checkpoint4_results\\20261006_184904\\wp1b_timings.csv"
+    },
+    {
+      "comparison": "Distributed, flower H1",
+      "M": 64,
+      "A_Sun": 60808.2966184,
+      "A_KGNet": 344.6833170000027,
+      "b_KGNet_s": 0.0017794900001899,
+      "Sun_online_assumed_s": 0.0,
+      "N_zero_online": 33978057.36191131,
+      "scope": "Archived b already is batch wall time divided by query count; do not divide it twice",
+      "source_Sun": "C:\\Users\\Zexuan Xu\\Documents\\Codex\\2026-05-25\\files-mentioned-by-the-user-bin\\paper1_checkpoint6\\results\\20261015_162746\\amendment2\\e4_sun_loads.csv",
+      "source_KGNet": "C:\\Users\\Zexuan Xu\\Documents\\Codex\\2026-05-25\\files-mentioned-by-the-user-bin\\paper1_checkpoint6\\results\\20261015_162746\\amendment2\\e2_kgnetv_loads.csv"
+    },
+    {
+      "comparison": "Distributed, flower H1",
+      "M": 128,
+      "A_Sun": 60808.2966184,
+      "A_KGNet": 344.6833170000027,
+      "b_KGNet_s": 0.0425032500000088,
+      "Sun_online_assumed_s": 0.0,
+      "N_zero_online": 1422564.469808485,
+      "scope": "Archived b already is batch wall time divided by query count; do not divide it twice",
+      "source_Sun": "C:\\Users\\Zexuan Xu\\Documents\\Codex\\2026-05-25\\files-mentioned-by-the-user-bin\\paper1_checkpoint6\\results\\20261015_162746\\amendment2\\e4_sun_loads.csv",
+      "source_KGNet": "C:\\Users\\Zexuan Xu\\Documents\\Codex\\2026-05-25\\files-mentioned-by-the-user-bin\\paper1_checkpoint6\\results\\20261015_162746\\amendment2\\e2_kgnetv_loads.csv"
+    },
+    {
+      "comparison": "Point, flower H1",
+      "M": 64,
+      "A_Sun": 60808.2966184,
+      "A_KGNet": 344.6833170000027,
+      "b_KGNet_s": 0.0030309899999701,
+      "Sun_online_assumed_s": 0.0,
+      "N_zero_online": 19948470.071493622,
+      "scope": "Archived b already is batch wall time divided by query count; do not divide it twice",
+      "source_Sun": "C:\\Users\\Zexuan Xu\\Documents\\Codex\\2026-05-25\\files-mentioned-by-the-user-bin\\paper1_checkpoint6\\results\\20261015_162746\\amendment2\\e4_sun_sources.csv",
+      "source_KGNet": "C:\\Users\\Zexuan Xu\\Documents\\Codex\\2026-05-25\\files-mentioned-by-the-user-bin\\paper1_checkpoint6\\results\\20261015_162746\\amendment2\\e3_kgnetv_sources.csv"
+    },
+    {
+      "comparison": "Point, flower H1",
+      "M": 128,
+      "A_Sun": 60808.2966184,
+      "A_KGNet": 344.6833170000027,
+      "b_KGNet_s": 0.041949816999986,
+      "Sun_online_assumed_s": 0.0,
+      "N_zero_online": 1441331.9920184677,
+      "scope": "Archived b already is batch wall time divided by query count; do not divide it twice",
+      "source_Sun": "C:\\Users\\Zexuan Xu\\Documents\\Codex\\2026-05-25\\files-mentioned-by-the-user-bin\\paper1_checkpoint6\\results\\20261015_162746\\amendment2\\e4_sun_sources.csv",
+      "source_KGNet": "C:\\Users\\Zexuan Xu\\Documents\\Codex\\2026-05-25\\files-mentioned-by-the-user-bin\\paper1_checkpoint6\\results\\20261015_162746\\amendment2\\e3_kgnetv_sources.csv"
+    }
+  ],
+  "formula": "N0=(A_Sun-A_KGNet)/b_KGNet with Sun b set to zero; cost algebra, not an accuracy comparison",
+  "author_circle": {
+    "seed": 20261007,
+    "original_git_commit": "b867c0e3991ce448c8f9e9a8fc75df01f6181252",
+    "original_script_sha256": "3c3f1b9273c298cbe7ea514acdcdbb56c9559cfbb57a60fd23b13cc2bc539c30",
+    "author_checkpoint_sha256": "8d5b58aea69a9573642a073e924b3c9ce01abd5ce83ec603f9efe8e0aaacaddb",
+    "precision": "float64",
+    "width": 40,
+    "depth": 3,
+    "README_depth": 4,
+    "epochs": 30000,
+    "author_log_rows": 30000,
+    "author_log_best": 4.87e-06,
+    "author_log_best_epoch": 19138,
+    "author_log_final": 7.2e-06,
+    "teacher_comparison_value": 4.87e-06,
+    "mathematical_changes": "none: original train_epoch/test_epoch, model, data and optimizer unchanged",
+    "administrative_changes": "Seed recorded; figures skipped; atomic epoch-boundary checkpoint and append-only CSV; true resume after scheduler step",
+    "author_best_selection": "minimum TRAIN loss (preserved); additional best TEST checkpoint only for gate diagnosis",
+    "train_epoch_note": "Original cumulative-within-epoch loss reporting retained exactly"
+  },
+  "author_flower": {
+    "commit": "b867c0e3991ce448c8f9e9a8fc75df01f6181252",
+    "python_inventory": [
+      "Exp_Helmholtz1D/AcItd_IteM_Helmholtz1D/Data/Models/FcNet/FcNet.py",
+      "Exp_Helmholtz1D/AcItd_IteM_Helmholtz1D/Data/Models/FcNet/__init__.py",
+      "Exp_Helmholtz1D/AcItd_IteM_Helmholtz1D/load_Neural_Preconditioner_Helmholtz1D.py",
+      "Exp_Helmholtz1D/SgEncd_Green_Helmholtz1D/Data/Models/FcNet/FcNet.py",
+      "Exp_Helmholtz1D/SgEncd_Green_Helmholtz1D/Data/Models/FcNet/__init__.py",
+      "Exp_Helmholtz1D/SgEncd_Green_Helmholtz1D/Train_SgEncd_Green_Helmholtz1D/DataSets/Line1D/Exact_Solution.py",
+      "Exp_Helmholtz1D/SgEncd_Green_Helmholtz1D/Train_SgEncd_Green_Helmholtz1D/DataSets/Line1D/Sample_Points.py",
+      "Exp_Helmholtz1D/SgEncd_Green_Helmholtz1D/Train_SgEncd_Green_Helmholtz1D/DataSets/Line1D/__init__.py",
+      "Exp_Helmholtz1D/SgEncd_Green_Helmholtz1D/Train_SgEncd_Green_Helmholtz1D/Models/FcNet/FcNet.py",
+      "Exp_Helmholtz1D/SgEncd_Green_Helmholtz1D/Train_SgEncd_Green_Helmholtz1D/Models/FcNet/__init__.py",
+      "Exp_Helmholtz1D/SgEncd_Green_Helmholtz1D/Train_SgEncd_Green_Helmholtz1D/Utils/__init__.py",
+      "Exp_Helmholtz1D/SgEncd_Green_Helmholtz1D/Train_SgEncd_Green_Helmholtz1D/Utils/helper.py",
+      "Exp_Helmholtz1D/SgEncd_Green_Helmholtz1D/Train_SgEncd_Green_Helmholtz1D/train_SgEncd_Green_Helmholtz1D.py",
+      "Exp_Helmholtz1D/SgEncd_Green_Helmholtz1D/load_DownStreamTask_SgEncd_Green_Helmholtz1D.py",
+      "Exp_Poisson1D/Acltd_IteM_Poisson1D/Data/Models/FcNet/FcNet.py",
+      "Exp_Poisson1D/Acltd_IteM_Poisson1D/Data/Models/FcNet/__init__.py",
+      "Exp_Poisson1D/Acltd_IteM_Poisson1D/load_Neural_Preconditioner_Poisson1D.py",
+      "Exp_Poisson1D/SgEncd_Green_Poisson1D/Data/Models/FcNet/FcNet.py",
+      "Exp_Poisson1D/SgEncd_Green_Poisson1D/Data/Models/FcNet/__init__.py",
+      "Exp_Poisson1D/SgEncd_Green_Poisson1D/Train_SgEncd_Green_Poisson1D/DataSets/Line1D/Exact_Solution.py",
+      "Exp_Poisson1D/SgEncd_Green_Poisson1D/Train_SgEncd_Green_Poisson1D/DataSets/Line1D/Sample_Points.py",
+      "Exp_Poisson1D/SgEncd_Green_Poisson1D/Train_SgEncd_Green_Poisson1D/DataSets/Line1D/__init__.py",
+      "Exp_Poisson1D/SgEncd_Green_Poisson1D/Train_SgEncd_Green_Poisson1D/Models/FcNet/FcNet.py",
+      "Exp_Poisson1D/SgEncd_Green_Poisson1D/Train_SgEncd_Green_Poisson1D/Models/FcNet/__init__.py",
+      "Exp_Poisson1D/SgEncd_Green_Poisson1D/Train_SgEncd_Green_Poisson1D/Utils/Extractor.py",
+      "Exp_Poisson1D/SgEncd_Green_Poisson1D/Train_SgEncd_Green_Poisson1D/Utils/__init__.py",
+      "Exp_Poisson1D/SgEncd_Green_Poisson1D/Train_SgEncd_Green_Poisson1D/Utils/conv1D.py",
+      "Exp_Poisson1D/SgEncd_Green_Poisson1D/Train_SgEncd_Green_Poisson1D/Utils/eigensolver.py",
+      "Exp_Poisson1D/SgEncd_Green_Poisson1D/Train_SgEncd_Green_Poisson1D/Utils/helper.py",
+      "Exp_Poisson1D/SgEncd_Green_Poisson1D/Train_SgEncd_Green_Poisson1D/train_SgEncd_Green_Poisson1D.py",
+      "Exp_Poisson1D/SgEncd_Green_Poisson1D/load_DownStreamTask_SgEncd_Green_Poisson1D.py",
+      "Exp_Poisson2D/Acltd_IteM_Poisson2D/Data/Models/FcNet/FcNet.py",
+      "Exp_Poisson2D/Acltd_IteM_Poisson2D/Data/Models/FcNet/__init__.py",
+      "Exp_Poisson2D/Acltd_IteM_Poisson2D/load_Neural_Preconditioner_Poisson2D.py",
+      "Exp_Poisson2D/SgEncd_Green_Poisson2D/Data/Models/FcNet/FcNet.py",
+      "Exp_Poisson2D/SgEncd_Green_Poisson2D/Data/Models/FcNet/__init__.py",
+      "Exp_Poisson2D/SgEncd_Green_Poisson2D/Train_SgEncd_Green_Poisson2D/DataSets/Disc2D/Exact_Solution.py",
+      "Exp_Poisson2D/SgEncd_Green_Poisson2D/Train_SgEncd_Green_Poisson2D/DataSets/Disc2D/Sample_Points.py",
+      "Exp_Poisson2D/SgEncd_Green_Poisson2D/Train_SgEncd_Green_Poisson2D/DataSets/Disc2D/__init__.py",
+      "Exp_Poisson2D/SgEncd_Green_Poisson2D/Train_SgEncd_Green_Poisson2D/Models/FcNet/FcNet.py",
+      "Exp_Poisson2D/SgEncd_Green_Poisson2D/Train_SgEncd_Green_Poisson2D/Models/FcNet/__init__.py",
+      "Exp_Poisson2D/SgEncd_Green_Poisson2D/Train_SgEncd_Green_Poisson2D/Utils/__init__.py",
+      "Exp_Poisson2D/SgEncd_Green_Poisson2D/Train_SgEncd_Green_Poisson2D/Utils/helper.py",
+      "Exp_Poisson2D/SgEncd_Green_Poisson2D/Train_SgEncd_Green_Poisson2D/train_SgEncd_Green_Poisson2D.py",
+      "Exp_Poisson2D/SgEncd_Green_Poisson2D/load_DownStreamTask_SgEncd_Green_Poisson2D.py"
+    ],
+    "eq43_script_found": false,
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "fcd5108eedc1d9dd36607b3a2fbec54f70d43f88272cde7387748a0bc8328633"
+      },
+      {
+        "path": "Exp_Poisson2D/SgEncd_Green_Poisson2D/Train_SgEncd_Green_Poisson2D/train_SgEncd_Green_Poisson2D.py",
+        "sha256": "6d954eaee79418c298d9a79b661dc68b842f564ce877bdc7355b93e7b4cc9f80"
+      },
+      {
+        "path": "Exp_Poisson2D/SgEncd_Green_Poisson2D/Train_SgEncd_Green_Poisson2D/Models/FcNet/FcNet.py",
+        "sha256": "571f6ba2fa0ed6f04ddf4dc7f7b3e78a93ff3d55c211b83bb0ab5d122d67055e"
+      },
+      {
+        "path": "Exp_Poisson2D/SgEncd_Green_Poisson2D/Train_SgEncd_Green_Poisson2D/DataSets/Disc2D/Sample_Points.py",
+        "sha256": "95cb9c08d5e968a1465c1fd2021fe17c1c7da0fc834bb6c2151025331f1f96e4"
+      },
+      {
+        "path": "Exp_Poisson2D/SgEncd_Green_Poisson2D/Train_SgEncd_Green_Poisson2D/DataSets/Disc2D/Exact_Solution.py",
+        "sha256": "679e7c57167890180c9f9f8a9692fc952837cd66cd90bdad1b1e2404ec2ae692"
+      }
+    ],
+    "paper_table3": "N_R=640, N_S=200, N_B=640, M=160; six hidden Tanh applications",
+    "author_mapping": "FcNet depth=3 blocks, two Linear/Tanh applications per block; eight Linear maps including input/output"
+  },
+  "no_new_Sun_training": true
+}

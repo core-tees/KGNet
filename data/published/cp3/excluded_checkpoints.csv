@@ -1,0 +1,8 @@
+file,bytes,reason
+point_addendum\models\bracket_q10_K2.pt,97178,Model or training checkpoint excluded from small delivery; reproducible source and protocols included
+point_addendum\models\geofno_pointsource_circle_M64.pt,12125365,Model or training checkpoint excluded from small delivery; reproducible source and protocols included
+point_addendum\models\geofno_pointsource_square_M64.pt,12125365,Model or training checkpoint excluded from small delivery; reproducible source and protocols included
+point_addendum\models\geofno_pointsource_triangle_M64.pt,12125493,Model or training checkpoint excluded from small delivery; reproducible source and protocols included
+point_addendum\references\geofno_point_labels_circle_M64.pt,44067708,Model or training checkpoint excluded from small delivery; reproducible source and protocols included
+point_addendum\references\geofno_point_labels_square_M64.pt,55901948,Model or training checkpoint excluded from small delivery; reproducible source and protocols included
+point_addendum\references\geofno_point_labels_triangle_M64.pt,27542230,Model or training checkpoint excluded from small delivery; reproducible source and protocols included

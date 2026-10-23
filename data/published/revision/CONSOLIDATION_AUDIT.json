@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "scope": "Read-only completeness, provenance and accounting checks; not a scientific all-gates-pass assertion",
+  "E0_selected_sources": 9,
+  "E0_basis_variants": 6,
+  "E0_cold_fits": 18,
+  "E1a_source_records": 4000,
+  "E1b_model_configurations": 15,
+  "E3_point_records": 3000,
+  "E3_distributed_records": 600,
+  "E3_inclusion_passed": false,
+  "E2_cold_records": 9,
+  "E4_cold_records": 12,
+  "E4_solved_case_grids": 2,
+  "E4_guard_rejected_case_grids": 2,
+  "E4_observed_allocation_OOM": false,
+  "E5a_distributed_label_records": 300,
+  "E5c_completed_estimates": 5,
+  "E5c_below_one": 4,
+  "new_computations": false,
+  "input_and_code_hashes_verified": true
+}

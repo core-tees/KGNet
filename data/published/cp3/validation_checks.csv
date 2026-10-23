@@ -1,0 +1,73 @@
+check,configuration,status
+20 synchronized host-to-host batch means,wp2c_circle_q2_K3_M128_timings,pass
+20 synchronized host-to-host batch means,wp2c_circle_q2_K3_M256_timings,pass
+20 synchronized host-to-host batch means,wp2c_circle_q2_K3_M512_timings,pass
+20 synchronized host-to-host batch means,wp2c_circle_q4_K3_M128_timings,pass
+20 synchronized host-to-host batch means,wp2c_circle_q4_K3_M256_timings,pass
+20 synchronized host-to-host batch means,wp2c_circle_q4_K3_M512_timings,pass
+20 synchronized host-to-host batch means,wp2c_circle_q16_K3_M128_timings,pass
+20 synchronized host-to-host batch means,wp2c_triangle_q2_K3_M128_timings,pass
+20 synchronized host-to-host batch means,wp2c_triangle_q2_K3_M256_timings,pass
+20 synchronized host-to-host batch means,wp2c_triangle_q2_K3_M512_timings,pass
+20 synchronized host-to-host batch means,wp2c_triangle_q4_K5_M128_timings,pass
+20 synchronized host-to-host batch means,wp2c_triangle_q4_K5_M256_timings,pass
+20 synchronized host-to-host batch means,wp2c_triangle_q4_K5_M512_timings,pass
+20 synchronized host-to-host batch means,wp2c_triangle_q16_K3_M128_timings,pass
+20 synchronized host-to-host batch means,wp2c_triangle_q16_K3_M256_timings,pass
+20 synchronized host-to-host batch means,wp2c_triangle_q16_K3_M512_timings,pass
+20 synchronized host-to-host batch means,wp2c_triangle_q16_K5_M128_timings,pass
+three independent cold-process measurements,circle_q2_K3_M128_merged,pass
+three independent cold-process measurements,circle_q2_K3_M128_parity,pass
+three independent cold-process measurements,circle_q4_K3_M128_merged,pass
+three independent cold-process measurements,circle_q4_K3_M128_parity,pass
+three independent cold-process measurements,circle_q16_K3_M128_merged,pass
+three independent cold-process measurements,circle_q16_K3_M128_parity,pass
+three independent cold-process measurements,square_q1_K3_M128_merged,pass
+three independent cold-process measurements,square_q1_K3_M128_parity,pass
+three independent cold-process measurements,square_q16_K3_M128_merged,pass
+three independent cold-process measurements,square_q16_K3_M128_parity,pass
+three independent cold-process measurements,triangle_q2_K3_M128_merged,pass
+three independent cold-process measurements,triangle_q2_K3_M128_parity,pass
+three independent cold-process measurements,triangle_q4_K5_M128_merged,pass
+three independent cold-process measurements,triangle_q4_K5_M128_parity,pass
+three independent cold-process measurements,triangle_q16_K3_M128_merged,pass
+three independent cold-process measurements,triangle_q16_K3_M128_parity,pass
+three independent cold-process measurements,triangle_q16_K5_M128_merged,pass
+three independent cold-process measurements,triangle_q16_K5_M128_parity,pass
+accepted coefficient bytes unchanged,models\circle_q16_K3.pt,pass
+accepted coefficient bytes unchanged,models\circle_q4_K3.pt,pass
+accepted coefficient bytes unchanged,models\square_q16_K3.pt,pass
+accepted coefficient bytes unchanged,models\square_q1_K3.pt,pass
+accepted coefficient bytes unchanged,models\triangle_q16_K5.pt,pass
+accepted coefficient bytes unchanged,models\triangle_q4_K5.pt,pass
+paired backend relative discrepancy below 1e-7,circle_q2_K3,pass
+paired backend relative discrepancy below 1e-7,circle_q4_K3,pass
+paired backend relative discrepancy below 1e-7,circle_q16_K3,pass
+paired backend relative discrepancy below 1e-7,square_q1_K3,pass
+paired backend relative discrepancy below 1e-7,square_q16_K3,pass
+paired backend relative discrepancy below 1e-7,triangle_q2_K3,pass
+paired backend relative discrepancy below 1e-7,triangle_q4_K5,pass
+paired backend relative discrepancy below 1e-7,triangle_q16_K3,pass
+paired backend relative discrepancy below 1e-7,triangle_q16_K5,pass
+accepted measurement retained,circle_q4_K3_M64,pass
+accepted offline median agrees with three original cold records,methodLGNN_domaincircle_q4_K3_M64_v2_r,pass
+accepted measurement retained,circle_q16_K3_M64,pass
+accepted offline median agrees with three original cold records,methodLGNN_domaincircle_q16_K3_M64_v2_r,pass
+accepted measurement retained,triangle_q4_K5_M64,pass
+accepted offline median agrees with three original cold records,methodLGNN_domaintriangle_q4_K5_M64_v2_r,pass
+accepted measurement retained,triangle_q16_K5_M64,pass
+accepted offline median agrees with three original cold records,methodLGNN_domaintriangle_q16_K5_M64_v2_r,pass
+accepted measurement retained,square_q1_K3_M64,pass
+accepted offline median agrees with three original cold records,methodLGNN_domainsquare_q1_K3_M64_v2_r,pass
+accepted measurement retained,square_q16_K3_M64,pass
+accepted offline median agrees with three original cold records,methodLGNN_domainsquare_q16_K3_M64_v2_r,pass
+accepted measurement retained,square_q1_K3_M512,pass
+accepted offline median agrees with three original cold records,methodLGNN_domainsquare_q1_K3_M512_v2_r,pass
+accepted measurement retained,circle_q16_K3_M256,pass
+accepted offline median agrees with three original cold records,methodLGNN_domaincircle_q16_K3_M256_v2_r,pass
+accepted measurement retained,circle_q16_K3_M512,pass
+accepted offline median agrees with three original cold records,methodLGNN_domaincircle_q16_K3_M512_v2_r,pass
+accepted measurement retained,triangle_q16_K5_M256,pass
+accepted offline median agrees with three original cold records,methodLGNN_domaintriangle_q16_K5_M256_v2_r,pass
+accepted measurement retained,triangle_q16_K5_M512,pass
+accepted offline median agrees with three original cold records,methodLGNN_domaintriangle_q16_K5_M512_v2_r,pass
