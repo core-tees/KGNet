@@ -140,6 +140,14 @@ def train_extra(args,out):
     host_check(out);out=runtime.prepare(out);ns=runtime.recorded(out)
     if args.case=='neural-point':
         import paper1_cp3_point_geofno as N
+        from paper1_checkpoint4 import timing
+        from paper1_cp3_sw_point import free_field
+        from .references import corrector as reference
+        if args.domain not in ('circle','square','triangle') or args.M not in (None,64):
+            raise ValueError('The published analytic point recipes use disc/square/triangle at M=64')
+        # Do not resume a checkpoint created under the superseded FD recipe.
+        out = runtime.prepare(out / 'analytic-point')
+        ns = runtime.recorded(out)
         data=N.dataset(out,ns,args.domain)
         torch.set_default_dtype(torch.float32)
         new=N.namespace(out,ns,data);new['GEOFNO_EARLY_STOP_TARGET']=-1.
@@ -147,12 +155,22 @@ def train_extra(args,out):
         torch.save(dict(model=entry['model'].state_dict(),iphi=entry['iphi'].state_dict()),out/'models/point_geofno.pt')
         entry['_g47_namespace']=new
         corrector=N.infer_corrector(entry,data,data['f_test']).double().cpu().numpy()
-        from .references import corrector as reference
         exact=reference(args.domain,data['target'],data['test_sources'])
         errors=np.linalg.norm(corrector-exact,axis=1)/np.linalg.norm(exact,axis=1)
-        pd.DataFrame({'source_id':np.arange(len(errors)),'corrector_error':errors}).to_csv(out/'point_errors.csv',index=False)
+        xi = data['test_sources']
+        from paper1_cp3_point_addendum import edge_metadata, geometry
+        distance, _ = edge_metadata(geometry(ns,args.domain),xi)
+        pd.DataFrame(dict(source_id=np.arange(len(errors)),xi_x=xi[:,0],xi_y=xi[:,1],
+                          corrector_error=errors,distance_to_boundary=distance)).to_csv(out/'point_errors.csv',index=False)
         entry['history'].to_csv(out/'training_history.csv',index=False)
-        return {k:v for k,v in entry.items() if isinstance(v,(str,int,float,bool))}
+        def predict():
+            encoded = N.encode_source(data['target'],xi)
+            return N.infer_corrector(entry,data,encoded).double().numpy() + free_field(data['target'],xi)
+        measured = timing(out,'analytic_point',predict,len(xi),True)
+        return dict(outputs=str(out),label_reference=data['label_reference'],dataset_sha256=data['dataset_sha256'],
+                    epochs=entry['epochs_completed'],stop_reason=entry['early_stop_reason'],
+                    median=float(np.median(errors)),p95=float(np.percentile(errors,95)),
+                    A_s=entry['offline_time_s']+data['generation_time_s'],labels_s=data['generation_time_s'],**measured)
     D,_,_=runtime.flower()
     if args.case=='neural-flower':
         import cp6_neural as N
@@ -171,30 +189,6 @@ def train_extra(args,out):
         S.authorize=flower_setup
         return S.train(out)
     raise ValueError(args.case)
-
-
-def fdm_point(args,out):
-    """The paper's B2c is SW + reused sparse LU, not a renamed AMG solve."""
-    from . import references
-    ns=runtime.recorded(out)
-    import paper1_cp3_point_addendum as A
-    import paper1_cp3_sw_point as SW
-    geom=A.geometry(ns,args.domain);M=args.M or 128
-    evaluation_M=args.eval_M or 128
-    targets=A.target_points(ns,args.domain,evaluation_M)
-    xi=kgnet.test_sources(args.domain,args.count or (200 if args.domain=='bracket' else 1000))
-    system=SW.build_system(geom,M)
-    prediction=SW.predict(system,xi,targets,route='corrector')
-    if args.domain=='bracket':
-        if evaluation_M!=128:raise ValueError('The deposited bracket reference has M128 receivers')
-        with np.load(kgnet.DATA/'bracket_reference.npz') as f:
-            exact=f['fine'][:len(xi)];free=f['free'][:len(xi)]
-    else:
-        free=references.phi(targets,xi);exact=free+references.corrector(args.domain,targets,xi)
-    error=np.linalg.norm(prediction-exact,axis=1)/np.linalg.norm(exact-free,axis=1)
-    pd.DataFrame({'query':np.arange(len(xi)),'corrector_error':error}).to_csv(out/'B2c_errors.csv',index=False)
-    return dict(method='B2c',M=M,evaluation_grid_M=evaluation_M,sources=len(xi),median=float(np.median(error)),p95=float(np.quantile(error,.95)),
-        factorization='Shortley-Weller, reused COLAMD sparse LU (not AMG)',formal_timing=False)
 
 
 def sun_evaluate(args,out):

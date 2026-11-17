@@ -40,20 +40,12 @@ python -m kgnet_paper run refit --domain circle --q 16 --K 3 --M 128 --count 100
 python -m kgnet_paper run ranks --domain square --q 1 --K 3
 python -m kgnet_paper run compression --domain circle --q 16 --K 3 --allow-training
 
-# Classical comparisons; eta/N_s are prescribed or selected only on tuning loads
-python -m kgnet_paper run classical --domain circle --mode B1 --M 128 --Ns 32 --eta 4
-python -m kgnet_paper run classical --domain square --mode M --M 128 --Ns 512 --eta 4
-python -m kgnet_paper run classical --domain square --mode M+I --M 64 --Ns 256 --eta 4
-python -m kgnet_paper run classical --domain circle --mode B2c --M 32 --eval-M 64
-python -m kgnet_paper run classical --domain triangle --mode B2c --M 32 --eval-M 64
-
 # Flower, selected accurate or cheap model; do not refit per coefficient field
 python -m kgnet_paper run variable --domain flower --role accurate --field H1 --M 64
 python -m kgnet_paper run variable --domain flower --role accurate --field H1 --M 128 --mode jcp-load --save-fields
 python -m kgnet_paper run variable --domain flower --role accurate --field H1 --M 128 --mode jcp-point --save-fields
 python -m kgnet_paper run variable --domain flower --role accurate --field H1 --M 128 --mode point
 python -m kgnet_paper run variable --domain flower --role accurate --all --M 64
-python -m kgnet_paper run variable-classical --domain flower --field H1 --M 64
 
 # Same-device timing and 3D require the specified CUDA path
 python -m kgnet_paper run benchmark --domain square --M 128
@@ -73,13 +65,12 @@ Reference grids: 64 -> 960/check832, 128 ->1152/check896, 256 ->1280/check768. E
 
 The E3 mixed-triangle experiment from the revision work was not included as a passed result in this paper. It is not an advertised reproduction target.
 
-For the matched flower classical rows, omitting `--Ns` and `--eta` loads the published selection: Ns=64, eta=0.5 for B1-V distributed loads and eta=1.0 for M-V point loads, at M64/128. Explicit overrides are new configurations, not the selected paper rows. Constant-coefficient B2c can be run with `classical --mode B2c`; `--M` sets its solve mesh and `--eval-M` sets the receiver grid (default128). It uses the recorded Shortley-Weller stencil and reused COLAMD sparse LU, **not** AMG. This naming distinction is retained from the final manuscript.
-
 ## Learned Baselines
 
 ```powershell
 python -m kgnet_paper run neural-distributed --domain circle --method Geo-FNO --seed 20261009 --allow-training --output outputs/geofno_circle_s20261009
 python -m kgnet_paper run neural-distributed --domain square --method FNO --seed 20261009 --allow-training --output outputs/fno_square_s20261009
+python -m kgnet_paper run neural-distributed --domain square --method FNO --M 128 --seed 20261009 --allow-training --output outputs/fno_square_M128_s20261009
 python -m kgnet_paper run neural-point --domain circle --allow-training --output outputs/geofno_point_circle
 python scripts/fetch_upstream.py --sun
 python -m kgnet_paper run sun --domain circle --allow-training --output outputs/sun_original
@@ -91,9 +82,11 @@ python -m kgnet_paper run sun-flower --domain flower --allow-training --output o
 python -m kgnet_paper run sun-flower-evaluate --domain flower --M 64 --output outputs/flower_sun
 ```
 
-Distributed Geo-FNO selected (width,modes): disc (32,16), square (32,20), triangle (64,16). Square plain FNO: (64,16). Repeat selected fits with seeds 20261009/10/11. Physical and latent grids are both 64, not a hidden 40x40 grid. The point Geo-FNO target stop is disabled; epoch limit 500, other stopping rules unchanged. Flower selected seeds: 20261015/21/22, load (32,16), point and coefficient-conditioned (32,12). Sun's original disc script runs the specified 30,000 epochs; its flower adaptation retains the stated Eq.43/44 loss. Resume files are local outputs and excluded from Git.
+Distributed Geo-FNO selected (width,modes): disc (32,16), square (32,20), triangle (32,16). Square plain FNO: (64,16). Repeat at M=64 with seeds 20261009/10/11; M=128 plain FNO uses seed 20261009. The constant-coefficient distributed recipe evaluates the analytic MMS at the original cell centres and uses the same physical and latent grid. Point Geo-FNO uses the archived split of 1000/200/1000 physical sources and analytic correctors at M=64; the accuracy-target stop is disabled, with the original 500-epoch limit and validation patience. Detached restart files go only into local run outputs.
 
-The frozen selected architectures reproduce the **reported configuration**, not the earlier architecture-selection search. All validation-sweep records and original search functions are retained for audit. Use the same seeds/validation rules before comparing a different architecture; never select on the 50/1000 test cases.
+The flower recipes retain the manuscript's M=64 Shortley-Weller training-label protocol for H1 and H4. Selected seeds: 20261015/21/22 for load (32,16) and coefficient-conditioned (32,12); point H1 uses one seed and (32,12). The optional refined-label controls B1/B2 are not manuscript reproduction targets in this version. Sun's original disc script uses 30,000 epochs; its flower adaptation retains the stated variable-coefficient loss.
+
+The commands above reproduce one fit of the **reported configuration**. For constant-coefficient distributed offline timing, run each seed in three separate invocations with distinct output directories. Take the median per seed, then the median across seeds. Archived fit/validation records and timings are under `data/published/analytic_labels`; they are not produced by replaying the comparison table. Use validation, never the test loads or sources, to select an architecture.
 
 ## Timing and Memory
 

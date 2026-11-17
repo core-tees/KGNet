@@ -1,6 +1,13 @@
 # Release Verification Scope
 
-Assembly date: 2026-10-22. Scientific inputs and accepted results were retained; the original notebooks and result directories were not overwritten.
+## Current Manuscript Refresh (2026-11-17)
+
+The constant-coefficient target generators were checked on all seven reported
+dataset/domain/grid combinations. Their input/target SHA-256 values match the
+accepted analytic-label fit records exactly. Comparison tables and figure data
+are copied from completed runs. No full neural training or production timing
+was repeated for this refresh. The smoke results below are from the original
+assembly of 2026-10-22, with out-of-scope cases omitted here.
 
 ## Passed
 
@@ -11,7 +18,6 @@ Assembly date: 2026-10-22. Scientific inputs and accepted results were retained;
 - Fresh square q=1,K=3, M128, the first eight frozen sources: maximum absolute difference of corrector-error values from the archived theta-rescored rows **2.43e-17**.
 - Separate merged and historical per-cell/parity implementations were actually evaluated, not compared to an alias of the same function. A small M16, one-load check gave relative difference **7.00e-14**.
 - Nonzero Dirichlet CPU smoke: analytic image-derivative route and independent boundary-only Poisson lift execute separately; the lift alone agreed with its reference to about **1.6e-16** in that small check. No claim that the learned source derivative is thereby accurate.
-- Classical B1, fixed-source MFS, and SW/LU B2c small numerical recipes executed. The updated coarse-grid ghost interpolation from the accepted checkpoint is used for B2c.
 - A raw/stacked square rank study executed and saved separately from solver retained rank.
 
 All of the above numerical smoke runs used CPU with CUDA hidden to avoid competing with the user's GPU jobs. No CPU time was substituted into a published GPU cost table.

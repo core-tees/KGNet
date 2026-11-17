@@ -1,6 +1,6 @@
 # Manuscript and Supplement Map
 
-This map targets `Zexuan_Xu_paper1_v3.pdf` and `Zexuan_Xu_paper1_supplementary.pdf` identified in `provenance/manuscripts.json`, not the older Section 4 numbering. Run commands are `python -m kgnet_paper run RECIPE ...`. Published data are under `data/published`; `scripts/archive_index.py` lists every deposited file and its columns. A diagram or mathematical definition is not a numerical experiment.
+This map targets `KGNet_Zexuan_Xu_1_humanized_v2.pdf` and Online Resource 1 (`ESM_1.pdf`), identified in `provenance/manuscripts.json`. Run commands are `python -m kgnet_paper run RECIPE ...`. Published data are under `data/published`; `scripts/archive_index.py` lists deposited files and columns. The manuscript scope excludes the superseded constant-coefficient FD training and classical benchmark tables.
 
 | Paper item | Fresh numerical recipe | Deposited evidence / note |
 |---|---|---|
@@ -10,10 +10,10 @@ This map targets `Zexuan_Xu_paper1_v3.pdf` and `Zexuan_Xu_paper1_supplementary.p
 | Table 3: reciprocity and source-cell jumps | `structural` for circle(4,3),(16,3), triangle(4,5),(16,5), square(1,3),(16,3) | Frozen 2,000 pairs; source-face sets where q>1; no new random pairs |
 | Table 4 and Figure 4: point loads | `points --domain ... --q ... --K ... --M 128 --count 1000` | `cp5/wp1b_pointload_L_theta.csv`; group/band records in `cp5/wp1b_bands_theta.csv` |
 | Table 5: q dependence | `grid` (M256,50 loads) and `points` (M256,count200); q=1,2,4,8,16, K=3 disc/square, K=5 triangle | `revision/E1/T2.csv` and `E1b_*` per-source/load records; missing frozen q values require `--refit --allow-training` |
-| Table 6: distributed learned comparisons | `neural-distributed`, `sun`, plus `grid` | `cp5/e1_geofno_selected.csv`, `e2_fno.csv`, `e3_sun_distributed.csv`, `wp2e.csv` |
-| Table 7: learned point comparisons | `neural-point`, `sun` + retained Sun point evaluator; `points` for KGNet | `cp5/e3_sun_point_summary_EN.csv`, `cp4/wp1b_geofno_pointsource.csv`, theta rescoring in `cp5/` |
-| Figure 5: learned accuracy/cost | Replot deposited Tables 6-7 | Do not infer training time from a test-only inference run |
-| Table 8: KGNet grid, cost, storage | `grid`, `benchmark`, selected cold fitting functions | `cp3/wp2c.csv`, `cp4/wp2d.csv`, `revision/E1/T2.csv`; new timing != archived timing |
+| Table 6: KGNet grid, cost, storage | `grid`, `benchmark`, selected cold fitting functions | `cp3/wp2c.csv`, `revision/E1/T2.csv`; new timing differs from archived timing |
+| Table 7: learned point comparisons | `neural-point`, `sun`, `sun-evaluate`, and `points` | Analytic correctors at M=64, `analytic_labels/A_paper_summary.csv` and `cp5/e3_sun_point_summary_EN.csv` |
+| Table 8: distributed learned comparisons | `neural-distributed`, `sun`, `sun-evaluate`, and `grid` | Analytic MMS targets at M=64 (plain square FNO also at M=128); `analytic_labels/A_paper_summary.csv`, `cp5/e3_sun_distributed.csv` |
+| Figure 5: learned accuracy/cost | Replot deposited Tables 7-8 | `analytic_labels/Fig5_replacement_plot_data.csv`; no training needed to reproduce the published plot data |
 | Table 9: coefficient families | `experiments/flower/cp6/materials/cp6_definitions.py` | Definition/seeds, no training |
 | Tables 10-11: flower H1/all 30 fields | `variable`, `neural-flower`, `sun-flower` | Latest `cp6/` amended per-load/per-source CSV plus neural summaries in `cp6/` |
 | Figures 6-7,12: flower fields/coefficient families/convergence/cost | `variable --save-fields` and supplied field inputs; use archived arrays for paper layout | `cp6/F8_panels.npz`, `cp6/` amended tables. `variable` emits fresh error records; legacy F8 plotting code remains in flower sources |
@@ -22,7 +22,6 @@ This map targets `Zexuan_Xu_paper1_v3.pdf` and `Zexuan_Xu_paper1_supplementary.p
 | Table 13: merged/per-cell equivalence | `backend` (M32); `benchmark` and retained oracle timing functions | Retained `experiments/parity_oracle` is an actual separate evaluator; archived fixed/CP data contain the prior comparison |
 | Figures 9-10: fixed-source solver and rank maps | `solver`, `fixed-map` | `fixed/`, original solver/map source retained; numerical rank in raw trace basis |
 | Figure 11: fixed distributed grid refinement | `fixed-grid --domain circle --K 3`, triangle K5, heptagon K5, each with `--allow-training` | `fixed/`; one MMS per domain |
-| Table 14: matched classical comparisons | `classical --mode B1/M/M+I`, `variable-classical`; B2c retained source | `cp5/matched_distributed_costs_v2.csv`, `matched_point_costs_v2.csv`, `cp6/e10_table8_rows.csv` |
 | Nonzero Dirichlet paragraph | `dirichlet --domain circle --q 4 --K 3`, then q16 | `boundary/boundary_repair_summary.csv`; separate source-derivative route from the successful harmonic-lift route |
 
 ## Online Resource 1
@@ -41,6 +40,6 @@ This map targets `Zexuan_Xu_paper1_v3.pdf` and `Zexuan_Xu_paper1_supplementary.p
 
 ## Selection and Audit Boundaries
 
-The archive contains full-precision sweep tables as well as paper-selected rows. A CSV filename inherited from a checkpoint (for example `e10_table8_rows`) is **not** the final paper table number. Use this map and the PDF caption together. Historical failures and reference-limited values are not silently relabelled as successes.
+The archive contains full-precision validation-sweep tables where described in the manuscript, as well as selected rows. Historical checkpoint identifiers are not paper section numbers. Reference-limited values and residual flags are retained as recorded.
 
 Large neural training and CUDA-only flower/3D/profile recipes are provided but were **not all rerun during release assembly**. See `provenance/VERIFICATION.md` for the actual tests. Sun evaluation after training uses the original retained evaluator and its online tiled summation, not an invented N-by-N cached Green matrix.

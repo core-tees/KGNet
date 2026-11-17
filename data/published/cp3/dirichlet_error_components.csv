@@ -1,5 +1,0 @@
-component,relative_L2_norm,normalization
-surface_quadrature_with_exact_Poisson_kernel,0.202308495479113,norm of exact harmonic lifting on all 12892 disk receivers
-finite_difference_deviation_from_analytic_kernel_on_same_nodes,0.40838706338380204,norm of exact harmonic lifting on all 12892 disk receivers
-learned_kernel_deviation_from_exact_G_under_same_recipe,0.1488048874474151,norm of exact harmonic lifting on all 12892 disk receivers
-total_harmonic_field_error,0.3990096928292,"same; vector sum, not sum of component norms"

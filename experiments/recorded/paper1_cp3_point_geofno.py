@@ -32,44 +32,8 @@ def encode_source(target, sources, h=500 / 64):
 
 
 def dataset(directory, ns, name):
-    root = a.addon(directory)
-    path = root / "references" / f"geofno_point_labels_{name}_M64.pt"
-    if path.exists():
-        return torch.load(path, map_location="cpu", weights_only=False)
-    start = time.perf_counter()
-    target = a.target_points(ns, name, 64)
-    train = a.sources(directory, ns, name, label="geofno_train", count=1000, seed=20261005)
-    val = a.sources(directory, ns, name, label="geofno_val", count=200, seed=20261006)
-    test = a.sources(directory, ns, name)
-    combined = np.concatenate((train, val, test))
-    if len(np.unique(combined, axis=0)) != len(combined):
-        raise AssertionError("Training, validation and WP1 test positions overlap")
-    system = sw.build_system(a.geometry(ns, name), 64)
-    C = sw.corrector_nodes(system, np.concatenate((train, val)), chunk=4)
-    _, mask, _ = sw.grid(a.geometry(ns, name), 64)
-    data = dict(domain_name=name, M=64, mask=mask, n_train=1000, n_val=200, n_test=1000,
-                n_points=len(target), n_training_points=len(target),
-                training_point_index=torch.arange(len(target), dtype=torch.long),
-                physical_training_grid_M=64, latent_grid_M=64,
-                coords=torch.as_tensor(ns["DOMAINS"][name].normalize(target), dtype=torch.float32),
-                f_train=encode_source(target, train), f_val=encode_source(target, val),
-                f_test=encode_source(target, test),
-                u_train=torch.from_numpy(C[:1000].astype(np.float32)),
-                u_val=torch.from_numpy(C[1000:].astype(np.float32)),
-                train_sources=train, validation_sources=val, test_sources=test,
-                target=target, labels="Shortley-Weller corrector, M64, reused sparse LU",
-                input_encoding="exp(-|x-xi|^2/(2h^2)) / (h^2 sum_active exp(...)); sigma=h=500/64")
-    data.update(f_mean=float(data["f_train"].mean()), f_std=float(data["f_train"].std()),
-                u_mean=float(data["u_train"].mean()), u_std=float(data["u_train"].std()))
-    if min(data["f_std"], data["u_std"]) <= 0:
-        raise FloatingPointError("Training-only normalization has zero standard deviation")
-    data["generation_time_s"] = time.perf_counter() - start
-    data["normalization_scope"] = "training set only; shared scalar mean/std"
-    data["dataset_sha256"] = hashlib.sha256(combined.tobytes() + C.tobytes()).hexdigest()
-    torch.save(data, path)
-    del system, C
-    gc.collect()
-    return data
+    from kgnet_paper.analytic_labels import point
+    return point(directory, ns, name)
 
 
 def namespace(directory, ns, data):

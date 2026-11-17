@@ -1,7 +1,6 @@
 """Numerical recipes corresponding to the manuscript, not CSV replay."""
 from __future__ import annotations
 import hashlib
-import importlib
 import json
 from pathlib import Path
 import shutil
@@ -272,19 +271,8 @@ def variable(args,out):
     cp = ROOT/"data/frozen/flower"
     spec = selection[args.role]["spec"]
     M = args.M or 64
-    if args.case=='variable-classical':
-        from cp6_amend2_classical import ClassicalLaplace
-        selected=pd.read_csv(ROOT/'data/published/cp6/e10_table8_rows.csv')
-        selected=selected[(selected.M==M)&(selected.load==('point' if args.mode in ('point','jcp-point') else 'distributed'))]
-        if selected.empty and (args.Ns is None or args.eta is None):
-            raise ValueError('No published classical configuration at this M; supply explicit Ns and eta')
-        Ns=args.Ns if args.Ns is not None else int(selected.iloc[0].N_s)
-        eta=args.eta if args.eta is not None else float(selected.iloc[0].eta)
-        adapter=ClassicalLaplace(M,Ns,eta,box=selection['box_bounds'],
-                                 device='cuda' if torch.cuda.is_available() else 'cpu')
-    else:
-        _,domain,model,_ = load_model(cp,spec)
-        adapter = F.FlowerAdapter(model,domain,M)
+    _,domain,model,_ = load_model(cp,spec)
+    adapter = F.FlowerAdapter(model,domain,M)
     solver = KGNetV(M,adapter.S0_apply,adapter.corrector0,device=adapter.device,rtol=1e-8,restart=50,max_iter=400)
     all_coef = D.all_test_coefficients()
     coefs = all_coef if args.all else [c for c in all_coef if c.name==args.field]
@@ -331,7 +319,7 @@ def variable(args,out):
                 reference_M=reference_grid,resolution_status='same frozen reference metadata' if len(prior) else 'unchecked_new_run',
                 rho=rho,error_resolved=bool(e>=2*rho) if np.isfinite(rho) else None,
                 resolution_proxy=bool(prior.iloc[0].resolution_proxy) if len(prior) else None,
-                method='M-V' if point_mode and args.case=='variable-classical' else 'B1-V' if args.case=='variable-classical' else 'KGNet-V',formal_timing=False)
+                method='KGNet-V',formal_timing=False)
             if point_mode:
                 from cp6_kgnetv import masked_green_error
                 row['masked_error_raw']=masked_green_error(pred[i].cpu().numpy(),exact[i],solver.X,xi[i],coef.s(solver.X),coef.s(xi[i:i+1])[0])
@@ -339,40 +327,6 @@ def variable(args,out):
         pd.DataFrame(rows).to_csv(out/"variable_loads.csv",index=False)
         print(coef.name,M,errors.mean(),flush=True)
     return rows
-
-
-def classical(args,out):
-    ns=runtime.recorded(out)
-    cp=importlib.import_module("paper1_checkpoint2")
-    if args.domain=="flower":
-        args.case='variable-classical'
-        return variable(args,out)
-    M=args.M or 128
-    if args.mode=='B2c':
-        return extra.fdm_point(args,out)
-    if args.mode in ("M","M+I"):
-        domain=kgnet.domain(args.domain)
-        _,_,points,mask,_=kgnet.core.cell_centered_grid(domain,M)
-        X=points[np.asarray(mask).ravel()]
-        source=kgnet.test_sources(args.domain,args.count or 1000)
-        plan=cp.mfs_plan(ns,domain,args.Ns or 64,args.eta or 4.)
-        plan['target']=torch.as_tensor(X,device=ns['DEVICE'],dtype=torch.float64)
-        plan['basis']=torch.cat((cp.phi(plan['target'],plan['exterior']),torch.ones((len(X),1),device=ns['DEVICE'])),dim=1)
-        prediction=cp.mfs_predict(plan,source,args.domain,mirrors=args.mode=="M+I").numpy()
-        C=references.corrector(args.domain,X,source)
-        exact=C+references.phi(X,source)
-        errors=np.linalg.norm(prediction-exact,axis=1)/np.linalg.norm(C,axis=1)
-    else:
-        domain=kgnet.domain(args.domain)
-        fac=ns["g47_mfs_factor"](cp.mfs_geometry(domain),args.Ns or 64,args.eta or 4.)
-        plan=ns["g47_mfs_grid_plan"](domain,M,args.Ns or 64,args.eta or 4.,fac)
-        data=kgnet.load_family(args.domain,M)
-        mask=np.asarray(data["mask"],bool)
-        prediction=ns["g47_mfs_predict"](data["f"][:args.count or 50],plan,domain).cpu().numpy()
-        exact=data["u"][:args.count or 50].numpy()
-        errors=relative(prediction[:,mask] if prediction.ndim==3 else prediction,exact[:,mask])
-    pd.DataFrame({"query":np.arange(len(errors)),"relative_error":errors}).to_csv(out/"classical_errors.csv",index=False)
-    return dict(mean=float(errors.mean()),median=float(np.median(errors)),p95=float(np.quantile(errors,.95)),method=args.mode,M=M,Ns=args.Ns,eta=args.eta,formal_timing=False)
 
 
 def training(args,out):
@@ -385,12 +339,16 @@ def training(args,out):
     ns=runtime.recorded(out)
     if args.case=="neural-distributed":
         import paper1_cp5_neural as N
-        width,modes={"circle":(32,16),"square":(32,20),"triangle":(64,16)}[args.domain]
+        width,modes={"circle":(32,16),"square":(32,20),"triangle":(32,16)}[args.domain]
+        M = args.M or 64
         if args.method=="FNO":
-            if args.domain!="square":raise ValueError("The published plain FNO is square only")
+            if args.domain!="square" or M not in (64, 128):
+                raise ValueError("The published plain FNO is square at M=64 or M=128")
             width,modes=64,16
-        return N.worker(out,dict(stage="E1" if args.method=="Geo-FNO" else "E2",method=args.method,
-            domain=args.domain,M=args.M or 64,width=width,modes=modes,seed=args.seed or 20261009,offline_repeat=0))
+        elif args.method != "Geo-FNO" or M != 64:
+            raise ValueError("The published distributed Geo-FNO uses M=64")
+        return N.worker(out,dict(stage="analytic-mms",method=args.method,
+            domain=args.domain,M=M,width=width,modes=modes,seed=args.seed or 20261009,offline_repeat=0))
     if args.case=="sun":
         vendor=ROOT/"external/SgEncd_Green_Function"
         if not vendor.exists():
@@ -410,7 +368,7 @@ from . import extra
 HANDLERS={"grid":grid,"points":points,"structural":structural,"solver":fixed_case,"fixed-map":fixed_case,
     "fd-monitor":fixed_case,"fixed-grid":fixed_case,"refit":revision_case,"compression":revision_case,
     "ranks":revision_case,"profile":extra.profile,"cube":cube,"backend":backend,"variable":variable,
-    "classical":classical,"variable-classical":variable,"neural-distributed":training,"sun":training,
+    "neural-distributed":training,"sun":training,
     "neural-point":extra.train_extra,"neural-flower":extra.train_extra,"sun-flower":extra.train_extra,
     "dirichlet":extra.dirichlet,"benchmark":extra.benchmark,"sun-evaluate":extra.sun_evaluate,
     "sun-flower-evaluate":extra.sun_flower_evaluate}

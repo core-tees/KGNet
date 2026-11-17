@@ -1,0 +1,38 @@
+[
+  {
+    "method": "Geo-FNO",
+    "domain": "circle",
+    "width": 32,
+    "modes": 16,
+    "validation_E_mean": 0.002504762560501137,
+    "changed": false,
+    "test_used": false
+  },
+  {
+    "method": "Geo-FNO",
+    "domain": "square",
+    "width": 32,
+    "modes": 20,
+    "validation_E_mean": 0.0015902213933453547,
+    "changed": false,
+    "test_used": false
+  },
+  {
+    "method": "Geo-FNO",
+    "domain": "triangle",
+    "width": 32,
+    "modes": 16,
+    "validation_E_mean": 0.0017492592559419618,
+    "changed": true,
+    "test_used": false
+  },
+  {
+    "method": "FNO",
+    "domain": "square",
+    "width": 64,
+    "modes": 16,
+    "validation_E_mean": 0.0025409173589794804,
+    "changed": false,
+    "test_used": false
+  }
+]

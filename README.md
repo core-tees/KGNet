@@ -6,7 +6,8 @@ Companion to **KGNet: a kaleidoscopic Green's network for elliptic problems on f
 
 - The KGNet numerical core, bounding-box MFS-SVD/Arnoldi fit, point evaluation, and merged-image single-convolution evaluation.
 - Frozen KGNet coefficients, the exact physical test-source positions, and manufactured-load parameters.
-- Constant-coefficient, variable-coefficient flower, classical comparison, cube, and supplementary study recipes.
+- Constant-coefficient, variable-coefficient flower, cube, and supplementary study recipes from the current manuscript.
+- Analytic-label Geo-FNO/FNO for the constant-coefficient comparisons; the published Shortley-Weller labels for the flower benchmarks.
 - Accepted numerical CSV/NPZ data and raw timing arrays, separated from new computations.
 - Notebook entry points with explicit run switches. No expensive fit starts merely by importing a module.
 
@@ -53,4 +54,4 @@ python -m kgnet_paper run points --domain square --q 1 --K 3 --M 128 --count 100
 
 The public API is `kgnet`. `lgnn` and `experiments/recorded` retain historical identifiers for provenance; launch published experiments through `kgnet_paper` or the notebooks, not their old workstation-specific administrative `main` functions.
 
-No GitHub upload, DOI registration, or remote publishing is performed by this package.
+The superseded constant-coefficient FD training runs and classical comparison experiments are not part of this release. The flower FD recipe and polygon reference solvers are still required by the paper; they are not deprecated.

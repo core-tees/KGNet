@@ -27,57 +27,8 @@ FIT_SEEDS = (20261009, 20261010, 20261011)
 
 
 def dataset(path, ns, name, M, repeat=0):
-    suffix = "" if repeat == 0 else f"_cold{repeat}"
-    file = path / "references" / f"neural_{name}_M{M}{suffix}_labels.pt"
-    if file.exists():
-        return torch.load(file, map_location="cpu", weights_only=False)
-    start = time.perf_counter()
-    random.seed(TRAIN_SEED)
-    np.random.seed(TRAIN_SEED)
-    torch.manual_seed(TRAIN_SEED)
-    fresh = cp2.fp32_namespace(ns, path)
-    domain = ns["DOMAINS"][name]
-    data = fresh["generate_geofno_dataset"](domain, M, 1000, 200, 0, seed=TRAIN_SEED)
-    f = torch.cat((data["f_train"], data["f_val"])).cpu().double().numpy()
-    system = ns["build_cellface_fdm_amg"](domain, M)
-    active = np.asarray(data["mask"], dtype=bool).ravel()
-    labels = []
-    for index, source in enumerate(f):
-        grid = np.zeros(M*M, dtype=np.float64)
-        grid[active] = source
-        u = ns["solve_cellface_amg"](system, grid.reshape(M, M))[0]
-        labels.append(u.ravel()[active])
-        if (index+1) % 100 == 0:
-            print(f"[CP5 labels] {name} M{M}: {index+1}/1200", flush=True)
-    labels = torch.from_numpy(np.stack(labels).astype(np.float32))
-    data["u_train"], data["u_val"] = labels[:1000].contiguous(), labels[1000:].contiguous()
-    for key in ("f_train", "f_val", "coords"):
-        data[key] = data[key].float()
-    data.update(u_mean=float(labels[:1000].mean()), u_std=float(labels[:1000].std()),
-                training_label_seed=TRAIN_SEED, label_generation_repeat=repeat,
-                generation_time_s=time.perf_counter()-start,
-                label_solver="Unchanged checkpoint-1 cell-face FDM/PyAMG assembly and solve settings",
-                label_reference="FDM labels for training/validation; analytic MMS on frozen test loads")
-    params = ns["_sample_mms_parameters"](domain, 1200, ns["SECTION45_GAUSSIAN_MAX"], TRAIN_SEED)
-    cp5.write(path / "config" / f"neural_{name}_M{M}_training_loads.json", dict(seed=TRAIN_SEED, count=1200, parameters={k: np.asarray(v).tolist() for k,v in params.items()}))
-    frozen = cp5.c4.load_fields(path, ns, name, M)
-    data.update(f_test=torch.from_numpy(frozen["f"].reshape(50, -1)[:, active].astype(np.float32)),
-                u_test=torch.from_numpy(frozen["u"].reshape(50, -1)[:, active].astype(np.float64)),
-                f_test_grid=torch.from_numpy(frozen["f"].astype(np.float32)), n_test=50,
-                dataset_sha256=hashlib.sha256(f.tobytes()+labels.numpy().tobytes()).hexdigest())
-    # Full physical arrays, not just seed differences, must not repeat a test load.
-    for test in data["f_test"].numpy():
-        if np.any(np.all(data["f_train"].numpy() == test, axis=1)) or np.any(np.all(data["f_val"].numpy() == test, axis=1)):
-            raise AssertionError("A frozen test load leaked into training/validation")
-    atomic_save(file, data)
-    if repeat:
-        original = torch.load(path / "references" / f"neural_{name}_M{M}_labels.pt", map_location="cpu", weights_only=False)
-        if data["dataset_sha256"] != original["dataset_sha256"]:
-            raise AssertionError("Independent cold label generation changed the seeded training data")
-        del original
-    del system, labels
-    cp2.release()
-    return data
+    from kgnet_paper.analytic_labels import distributed
+    return distributed(path, ns, name, M, repeat)
 
 
 def geo_namespace(path, ns, data, spec):

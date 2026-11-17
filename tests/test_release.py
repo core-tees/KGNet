@@ -26,6 +26,22 @@ class ReleaseTests(unittest.TestCase):
             x=kgnet.test_sources(name)
             self.assertEqual(x.shape,(1000,2));self.assertTrue(kgnet.domain(name).inside(x).all())
 
+    def test_current_neural_cases(self):
+        import csv
+        from kgnet_paper.cases import HANDLERS
+        self.assertNotIn('classical',HANDLERS)
+        self.assertNotIn('variable-classical',HANDLERS)
+        with (ROOT/'data/published/analytic_labels/A_paper_summary.csv').open(newline='') as stream:
+            fits=list(csv.DictReader(stream))
+        self.assertEqual(len(fits),8)
+        tri=next(r for r in fits if r['domain']=='triangle' and r['task']=='distributed')
+        self.assertEqual((tri['width'],tri['modes']),('32','16'))
+        for name in ('circle','square','triangle'):
+            with np.load(ROOT/'data/frozen/training_parameters'/f'point_{name}_sources.npz') as data:
+                for key,count in (('train',1000),('validation',200),('test',1000)):
+                    self.assertEqual(data[key].shape,(count,2))
+                    self.assertTrue(kgnet.domain(name).inside(data[key]).all())
+
     def test_flower_model_specifications(self):
         root=ROOT/'data/frozen/flower'
         selected=json.loads((root/'g0_selected.json').read_text(encoding='utf-8'))
