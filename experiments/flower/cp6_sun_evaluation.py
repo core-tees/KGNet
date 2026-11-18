@@ -1,4 +1,4 @@
-"""CP6 E4: evaluate the saved minimum-training-loss network, without retraining."""
+"""Evaluate the saved minimum-training-loss Sun network."""
 from __future__ import annotations
 import argparse
 from pathlib import Path

@@ -1,4 +1,4 @@
-"""Checkpoint 6 execution audit. Original scientific materials remain unchanged."""
+"""Conformance checks and experiment coordination."""
 from __future__ import annotations
 
 import argparse

@@ -1,4 +1,4 @@
-"""Separate SVD/backend sensitivity audit. Never changes the CP6 pass/fail gate."""
+"""SVD and backend sensitivity diagnostics."""
 from __future__ import annotations
 
 from pathlib import Path

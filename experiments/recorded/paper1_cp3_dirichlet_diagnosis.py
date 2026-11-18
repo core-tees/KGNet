@@ -1,7 +1,4 @@
-"""Isolate surface quadrature, source differentiation and learned-kernel error.
-
-Run after checkpoint-3 timing finishes. No fitting and no archived output edits.
-"""
+"""Isolate surface quadrature, source differentiation, and kernel errors."""
 from pathlib import Path
 import json
 import math

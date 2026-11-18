@@ -1,4 +1,4 @@
-"""CP6 G0 steps 2-5 only. No neural training/E4 entry point is included."""
+"""Flower operator fitting, configuration selection, and wiring checks."""
 from __future__ import annotations
 
 import argparse

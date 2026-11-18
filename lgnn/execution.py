@@ -1,4 +1,4 @@
-"""Execution-only variants for Paper1 checkpoint 4; no new approximation space."""
+"""Batched point evaluation and FFT mapping caches."""
 from __future__ import annotations
 
 import math
@@ -7,12 +7,11 @@ import torch
 
 
 def cached_fft_plan(ns, model, domain, M, sample_limit=50):
-    """Cache unchanged image destinations/weights when a complete query fits."""
+    """Cache image mappings within the available query memory budget."""
     device = ns["DEVICE"]
     available = torch.cuda.mem_get_info(device)[0]
     budget = min(7 * 2**30, int(.90 * available))
-    # The builder covers its working subbatch, but the public apply function
-    # retains the complete source/output batch and concatenates its outputs.
+    # Reserve the full batch, which outlives the builder's working subbatch.
     full_batch_reserve = 50 * int(M)**2 * 8 * 4
     fraction = max(1, budget - full_batch_reserve) / available
     builder = ns["build_merged_image_fft_plan"]
@@ -59,11 +58,7 @@ def point_plan(ns, model, targets, source_limit=8):
 
 @torch.inference_mode()
 def point_predict(plan, sources):
-    """All receivers and images in each source subbatch, one batched GEMV.
-
-    There is no image loop, receiver loop or loop of per-source matrix products.
-    Source subbatching only bounds peak memory and does not omit any term.
-    """
+    """Evaluate all receivers and images in memory-bounded source batches."""
     target, lattice = plan["target"], plan["lattice"]
     outputs = []
     q = plan["q"]

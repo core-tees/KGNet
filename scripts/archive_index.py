@@ -1,4 +1,4 @@
-"""Inventory archived evidence without rerunning numerical experiments."""
+"""List archived result files."""
 import csv
 from pathlib import Path
 import json

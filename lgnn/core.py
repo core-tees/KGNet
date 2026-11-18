@@ -1,4 +1,4 @@
-"""LGNN numerical definitions mechanically extracted from the accepted frozen runtime."""
+"""Image construction, coefficient fitting, and merged FFT evaluation."""
 from __future__ import annotations
 import os
 for _key in ('OMP_NUM_THREADS','MKL_NUM_THREADS','OPENBLAS_NUM_THREADS','NUMEXPR_NUM_THREADS'): os.environ.setdefault(_key,'8')
@@ -386,11 +386,9 @@ def _merged_image_map(plan, first, last):
     return (destination, weights)
 
 def build_merged_image_fft_plan(model, domain, M, dtype=None, device=None, self_scheme='disk', memory_fraction=0.65, mapping_cache_bytes=96 * 1024 ** 2, image_chunk=8):
-    """Include ALL existing image cells, including safe nonconvex complements.
+    """Build one convolution plan for all image cells and safe complement cells.
 
-    Non-aligned partitions use an exact rational fine lattice, not interpolation.
-    Its increased memory is checked before allocation. Large mappings are made
-    in image chunks; the source density itself is assembled before ONE FFT.
+    Non-aligned partitions use a rational fine lattice without interpolation.
     """
     M, q, K = (int(M), int(model.q), int(model.K))
     if M <= 0 or q <= 0 or K < 0:
@@ -525,10 +523,9 @@ def source_cell_indices(domain, sources_phys, q):
     return np.clip(cells, 0, int(q) - 1)
 
 def qr_svd_multi_rhs(B, rhs, rcond=GPU_BLOCK_RCOND, column_normalize=True):
-    """All-GPU rank-revealing least squares via QR reduction and SVD(R).
+    """GPU least squares via QR and SVD(R), for [m,n] or [c,m,n] inputs.
 
-    Supports one matrix [m,n] or a micro-batch [c,m,n].  Singular values of
-    the normalized tall matrix and its triangular R factor are identical.
+    The normalized matrix and its R factor have the same singular values.
     """
     single = B.ndim == 2
     if single:
@@ -596,11 +593,7 @@ def build_cell_basis_rhs_batch_torch(sources_phys_batch, boundary_phys, domain, 
     return (B, y)
 
 def iter_cell_basis_rhs_blocks_torch(sources_phys_cell, boundary_phys, domain, q, K, r_cell, image_chunk=GPU_IMAGE_CHUNK, source_chunk=None, boundary_chunk=GPU_STREAM_BOUNDARY_CHUNK):
-    """Yield bounded row blocks of one source-cell least-squares system.
-
-    The full matrix has (N_source_cell * N_boundary) rows.  Only a
-    source_chunk x boundary_chunk x N_qK block is materialized on the GPU.
-    """
+    """Yield source_chunk x boundary_chunk x N_qK blocks of one cell system."""
     sources_hat = tpack(domain.normalize(sources_phys_cell))
     boundary_hat = tpack(domain.normalize(boundary_phys))
     r_t = torch.as_tensor(r_cell, device=DEVICE, dtype=torch.long).reshape(1, 2)
@@ -673,12 +666,9 @@ def _streaming_qr_update(R, compressed_rhs, orthogonal_gram, B, rhs):
     return (R_new, compressed_new, orthogonal_gram)
 
 def stream_cell_qr_svd(sources_phys_cell, boundary_phys, domain, q, K, r_cell, rcond=GPU_BLOCK_RCOND, image_chunk=GPU_IMAGE_CHUNK):
-    """Column-normalized truncated QR-SVD without storing the tall matrix.
+    """Column-normalized truncated QR-SVD with streaming row blocks.
 
-    Successive row blocks are compressed to an N_qK x N_qK R factor.  Since
-    B = Q R, column norms and singular values of the normalized full matrix
-    are obtained from R without forming B^T B and without squaring the
-    condition number.
+    Recover norms and singular values from R, avoiding the normal equations.
     """
     n_images = count_images_qK(q, K, domain=domain)
     R = None
@@ -960,13 +950,7 @@ def train_cellwise_box_mfs_svd_arnoldi(sources, boundary, domain, q, K, rcond=BO
     return (alpha, int(retained_modes_total), float(stable_condition_max), float(train_residual.detach().cpu()), float(build_time), float(solve_time))
 
 def train_cellwise_gpu_onepass(sources, boundary, domain, q, K, rcond=GPU_BLOCK_RCOND, image_chunk=GPU_IMAGE_CHUNK):
-    """Hybrid all-GPU cellwise least squares with a shared a0.
-
-    Small cell matrices use the original batched dense QR-SVD path.  A cell
-    whose estimated workspace exceeds the live CUDA budget automatically uses
-    streaming tall-skinny QR.  Both paths solve the same column-normalized,
-    truncated least-squares problem.
-    """
+    """Cellwise least squares with shared a0; stream QR above the GPU budget."""
     if S_STAR == 'box_mfs_svd_arnoldi':
         return train_cellwise_box_mfs_svd_arnoldi(sources, boundary, domain, q, K, rcond=rcond, image_chunk=image_chunk)
     n_img = count_images_qK(q, K, domain=domain)

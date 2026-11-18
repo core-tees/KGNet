@@ -1,4 +1,4 @@
-"""Plot explicitly selected numeric CSV columns; this is archive replay, not a solve."""
+"""Plot selected columns from an archived CSV."""
 import argparse
 from pathlib import Path
 import matplotlib

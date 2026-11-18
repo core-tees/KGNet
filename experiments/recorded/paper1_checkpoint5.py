@@ -1,7 +1,4 @@
-"""Paper 1 checkpoint 5: immutable-reference rescoring and settling runs.
-
-Each numerical case runs in its own process. Accepted CP3/CP4 are read-only.
-"""
+"""Reference rescoring and independent-process benchmark runs."""
 from __future__ import annotations
 
 import os

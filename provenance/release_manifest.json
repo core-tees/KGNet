@@ -4991,8 +4991,8 @@
   },
   {
     "file": "experiments/fixed/fixed_point.py",
-    "bytes": 55336,
-    "sha256": "88237ea1eba720fbb47dd515adb985df02b16ac6f3016f643b5bcb84ac18f465"
+    "bytes": 55053,
+    "sha256": "0c68721d6de3c5ac309d1eff1d52d8052457ff1a65092d1bfce7b12a3c0e97d5"
   },
   {
     "file": "experiments/fixed/fixed_quadrature.py",
@@ -5046,28 +5046,28 @@
   },
   {
     "file": "experiments/flower/cp6_amend2_gpu.py",
-    "bytes": 18765,
-    "sha256": "0436cc0302fe113485214f22b14d6fdbb0282bded6e5bf002813188561c22bd9"
+    "bytes": 18743,
+    "sha256": "bf4e68270e15604ab72d2b67b9f2c97fbdc0954145c6781b25dc8ecd65485e3c"
   },
   {
     "file": "experiments/flower/cp6_amend2_records.py",
-    "bytes": 27273,
-    "sha256": "581948f9fe79a7ca2b24268d2dacc7c7da05967f511ba678202dc37639e4479b"
+    "bytes": 27250,
+    "sha256": "425cf24c15affae954a1ae2898603ac8c6958650fe922ef9bb0214679067a108"
   },
   {
     "file": "experiments/flower/cp6_amendment1.py",
-    "bytes": 8567,
-    "sha256": "c7511b47488f2043dde38723957389706923283db24db6981862c01b2bc81cf2"
+    "bytes": 8561,
+    "sha256": "ad3012ae31f79af29300f92a20e5ec9fd466ab2186d58673071571f58e7fa08c"
   },
   {
     "file": "experiments/flower/cp6_collect_generation_environment.py",
-    "bytes": 3117,
-    "sha256": "20b7e3e1bf7912a374296cab0e3dd9ca99bf53e275979c13b31d20ec89909eb1"
+    "bytes": 3105,
+    "sha256": "48ba3955774cb307063a88abe4584c0d52472ef4921fd0df3a350f99c904ed39"
   },
   {
     "file": "experiments/flower/cp6_driver.py",
-    "bytes": 17917,
-    "sha256": "1a3e494c9ebe1027688550c5d2977534fc8f55dbe3a62f7acce25352a2092923"
+    "bytes": 17887,
+    "sha256": "5b22cc864277bda7cafb531deee44e6448c111e815180dfb50b00cf9ef7d1dcd"
   },
   {
     "file": "experiments/flower/cp6_e23.py",
@@ -5081,8 +5081,8 @@
   },
   {
     "file": "experiments/flower/cp6_environment_audit.py",
-    "bytes": 17852,
-    "sha256": "5c46d6e2e5069ba009642511ecb43aa147ba3e6488d0247fe734be89819e5385"
+    "bytes": 17809,
+    "sha256": "f0a00bcdaaedea7f0b83c88e32d81c7bd6f904d18f5502d989e30197d9bfd785"
   },
   {
     "file": "experiments/flower/cp6_figures.py",
@@ -5096,13 +5096,13 @@
   },
   {
     "file": "experiments/flower/cp6_g0.py",
-    "bytes": 26053,
-    "sha256": "3514eab7be847702123afa26fecba96ab3041a4336df2f98cb360173a85bb493"
+    "bytes": 26052,
+    "sha256": "aafe166889fd4655880584f52f4b1294e7d449f0f793c19b3adff5743996d9f1"
   },
   {
     "file": "experiments/flower/cp6_networks.py",
-    "bytes": 3245,
-    "sha256": "37a6dc88f53b366e0618b2308cd3041e8db54567f8ca03b56a1c9cc2f0e24ded"
+    "bytes": 3082,
+    "sha256": "d3624cbc4d752a7a37b433f5c79e49cc3b06c60e7528649a3894e7d799d885c5"
   },
   {
     "file": "experiments/flower/cp6_neural.py",
@@ -5111,8 +5111,8 @@
   },
   {
     "file": "experiments/flower/cp6_numerical_diagnostic.py",
-    "bytes": 3913,
-    "sha256": "b656eb0c74cb00e8eb1a04872951c75896e28939ab45d7960eb17c30f893401a"
+    "bytes": 3876,
+    "sha256": "481a4505c9b2cc1ec0ef97b5e65016723ead3b086920ae349143c411c65a95fb"
   },
   {
     "file": "experiments/flower/cp6_phase2.py",
@@ -5121,13 +5121,13 @@
   },
   {
     "file": "experiments/flower/cp6_preflight.py",
-    "bytes": 4549,
-    "sha256": "33f8cddb052299c39e283433a5040f8bb65ad5f181d18489e554ecf7725f8fa3"
+    "bytes": 4526,
+    "sha256": "ec17ca5ef1fa06a9e2243add9656cd61c14714fdf70427fdfc8528aa865a0f6a"
   },
   {
     "file": "experiments/flower/cp6_references.py",
-    "bytes": 9792,
-    "sha256": "c6995d7b34cd3a46d6dd099364d3fe6ca663ef1806055e75fb049cead3aab767"
+    "bytes": 9764,
+    "sha256": "4d177c1cf4bdf92ea74b43cc4ef50e68af8eccb2af976f07a794d71f689a0660"
   },
   {
     "file": "experiments/flower/cp6_remaining.py",
@@ -5141,8 +5141,8 @@
   },
   {
     "file": "experiments/flower/cp6_sun_evaluation.py",
-    "bytes": 8360,
-    "sha256": "4b3a509670cf8c7eae1974d364e0c84a14810be8bf5f08af2dc677ddead2946c"
+    "bytes": 8336,
+    "sha256": "ec5dc5dcfc74a1c61a75c69f3ad66d96e61d28adc82d0853bd4f41b466df3c0d"
   },
   {
     "file": "experiments/flower/cp6_sun_flower.py",
@@ -5301,8 +5301,8 @@
   },
   {
     "file": "experiments/recorded/audit_dirichlet_exact_boundary.py",
-    "bytes": 7777,
-    "sha256": "2af8345e777bf17caa59ac1da06279631315fa9945efb43ed00070796f204e3e"
+    "bytes": 7680,
+    "sha256": "c49b0f263d7a01280a1ecccc97e5e31aa14f37fa77174a55db1ba51ae8897a61"
   },
   {
     "file": "experiments/recorded/finalize_paper1_checkpoint3.py",
@@ -5316,8 +5316,8 @@
   },
   {
     "file": "experiments/recorded/finalize_paper1_cp5_completion.py",
-    "bytes": 16548,
-    "sha256": "0329e52dfd90ae847c1990fa07e85d1f7eae2e5e94c1c79894f94a95e176ca6e"
+    "bytes": 16365,
+    "sha256": "ef0550c6c4f4b1c74c017ddb02e61dc915edef09dbdae82e7462e447eb339d99"
   },
   {
     "file": "experiments/recorded/geofno_official.py",
@@ -5326,33 +5326,33 @@
   },
   {
     "file": "experiments/recorded/paper1_checkpoint2.py",
-    "bytes": 91433,
-    "sha256": "a1515fc60390ce0d43cc7f6075239a7046719ac2b42dffb9faf4b835082f8dd6"
+    "bytes": 90961,
+    "sha256": "f11d02950b9a992a464e01398f51fe1385702a71e6bccdc6bf88f1bb0edeab0f"
   },
   {
     "file": "experiments/recorded/paper1_checkpoint3.py",
-    "bytes": 29764,
-    "sha256": "9a5069a0ab601f7b3e33648197ea19c4de5dd5ef8d67a40232665ac4ce2da967"
+    "bytes": 29606,
+    "sha256": "28e04b68ce2f5ff0d640660bce4d331e7638f09fbaa967ebe8a8b8c4e7fdf6a2"
   },
   {
     "file": "experiments/recorded/paper1_checkpoint4.py",
-    "bytes": 61090,
-    "sha256": "998bce7804ca63339f1e8bb8409694b17fe68b1669460d0ba63e3aae272f4228"
+    "bytes": 60914,
+    "sha256": "d44c286b4d6e43c29f9807d651facf605bead3f4f2ef273e5b2c0ea5f0f4d610"
   },
   {
     "file": "experiments/recorded/paper1_checkpoint5.py",
-    "bytes": 33869,
-    "sha256": "a7c4ff4dc3d79a3c603c4d7baa6d3dc60ba18b791b3fb53cf705933a59429b17"
+    "bytes": 33779,
+    "sha256": "4cc15100bd97ba83942192b60b475379b0187a7259f01cd0ddd79d821f633aa1"
   },
   {
     "file": "experiments/recorded/paper1_cp3_boundary_fix.py",
-    "bytes": 14368,
-    "sha256": "9a6d45318390a6aefb4ad4a040cb8cf159f653fcb44e9246323f5badc4335320"
+    "bytes": 13909,
+    "sha256": "7bb31ba6198491dd78e692fd601b6ffe0c8afbbf2f3779e140fe4576a53865b5"
   },
   {
     "file": "experiments/recorded/paper1_cp3_dirichlet_diagnosis.py",
-    "bytes": 10467,
-    "sha256": "2324c7c6f56a1e75c284ec2c3d3345b2401109df4d4fc26228ab1b744803da3a"
+    "bytes": 10378,
+    "sha256": "353b10efe717e815cbfde4b94d4ec1c30f2b8f2fa26569e799d6ecd3836d416c"
   },
   {
     "file": "experiments/recorded/paper1_cp3_point_addendum.py",
@@ -5361,8 +5361,8 @@
   },
   {
     "file": "experiments/recorded/paper1_cp3_point_geofno.py",
-    "bytes": 13177,
-    "sha256": "6be0b56acc3055634782280f29e412d500d78e115127af1799a4c66ae08e1a43"
+    "bytes": 13009,
+    "sha256": "4d6f6d53700a426001029c8e27a63c2cc944b0d8366933ff83974ed8b41fa420"
   },
   {
     "file": "experiments/recorded/paper1_cp3_sw_point.py",
@@ -5371,8 +5371,8 @@
   },
   {
     "file": "experiments/recorded/paper1_cp4_kernels.py",
-    "bytes": 5127,
-    "sha256": "b1a298b17a7b8b9cef5f40a4794fa7350ad91451b7fc7e5c5419bcf5c12cefc4"
+    "bytes": 4852,
+    "sha256": "b363050305eedb566cf7c11747053a519827f9b200496f993ec986c508b45652"
   },
   {
     "file": "experiments/recorded/paper1_cp4_sw_interpolation.py",
@@ -5391,8 +5391,8 @@
   },
   {
     "file": "experiments/recorded/paper1_cp5_sun.py",
-    "bytes": 11908,
-    "sha256": "372929c874899d5ddda11afcc5b74f98343caa1926e79f402ab6a0a18f26f176"
+    "bytes": 11754,
+    "sha256": "4bcd8a6f712a80b476109d5dcd6ac3ec664aadf764f3d4e6d800a4d3626a08f0"
   },
   {
     "file": "experiments/recorded/paper1_cp5_sun_evaluation.py",
@@ -5421,13 +5421,13 @@
   },
   {
     "file": "experiments/revision/e0_compression.py",
-    "bytes": 31791,
-    "sha256": "42ed7b5d4b9dcda81287d9ee5cba86541f44512efd11853747b4337a15238249"
+    "bytes": 31560,
+    "sha256": "8412e6ead50f7a9438f312431ba1ee798cc7b6ab61deba3480ac4328faa2a4be"
   },
   {
     "file": "experiments/revision/e1_plateau.py",
-    "bytes": 32287,
-    "sha256": "6d46e6ac93a6c4be518f47e9a102bdfbf516d711b8f75cc2507380d2fd21fe46"
+    "bytes": 32181,
+    "sha256": "b55921fd4d9245df4935b89aef13b83c405afac003303b5792981bc9e1f388b1"
   },
   {
     "file": "experiments/revision/e2_profile.py",
@@ -5436,8 +5436,8 @@
   },
   {
     "file": "experiments/revision/e4_memory.py",
-    "bytes": 9000,
-    "sha256": "2e0e3baad0b7d4240fdb7ba99c2cc2c4af50a772721c2593b493f2470704e2e6"
+    "bytes": 8979,
+    "sha256": "6803bf5c9924778b9750dc2a443bf8b919371eb099a6d99e883b12d5966549c4"
   },
   {
     "file": "experiments/revision/e5_small.py",
@@ -5446,8 +5446,8 @@
   },
   {
     "file": "kgnet/__init__.py",
-    "bytes": 2741,
-    "sha256": "dd84d23dad58eb860301e4a295c12abf0de60d56622c0b56732604620a1f1e36"
+    "bytes": 2699,
+    "sha256": "729268707e317c59e885045d69bcdbbcde53223608bd095c908d2df93b3e418a"
   },
   {
     "file": "kgnet_paper/__init__.py",
@@ -5466,8 +5466,8 @@
   },
   {
     "file": "kgnet_paper/cases.py",
-    "bytes": 19666,
-    "sha256": "e52991300dd6a6c5032815f262cf800f4cd50aa347447b3f126d7bfe0f16d206"
+    "bytes": 19542,
+    "sha256": "4a903f326f7dcbcfaf08585743bfbc32ebed44e59e7bb19ec305af062f1f2b14"
   },
   {
     "file": "kgnet_paper/cli.py",
@@ -5476,18 +5476,18 @@
   },
   {
     "file": "kgnet_paper/extra.py",
-    "bytes": 13760,
-    "sha256": "24ce1477db20630e312a2c0c68a723bab2db48714b47a9c020953bee3bc0df9c"
+    "bytes": 13695,
+    "sha256": "825502c6319e5e3e4ff46f4317f894d28e9675142ddb17fc619f80a0b47569cf"
   },
   {
     "file": "kgnet_paper/references.py",
-    "bytes": 2039,
-    "sha256": "917fc2d0978226ca3bea706c37817a2f948d23679cafdd9f99dddb09ede9286f"
+    "bytes": 1918,
+    "sha256": "a670663467a978498b09efe3000bd4fd6d32dadab56c418a1aa7f494b261ac2d"
   },
   {
     "file": "kgnet_paper/runtime.py",
-    "bytes": 7227,
-    "sha256": "362f0bba5883c124232a9709089bb2fad1a65deb973d35ec10fdd99caddba1b6"
+    "bytes": 7104,
+    "sha256": "0029d228de1daa46fdecb29d9b641aa5d8145d2b0323d78ba5a383bb6a3c394d"
   },
   {
     "file": "kgnet_paper/worker.py",
@@ -5501,18 +5501,18 @@
   },
   {
     "file": "lgnn/api.py",
-    "bytes": 2666,
-    "sha256": "755463e654105355cb4db240ce6e1d104cd0e1622d42467c69d571a03ca457a5"
+    "bytes": 2634,
+    "sha256": "1dd74bce42be1c54bd5708e0d84917afde50f4dac4e804a2f04e7588841878a4"
   },
   {
     "file": "lgnn/core.py",
-    "bytes": 73491,
-    "sha256": "273eed2a931891ac309bf4640670a56840fc6e1c51f6fe1d8785548331c20167"
+    "bytes": 72650,
+    "sha256": "d199ddfbf7e9181de7d60365c387033fdd1642274af5f2dcf58b1a58b70a6b2e"
   },
   {
     "file": "lgnn/execution.py",
-    "bytes": 5127,
-    "sha256": "b1a298b17a7b8b9cef5f40a4794fa7350ad91451b7fc7e5c5419bcf5c12cefc4"
+    "bytes": 4852,
+    "sha256": "b363050305eedb566cf7c11747053a519827f9b200496f993ec986c508b45652"
   },
   {
     "file": "models/bracket_q10_K2.pt",
@@ -5691,8 +5691,8 @@
   },
   {
     "file": "provenance/source_manifest.json",
-    "bytes": 335707,
-    "sha256": "77852fa653f019da01f7eead861cf0d9d3561c8d8cd9aa9686fc503e96c26aaa"
+    "bytes": 337327,
+    "sha256": "9f67a8532491546930cabec5a7b5bf8c1abbe2f6cb0f03a4d45772e7be02990c"
   },
   {
     "file": "provenance/unit_tests.txt",
@@ -5711,18 +5711,18 @@
   },
   {
     "file": "scripts/archive_index.py",
-    "bytes": 801,
-    "sha256": "b637604955f96cc4015a1675639aa94e1729568e47181766a16ae5e85e2137c7"
+    "bytes": 760,
+    "sha256": "44e0f8ca7116f3bbfa06036c74246f010faf22025c1293a4822f53ba91ad8570"
   },
   {
     "file": "scripts/fetch_upstream.py",
-    "bytes": 1173,
-    "sha256": "bd4002fc0b7da57108bda37079441392c858e3916cc6e33ff5205d3b28c10abd"
+    "bytes": 1127,
+    "sha256": "3a3eab7f46e752ad0916c6f8511ffd34a046b148a2a835877aee66305e1d0e33"
   },
   {
     "file": "scripts/replot_csv.py",
-    "bytes": 1296,
-    "sha256": "98e59b79f22a558c41825a171785221fbc2bd3ca5d8bce820ec34fa46dbec38b"
+    "bytes": 1257,
+    "sha256": "19f3204836548ef26cc83307c4b20d5f3af72f21aab666b4d6034524b9eb321e"
   },
   {
     "file": "tests/test_release.py",

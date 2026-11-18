@@ -1,4 +1,4 @@
-"""Apply the user's CP6 amendment 1 without deleting the initial strict failure."""
+"""Apply the amended conformance criterion and retain the initial verdict."""
 from __future__ import annotations
 
 from datetime import datetime

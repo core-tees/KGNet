@@ -1,4 +1,4 @@
-"""R3/V1 GPU diagnostics only: frozen models, no fitting or neural training."""
+"""GPU roundoff-floor and extra-iteration diagnostics."""
 from __future__ import annotations
 
 import argparse

@@ -3,22 +3,22 @@
     "file": "lgnn/api.py",
     "source_name": "api.py",
     "source_sha256": "755463e654105355cb4db240ce6e1d104cd0e1622d42467c69d571a03ca457a5",
-    "sha256": "755463e654105355cb4db240ce6e1d104cd0e1622d42467c69d571a03ca457a5",
-    "operation": "unchanged copy"
+    "sha256": "1dd74bce42be1c54bd5708e0d84917afde50f4dac4e804a2f04e7588841878a4",
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
   },
   {
     "file": "lgnn/core.py",
     "source_name": "core.py",
     "source_sha256": "273eed2a931891ac309bf4640670a56840fc6e1c51f6fe1d8785548331c20167",
-    "sha256": "273eed2a931891ac309bf4640670a56840fc6e1c51f6fe1d8785548331c20167",
-    "operation": "unchanged copy"
+    "sha256": "d199ddfbf7e9181de7d60365c387033fdd1642274af5f2dcf58b1a58b70a6b2e",
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
   },
   {
     "file": "lgnn/execution.py",
     "source_name": "execution.py",
     "source_sha256": "b1a298b17a7b8b9cef5f40a4794fa7350ad91451b7fc7e5c5419bcf5c12cefc4",
-    "sha256": "b1a298b17a7b8b9cef5f40a4794fa7350ad91451b7fc7e5c5419bcf5c12cefc4",
-    "operation": "unchanged copy"
+    "sha256": "b363050305eedb566cf7c11747053a519827f9b200496f993ec986c508b45652",
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
   },
   {
     "file": "lgnn/__init__.py",
@@ -276,36 +276,36 @@
     "file": "experiments/recorded/paper1_checkpoint2.py",
     "source_name": "paper1_checkpoint2.py",
     "source_sha256": "a1515fc60390ce0d43cc7f6075239a7046719ac2b42dffb9faf4b835082f8dd6",
-    "sha256": "a1515fc60390ce0d43cc7f6075239a7046719ac2b42dffb9faf4b835082f8dd6",
-    "operation": "unchanged copy"
+    "sha256": "f11d02950b9a992a464e01398f51fe1385702a71e6bccdc6bf88f1bb0edeab0f",
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
   },
   {
     "file": "experiments/recorded/paper1_checkpoint3.py",
     "source_name": "paper1_checkpoint3.py",
     "source_sha256": "9a5069a0ab601f7b3e33648197ea19c4de5dd5ef8d67a40232665ac4ce2da967",
-    "sha256": "9a5069a0ab601f7b3e33648197ea19c4de5dd5ef8d67a40232665ac4ce2da967",
-    "operation": "unchanged copy"
+    "sha256": "28e04b68ce2f5ff0d640660bce4d331e7638f09fbaa967ebe8a8b8c4e7fdf6a2",
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
   },
   {
     "file": "experiments/recorded/paper1_checkpoint4.py",
     "source_name": "paper1_checkpoint4.py",
     "source_sha256": "998bce7804ca63339f1e8bb8409694b17fe68b1669460d0ba63e3aae272f4228",
-    "sha256": "998bce7804ca63339f1e8bb8409694b17fe68b1669460d0ba63e3aae272f4228",
-    "operation": "unchanged copy"
+    "sha256": "d44c286b4d6e43c29f9807d651facf605bead3f4f2ef273e5b2c0ea5f0f4d610",
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
   },
   {
     "file": "experiments/recorded/paper1_checkpoint5.py",
     "source_name": "paper1_checkpoint5.py",
     "source_sha256": "a7c4ff4dc3d79a3c603c4d7baa6d3dc60ba18b791b3fb53cf705933a59429b17",
-    "sha256": "a7c4ff4dc3d79a3c603c4d7baa6d3dc60ba18b791b3fb53cf705933a59429b17",
-    "operation": "unchanged copy"
+    "sha256": "4cc15100bd97ba83942192b60b475379b0187a7259f01cd0ddd79d821f633aa1",
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
   },
   {
     "file": "experiments/recorded/paper1_cp4_kernels.py",
     "source_name": "paper1_cp4_kernels.py",
     "source_sha256": "b1a298b17a7b8b9cef5f40a4794fa7350ad91451b7fc7e5c5419bcf5c12cefc4",
-    "sha256": "b1a298b17a7b8b9cef5f40a4794fa7350ad91451b7fc7e5c5419bcf5c12cefc4",
-    "operation": "unchanged copy"
+    "sha256": "b363050305eedb566cf7c11747053a519827f9b200496f993ec986c508b45652",
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
   },
   {
     "file": "experiments/recorded/paper1_cp4_sw_interpolation.py",
@@ -332,22 +332,22 @@
     "file": "experiments/recorded/paper1_cp3_point_geofno.py",
     "source_name": "paper1_cp3_point_geofno.py",
     "source_sha256": "6fcc0b4f62fb4dd4e0745ecdbf4e1a8c10ca82e8147147be008c2252efd639a9",
-    "sha256": "6be0b56acc3055634782280f29e412d500d78e115127af1799a4c66ae08e1a43",
-    "operation": "updated for the current manuscript"
+    "sha256": "4d6f6d53700a426001029c8e27a63c2cc944b0d8366933ff83974ed8b41fa420",
+    "operation": "updated for the current manuscript; comment/docstring cleanup (numerical code unchanged)"
   },
   {
     "file": "experiments/recorded/paper1_cp3_dirichlet_diagnosis.py",
     "source_name": "paper1_cp3_dirichlet_diagnosis.py",
     "source_sha256": "2324c7c6f56a1e75c284ec2c3d3345b2401109df4d4fc26228ab1b744803da3a",
-    "sha256": "2324c7c6f56a1e75c284ec2c3d3345b2401109df4d4fc26228ab1b744803da3a",
-    "operation": "unchanged copy"
+    "sha256": "353b10efe717e815cbfde4b94d4ec1c30f2b8f2fa26569e799d6ecd3836d416c",
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
   },
   {
     "file": "experiments/recorded/paper1_cp3_boundary_fix.py",
     "source_name": "paper1_cp3_boundary_fix.py",
     "source_sha256": "9a6d45318390a6aefb4ad4a040cb8cf159f653fcb44e9246323f5badc4335320",
-    "sha256": "9a6d45318390a6aefb4ad4a040cb8cf159f653fcb44e9246323f5badc4335320",
-    "operation": "unchanged copy"
+    "sha256": "7bb31ba6198491dd78e692fd601b6ffe0c8afbbf2f3779e140fe4576a53865b5",
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
   },
   {
     "file": "experiments/recorded/paper1_cp5_neural.py",
@@ -367,8 +367,8 @@
     "file": "experiments/recorded/paper1_cp5_sun.py",
     "source_name": "paper1_cp5_sun.py",
     "source_sha256": "372929c874899d5ddda11afcc5b74f98343caa1926e79f402ab6a0a18f26f176",
-    "sha256": "372929c874899d5ddda11afcc5b74f98343caa1926e79f402ab6a0a18f26f176",
-    "operation": "unchanged copy"
+    "sha256": "4bcd8a6f712a80b476109d5dcd6ac3ec664aadf764f3d4e6d800a4d3626a08f0",
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
   },
   {
     "file": "experiments/recorded/paper1_cp5_sun_evaluation.py",
@@ -381,8 +381,8 @@
     "file": "experiments/recorded/finalize_paper1_cp5_completion.py",
     "source_name": "finalize_paper1_cp5_completion.py",
     "source_sha256": "0329e52dfd90ae847c1990fa07e85d1f7eae2e5e94c1c79894f94a95e176ca6e",
-    "sha256": "0329e52dfd90ae847c1990fa07e85d1f7eae2e5e94c1c79894f94a95e176ca6e",
-    "operation": "unchanged copy"
+    "sha256": "ef0550c6c4f4b1c74c017ddb02e61dc915edef09dbdae82e7462e447eb339d99",
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
   },
   {
     "file": "experiments/recorded/prepare_paper1_cp5_complete_repository.py",
@@ -402,8 +402,8 @@
     "file": "experiments/recorded/audit_dirichlet_exact_boundary.py",
     "source_name": "audit_dirichlet_exact_boundary.py",
     "source_sha256": "2af8345e777bf17caa59ac1da06279631315fa9945efb43ed00070796f204e3e",
-    "sha256": "2af8345e777bf17caa59ac1da06279631315fa9945efb43ed00070796f204e3e",
-    "operation": "unchanged copy"
+    "sha256": "c49b0f263d7a01280a1ecccc97e5e31aa14f37fa77174a55db1ba51ae8897a61",
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
   },
   {
     "file": "experiments/recorded/verify_paper1_checkpoint5.py",
@@ -574,8 +574,8 @@
     "source_name": "Section4_20260817.ipynb",
     "source_index": 16,
     "source_sha256": "f1f70ad1bcdd66b9768e5c235939d161f28db3d537cc094cacf7234e71ac8bd2",
-    "sha256": "88237ea1eba720fbb47dd515adb985df02b16ac6f3016f643b5bcb84ac18f465",
-    "operation": "AST definitions/config only; experiment entrypoint omitted"
+    "sha256": "0c68721d6de3c5ac309d1eff1d52d8052457ff1a65092d1bfce7b12a3c0e97d5",
+    "operation": "AST definitions/config only; experiment entrypoint omitted; comment/docstring cleanup (numerical code unchanged)"
   },
   {
     "file": "experiments/fixed/fixed_quadrature.py",
@@ -596,15 +596,15 @@
     "file": "experiments/revision/e0_compression.py",
     "source_name": "e0_compression.py",
     "source_sha256": "42ed7b5d4b9dcda81287d9ee5cba86541f44512efd11853747b4337a15238249",
-    "sha256": "42ed7b5d4b9dcda81287d9ee5cba86541f44512efd11853747b4337a15238249",
-    "operation": "unchanged copy"
+    "sha256": "8412e6ead50f7a9438f312431ba1ee798cc7b6ab61deba3480ac4328faa2a4be",
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
   },
   {
     "file": "experiments/revision/e1_plateau.py",
     "source_name": "e1_plateau.py",
     "source_sha256": "6d46e6ac93a6c4be518f47e9a102bdfbf516d711b8f75cc2507380d2fd21fe46",
-    "sha256": "6d46e6ac93a6c4be518f47e9a102bdfbf516d711b8f75cc2507380d2fd21fe46",
-    "operation": "unchanged copy"
+    "sha256": "b55921fd4d9245df4935b89aef13b83c405afac003303b5792981bc9e1f388b1",
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
   },
   {
     "file": "experiments/revision/e2_profile.py",
@@ -617,8 +617,8 @@
     "file": "experiments/revision/e4_memory.py",
     "source_name": "e4_memory.py",
     "source_sha256": "2e0e3baad0b7d4240fdb7ba99c2cc2c4af50a772721c2593b493f2470704e2e6",
-    "sha256": "2e0e3baad0b7d4240fdb7ba99c2cc2c4af50a772721c2593b493f2470704e2e6",
-    "operation": "unchanged copy"
+    "sha256": "6803bf5c9924778b9750dc2a443bf8b919371eb099a6d99e883b12d5966549c4",
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
   },
   {
     "file": "experiments/revision/e5_small.py",
@@ -631,36 +631,36 @@
     "file": "experiments/flower/cp6_amend2_gpu.py",
     "source_name": "cp6_amend2_gpu.py",
     "source_sha256": "0436cc0302fe113485214f22b14d6fdbb0282bded6e5bf002813188561c22bd9",
-    "sha256": "0436cc0302fe113485214f22b14d6fdbb0282bded6e5bf002813188561c22bd9",
-    "operation": "unchanged copy"
+    "sha256": "bf4e68270e15604ab72d2b67b9f2c97fbdc0954145c6781b25dc8ecd65485e3c",
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
   },
   {
     "file": "experiments/flower/cp6_amend2_records.py",
     "source_name": "cp6_amend2_records.py",
     "source_sha256": "581948f9fe79a7ca2b24268d2dacc7c7da05967f511ba678202dc37639e4479b",
-    "sha256": "581948f9fe79a7ca2b24268d2dacc7c7da05967f511ba678202dc37639e4479b",
-    "operation": "unchanged copy"
+    "sha256": "425cf24c15affae954a1ae2898603ac8c6958650fe922ef9bb0214679067a108",
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
   },
   {
     "file": "experiments/flower/cp6_amendment1.py",
     "source_name": "cp6_amendment1.py",
     "source_sha256": "c7511b47488f2043dde38723957389706923283db24db6981862c01b2bc81cf2",
-    "sha256": "c7511b47488f2043dde38723957389706923283db24db6981862c01b2bc81cf2",
-    "operation": "unchanged copy"
+    "sha256": "ad3012ae31f79af29300f92a20e5ec9fd466ab2186d58673071571f58e7fa08c",
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
   },
   {
     "file": "experiments/flower/cp6_collect_generation_environment.py",
     "source_name": "cp6_collect_generation_environment.py",
     "source_sha256": "20b7e3e1bf7912a374296cab0e3dd9ca99bf53e275979c13b31d20ec89909eb1",
-    "sha256": "20b7e3e1bf7912a374296cab0e3dd9ca99bf53e275979c13b31d20ec89909eb1",
-    "operation": "unchanged copy"
+    "sha256": "48ba3955774cb307063a88abe4584c0d52472ef4921fd0df3a350f99c904ed39",
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
   },
   {
     "file": "experiments/flower/cp6_driver.py",
     "source_name": "cp6_driver.py",
     "source_sha256": "1a3e494c9ebe1027688550c5d2977534fc8f55dbe3a62f7acce25352a2092923",
-    "sha256": "1a3e494c9ebe1027688550c5d2977534fc8f55dbe3a62f7acce25352a2092923",
-    "operation": "unchanged copy"
+    "sha256": "5b22cc864277bda7cafb531deee44e6448c111e815180dfb50b00cf9ef7d1dcd",
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
   },
   {
     "file": "experiments/flower/cp6_e23.py",
@@ -680,8 +680,8 @@
     "file": "experiments/flower/cp6_environment_audit.py",
     "source_name": "cp6_environment_audit.py",
     "source_sha256": "5c46d6e2e5069ba009642511ecb43aa147ba3e6488d0247fe734be89819e5385",
-    "sha256": "5c46d6e2e5069ba009642511ecb43aa147ba3e6488d0247fe734be89819e5385",
-    "operation": "unchanged copy"
+    "sha256": "f0a00bcdaaedea7f0b83c88e32d81c7bd6f904d18f5502d989e30197d9bfd785",
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
   },
   {
     "file": "experiments/flower/cp6_figures.py",
@@ -701,15 +701,15 @@
     "file": "experiments/flower/cp6_g0.py",
     "source_name": "cp6_g0.py",
     "source_sha256": "3514eab7be847702123afa26fecba96ab3041a4336df2f98cb360173a85bb493",
-    "sha256": "3514eab7be847702123afa26fecba96ab3041a4336df2f98cb360173a85bb493",
-    "operation": "unchanged copy"
+    "sha256": "aafe166889fd4655880584f52f4b1294e7d449f0f793c19b3adff5743996d9f1",
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
   },
   {
     "file": "experiments/flower/cp6_networks.py",
     "source_name": "cp6_networks.py",
     "source_sha256": "37a6dc88f53b366e0618b2308cd3041e8db54567f8ca03b56a1c9cc2f0e24ded",
-    "sha256": "37a6dc88f53b366e0618b2308cd3041e8db54567f8ca03b56a1c9cc2f0e24ded",
-    "operation": "unchanged copy"
+    "sha256": "d3624cbc4d752a7a37b433f5c79e49cc3b06c60e7528649a3894e7d799d885c5",
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
   },
   {
     "file": "experiments/flower/cp6_neural.py",
@@ -722,8 +722,8 @@
     "file": "experiments/flower/cp6_numerical_diagnostic.py",
     "source_name": "cp6_numerical_diagnostic.py",
     "source_sha256": "b656eb0c74cb00e8eb1a04872951c75896e28939ab45d7960eb17c30f893401a",
-    "sha256": "b656eb0c74cb00e8eb1a04872951c75896e28939ab45d7960eb17c30f893401a",
-    "operation": "unchanged copy"
+    "sha256": "481a4505c9b2cc1ec0ef97b5e65016723ead3b086920ae349143c411c65a95fb",
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
   },
   {
     "file": "experiments/flower/cp6_phase2.py",
@@ -736,15 +736,15 @@
     "file": "experiments/flower/cp6_preflight.py",
     "source_name": "cp6_preflight.py",
     "source_sha256": "33f8cddb052299c39e283433a5040f8bb65ad5f181d18489e554ecf7725f8fa3",
-    "sha256": "33f8cddb052299c39e283433a5040f8bb65ad5f181d18489e554ecf7725f8fa3",
-    "operation": "unchanged copy"
+    "sha256": "ec17ca5ef1fa06a9e2243add9656cd61c14714fdf70427fdfc8528aa865a0f6a",
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
   },
   {
     "file": "experiments/flower/cp6_references.py",
     "source_name": "cp6_references.py",
     "source_sha256": "c6995d7b34cd3a46d6dd099364d3fe6ca663ef1806055e75fb049cead3aab767",
-    "sha256": "c6995d7b34cd3a46d6dd099364d3fe6ca663ef1806055e75fb049cead3aab767",
-    "operation": "unchanged copy"
+    "sha256": "4d177c1cf4bdf92ea74b43cc4ef50e68af8eccb2af976f07a794d71f689a0660",
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
   },
   {
     "file": "experiments/flower/cp6_remaining.py",
@@ -764,8 +764,8 @@
     "file": "experiments/flower/cp6_sun_evaluation.py",
     "source_name": "cp6_sun_evaluation.py",
     "source_sha256": "4b3a509670cf8c7eae1974d364e0c84a14810be8bf5f08af2dc677ddead2946c",
-    "sha256": "4b3a509670cf8c7eae1974d364e0c84a14810be8bf5f08af2dc677ddead2946c",
-    "operation": "unchanged copy"
+    "sha256": "ec5dc5dcfc74a1c61a75c69f3ad66d96e61d28adc82d0853bd4f41b466df3c0d",
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
   },
   {
     "file": "experiments/flower/cp6_sun_flower.py",

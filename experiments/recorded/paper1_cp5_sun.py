@@ -1,8 +1,6 @@
-"""Run the unmodified mathematical core of Sun's original Poisson disc script.
+"""Run Sun's Poisson disc script with epoch-boundary checkpoints.
 
-AST extraction stops before the original training loop/plotting tail. The
-original train_epoch/test_epoch are compiled verbatim. Only checkpoint/log
-administration is wrapped, including exact epoch-boundary resume.
+Compile the original train_epoch/test_epoch functions via AST extraction.
 """
 from __future__ import annotations
 

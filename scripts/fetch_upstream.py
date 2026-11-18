@@ -1,4 +1,4 @@
-"""Explicitly fetch the pinned author source; no upstream source is relicensed."""
+"""Fetch pinned upstream sources."""
 import argparse
 from pathlib import Path
 import subprocess

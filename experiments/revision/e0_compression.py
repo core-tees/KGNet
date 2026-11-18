@@ -1,8 +1,4 @@
-"""E0 only: frozen-model trace compression audit and controlled refits.
-
-No accepted checkpoint, model, or reference file is modified. Later experiments
-are deliberately not dispatched from this module.
-"""
+"""Trace compression audit and controlled refits."""
 from __future__ import annotations
 
 import os
@@ -285,7 +281,6 @@ def install_basis(ns, domain, boundary, q, K, factor):
     order = max(1, int(round(base_order * factor)))
     if domain.name == "square":
         raise ValueError("E0b changes basis order only for circle and triangle")
-    # Baseline calls precisely the old builder; variants change only degree.
     Q = original_trace["Q"] if factor == 1 else ns["_box_arnoldi_complex_trace_basis"](domain, boundary, order)
     trace = dict(Q=Q, order=order, basis_kind=original_trace["basis_kind"])
     def fixed_basis(actual_domain, actual_boundary, n_columns):

@@ -1,4 +1,4 @@
-"""CP6 E1: resumable CPU-only references using the unmodified supplied solver."""
+"""Resumable Shortley-Weller reference generation."""
 from __future__ import annotations
 
 import argparse

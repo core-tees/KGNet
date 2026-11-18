@@ -1,4 +1,4 @@
-"""Amendment 2 R1/R2: CPU-only record corrections, retaining every original column."""
+"""Resolution flags and paired-reference record corrections."""
 from __future__ import annotations
 
 from datetime import datetime, timezone

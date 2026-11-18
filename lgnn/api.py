@@ -1,4 +1,4 @@
-"""Small public interface to the unchanged frozen LGNN numerical core."""
+"""Model loading and field evaluation."""
 from pathlib import Path
 import json
 import math

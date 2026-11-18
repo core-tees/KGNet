@@ -1,4 +1,4 @@
-"""E4: unchanged frozen 3D implementation, actual memory and cold costs."""
+"""3D memory measurements and cold-process timings."""
 from __future__ import annotations
 import argparse
 import ast

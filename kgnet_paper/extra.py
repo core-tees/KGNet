@@ -1,4 +1,4 @@
-"""Portable orchestration; the recorded fitting and loss functions are unchanged."""
+"""Timing, boundary lifting, and learned-baseline experiments."""
 from pathlib import Path
 import importlib
 import json
@@ -100,7 +100,7 @@ def dirichlet(args,out):
 
 
 def flower_setup(directory):
-    """Standalone run context, not a forged completion of historical gates."""
+    """Create directories for a standalone flower run."""
     out=Path(directory);out.mkdir(parents=True,exist_ok=True)
     runtime.flower()
     for folder in ('models','neural_data','neural_jobs','remaining_cases','figures','timings','logs','e1_references'):
@@ -111,7 +111,7 @@ def flower_setup(directory):
 
 
 def flower_evaluate(directory,spec,data,infer,micro,metadata):
-    """Fresh predictions and raw errors; archival resolution metadata stays separate."""
+    """Evaluate flower predictions against Shortley-Weller references."""
     D,_,_=runtime.flower()
     from cp6_reference import SWReference
     from cp6_remaining_common import encode_sources,time_batches
@@ -192,7 +192,7 @@ def train_extra(args,out):
 
 
 def sun_evaluate(args,out):
-    """Original learned kernel, evaluated online in tiles; no dense operator cache."""
+    """Evaluate the Sun kernel in tiles without caching a dense operator."""
     from . import references
     ns=runtime.recorded(out)
     import paper1_cp5_sun_evaluation as N

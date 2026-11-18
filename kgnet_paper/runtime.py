@@ -1,4 +1,4 @@
-"""Load readable frozen definitions, with all experiment autoruns removed."""
+"""Load frozen definitions without starting experiments."""
 from __future__ import annotations
 import contextlib
 import ast
@@ -58,7 +58,7 @@ def fixed(name, output):
 
 
 def recorded(output):
-    """Adapt only historical path/context access; numerical functions stay copied."""
+    """Load recorded experiments with repository-relative paths."""
     ns = load(output)
     cp2 = importlib.import_module("paper1_checkpoint2")
     cp2.load_scope = lambda directory: load(directory)
@@ -146,7 +146,6 @@ def revision(output):
     import e0_compression as E0
     import e1_plateau as E1
     E0.scope = lambda directory: load(directory)
-    # Work copies use a common portable input layout rather than workstation pointers.
     E0.WORKSPACE = E1.WORKSPACE = ROOT
     return out, E0, E1
 

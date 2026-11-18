@@ -1,4 +1,4 @@
-"""Paper-facing name for the unchanged lattice Green numerical core."""
+"""Public KGNet interface."""
 from pathlib import Path
 import json
 import math

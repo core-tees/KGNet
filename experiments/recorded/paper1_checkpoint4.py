@@ -1,7 +1,4 @@
-"""Checkpoint 4 matched-accuracy measurements, with resumable case workers.
-
-Accepted checkpoint-3 inputs stay immutable. No figure work or FNO training.
-"""
+"""Matched-accuracy measurements with resumable workers."""
 from __future__ import annotations
 
 import os
@@ -838,7 +835,6 @@ def refresh(path):
         combined.to_csv(path / original.name, index=False)
         all_points.append(combined)
     if len(point_new) and "B2c" in point_new.method.unique():
-        # B2c exists above in accepted data; only create it if it was absent.
         if not (path / "wp1b_pointload_B2c.csv").exists():
             point_new[point_new.method.eq("B2c")].to_csv(path / "wp1b_pointload_B2c.csv", index=False)
     if all_points:

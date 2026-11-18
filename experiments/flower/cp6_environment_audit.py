@@ -1,4 +1,4 @@
-"""Strict CP6 reproduction/environment audit; never relaxes or bypasses the gate."""
+"""Conformance and environment checks."""
 from __future__ import annotations
 
 import argparse

@@ -1,4 +1,4 @@
-"""Run on the machine that GENERATED the CP6 expected JSON; no scientific solves."""
+"""Record the environment used to generate the conformance reference."""
 from __future__ import annotations
 
 import argparse

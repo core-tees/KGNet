@@ -1,8 +1,6 @@
 """Analytic disk/theta rectangle references and the reflected triangle.
 
-These implement the formulas described in the manuscript, independently of
-the separately supplied reference file. The finite sinc expression removes
-the corrector's removable diagonal singularity.
+The sinc expression resolves the corrector's removable diagonal singularity.
 """
 import numpy as np
 

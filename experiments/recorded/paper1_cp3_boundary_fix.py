@@ -1,8 +1,4 @@
-"""Boundary-only circle lifting and an explicit repair of Green surface evaluation.
-
-The accepted runs and fitted coefficients are immutable. This supplement keeps
-the failed inward-difference route as evidence, rather than relabeling it.
-"""
+"""Circle lifting with analytic source derivatives and product integration."""
 from pathlib import Path
 import argparse
 import math
@@ -21,9 +17,7 @@ from paper1_cp3_dirichlet_diagnosis import harmonic, integrate_exact
 def circle_poisson_lift(target, boundary_values, domain):
     """Integrate the disk Poisson kernel against a boundary trig interpolant.
 
-    Only boundary samples enter this function. No interior reference values,
-    numerical normal differences, or target-dependent boundary masks are used.
-    Samples must be real and at theta=2*pi*j/N, as in sample_boundary().
+    Boundary samples must be real and at theta=2*pi*j/N.
     """
     target = np.asarray(target, dtype=np.float64).reshape(-1, 2)
     values = np.asarray(boundary_values, dtype=np.float64)
@@ -87,11 +81,10 @@ def learned_image_normal_derivative(ns, model, target, sources, normals):
 
 @torch.inference_mode()
 def learned_green_product_lift(ns, model, target, boundary_values):
-    """Repair source differentiation and the known singular free-space part.
+    """Integrate -d_n(Ghat) = -d_n(Phi) - d_n(Hhat).
 
-    Integrate -d_n(Ghat)= -d_n(Phi)-d_n(Hhat). The first term uses analytic
-    circle product integration; the image term uses analytic derivatives and
-    periodic trapezoidal quadrature. The saved Green model is unchanged.
+    Use circle product integration for Phi and periodic trapezoidal
+    quadrature of the analytic image derivatives for Hhat.
     """
     domain = model.domain
     values = np.asarray(boundary_values, dtype=np.float64)

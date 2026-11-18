@@ -1,7 +1,4 @@
-"""Independent checks of the archived circle Green boundary implementation.
-
-No fitting, GPU work, notebook edits, or archived-result replacement.
-"""
+"""Check the circle Green boundary implementation."""
 from pathlib import Path
 import argparse
 import json

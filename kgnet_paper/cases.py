@@ -1,4 +1,4 @@
-"""Numerical recipes corresponding to the manuscript, not CSV replay."""
+"""Manuscript experiment recipes."""
 from __future__ import annotations
 import hashlib
 import json
@@ -256,7 +256,6 @@ def backend(args,out):
     values = kgnet.load_family(args.domain,M)["f"][:args.count or 3]
     merged = kgnet.fft_plan(model,M)
     a = kgnet.distributed_field(model,values,merged).numpy()
-    # Keep both original kernels/weights; do not replace either by a shorter image set.
     old=runtime.parity(out)
     plan,_=old['g47_lgnn_plan'](model.domain,M,{'model':model})
     b=old['g47_lgnn_predict'](values,plan,model.domain,model).cpu().numpy()

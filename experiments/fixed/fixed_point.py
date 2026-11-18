@@ -60,12 +60,7 @@ def _polygon_distance_product_mms(domain, X, Y):
     return (npack(u), npack(f))
 
 def manufactured_solution(domain, X, Y):
-    """Domain-aware manufactured solution for Section 4.4.
-
-    Returns (u_exact, f) for -Delta u = f with zero Dirichlet data on the tested domain.
-    The implementation is vectorized with torch tensors on DEVICE and returns NumPy arrays
-    because the existing plotting/error code expects NumPy-compatible arrays.
-    """
+    """Return NumPy (u_exact, f) for -Delta u = f with zero Dirichlet data."""
     X_t = tpack(X)
     Y_t = tpack(Y)
     if domain.name == 'square':
@@ -163,14 +158,14 @@ def evaluate_distributed_source_fft_streaming(model, domain, M, progress=False, 
     return evaluate_distributed_source_fft(model, domain, int(M), grid_mode=FFT_GRID_MODE, reference_data=reference_data)
 
 def estimate_cellwise_kernel_bank_bytes(model, M, complex_bytes=16):
-    """Compatibility estimate for the new single extended-grid kernel."""
+    """Estimate extended-grid kernel memory."""
     M, q, K = (int(M), int(model.q), int(model.K))
     fine_side = M if M % q == 0 else 2 * math.lcm(M, q)
     pad = 2 * (fine_side + K * (fine_side // q))
     return int(pad * (pad // 2 + 1) * int(complex_bytes))
 
 def evaluate_distributed_source_fft_auto(model, domain, M, progress=False, reference_data=None):
-    """Exact merged FFT; no parity or reduced-precision fallback."""
+    """Build the merged FFT plan at the requested precision."""
     evaluate_distributed_source_fft_auto.last_mode = 'all-images-merged-f64'
     try:
         return evaluate_distributed_source_fft(model, domain, int(M), grid_mode=FFT_GRID_MODE, reference_data=reference_data)

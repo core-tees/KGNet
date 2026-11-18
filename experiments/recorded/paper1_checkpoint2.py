@@ -1,4 +1,4 @@
-"""Paper 1 checkpoint-2 calculations. No original experiment is overwritten."""
+"""Point, boundary, and precision diagnostics."""
 from __future__ import annotations
 
 import os
@@ -69,7 +69,6 @@ def new_run(notebook=None, cp1=None, directory=None, definitions=None):
     if len(definitions) != 8:
         raise ValueError("The frozen numerical runtime must contain eight definition cells")
     write_json(directory / "runtime_cells.json", definitions)
-    # This is an explicit, readable source snapshot, not an encoded executable bundle.
     (directory / "paper1_checkpoint2.py").write_text(Path(__file__).read_text(encoding="utf-8"), encoding="utf-8")
     write_json(config_path, dict(protocol=PROTOCOL, cp1=str(cp1), notebook=str(notebook),
         notebook_sha256=digest(notebook) if notebook.is_file() and not embedded else None,
@@ -595,7 +594,6 @@ def run_a1(directory):
                             release()
                         timing_rows.append(measured)
             print(f"[A1] {name}, Ns={Ns}: all eta and 1000-source tests complete", flush=True)
-        # The archived errors remain the primary L rows; new evaluations also audit reconstruction.
         for q0, K0 in PAIRS[name]:
             audit_path = root / "chunks" / f"A1_LGNN_{name}_q{q0}_K{K0}_reconstruction.csv"
             if not audit_path.exists():
@@ -704,7 +702,6 @@ def run_a3(directory):
                 E_v=np.linalg.norm(v[i] - exact_v[i]) / np.linalg.norm(exact_v[i]), E_w=Ew))
         del plan, model
         release()
-    # The failed historical representation is explicitly retained, not superseded by lifting.
     historical = pd.read_csv(Path(config(directory)["cp1"]) / "wp1_dirichlet.csv")
     historical.to_csv(Path(directory) / "wp1_dirichlet_CP1_unchanged.csv", index=False)
     return save_table(directory, "wp1b_dirichlet.csv", rows)
@@ -1161,7 +1158,6 @@ def finalize_protocol(directory):
         del model
         release()
     timings.to_csv(root / "wp1b_timings.csv", index=False)
-    # Structural values were not in CP1; retain the reused coordinates and new values.
     reciprocal, jumps = [], []
     for path in root.glob("chunks/A4_*_reciprocity_raw.csv"):
         frame = pd.read_csv(path)
@@ -1554,7 +1550,6 @@ def main():
 
 
 
-# Export this readable definition cell for independent cold workers.
 if "__file__" not in globals():
     _notebook_path = ROOT / "Paper1_Checkpoint2_20261002.ipynb"
     _cells = json.loads(_notebook_path.read_text(encoding="utf-8"))["cells"]

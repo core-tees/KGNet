@@ -1,4 +1,4 @@
-"""Read-only host workload check. Never kills or pauses another user's program."""
+"""Read-only checks for competing CPU and GPU workloads."""
 from __future__ import annotations
 
 import argparse

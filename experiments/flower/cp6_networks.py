@@ -20,11 +20,9 @@ def basis(layer,mapped,inverse=False):
 
 
 class GeoOperator(nn.Module):
-    """A shared geometric transform per batch, with all gradients retained.
+    """Share the geometry transform within each batch.
 
-    Input channels are [f,x,y] or [f,log(a),x,y]. Splitting the linear
-    lifting before the NUFFT is algebraically identical to official forward.
-    Nothing is cached across optimizer updates or inference calls.
+    Channels are [f,x,y] or [f,log(a),x,y]; no cross-call cache is used.
     """
     def __init__(self,width,modes,dependent_channels=1,M=64):
         super().__init__()

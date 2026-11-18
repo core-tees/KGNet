@@ -38,7 +38,6 @@ def dataset(directory, ns, name):
 
 def namespace(directory, ns, data):
     fresh = cp.fp32_namespace(ns, directory)
-    # This directory has only this new task's checkpoints, never distributed ones.
     fresh.update(GEOFNO_CHECKPOINT_DIR=a.addon(directory) / "geofno_resume",
                  GEOFNO_ENABLE_CHECKPOINT=True, GEOFNO_RESUME_CHECKPOINT=True,
                  GEOFNO_CHECKPOINT_EVERY=5, GEOFNO_PRINT_EVERY=5)
@@ -195,7 +194,6 @@ def run_e5(directory):
                        labels=data["labels"], input_encoding=data["input_encoding"],
                        normalization=data["normalization_scope"], training_peak_gib=entry["peak_cuda_memory_gib"])
             row.update(timing)
-            # Timing already includes domain/M and the explicit pipeline convention.
             a.write(summary, row)
             rows.append(row)
             pd.DataFrame(rows).to_csv(Path(directory) / "wp1b_geofno_pointsource.csv", index=False)

@@ -1,4 +1,4 @@
-"""Sequential, resumable E1a/E1b/E1c; accepted main-table models are immutable."""
+"""Resumable quadrature refinement and plateau experiments."""
 from __future__ import annotations
 
 import os
@@ -145,7 +145,6 @@ def reference(directory,ns,domain,M,sources):
     source_hash=hashlib.sha256(np.ascontiguousarray(sources).tobytes()).hexdigest()
     path=root/"references"/f"{domain.name}_M{M}_n{len(sources)}_{source_hash[:12]}.npz"
     if not path.exists():
-        # E0 already contains exactly the same 1000-source reference for these cases.
         prior=Path(read(root/"config.json")["accepted_E0"])/"references"/f"{domain.name}_point_M128.npz"
         if M==128 and prior.is_file():
             with np.load(prior) as data:

@@ -1,4 +1,4 @@
-"""Finalize the English checkpoint-5 record without inventing missing results."""
+"""Assemble the checkpoint-5 report and delivery files."""
 from pathlib import Path
 import csv
 import io
@@ -223,8 +223,6 @@ def finalize(path=None):
         for file in path.glob("*.csv"):
             shutil.copy2(file,ALL_CODE/"record_tables/checkpoint5"/file.name)
         archive(ALL_CODE,path/"paper1-all-code-local.zip")
-    # This bundle has its own nonrecursive inventory. The run's full manifest is
-    # refreshed by the coordinator after finalization and is not copied stale.
     bundle=path/"Checkpoint5_Report_and_Tables_EN.zip"
     with zipfile.ZipFile(bundle,"w",compression=zipfile.ZIP_DEFLATED) as output:
         inventory=[]

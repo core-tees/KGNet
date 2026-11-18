@@ -1,8 +1,4 @@
-"""Checkpoint 3: frozen-weight merged-FFT retiming and paired backend audit.
-
-All numerical workers are independent Python processes. Accepted CP2/WP1 rows
-are copied, never recomputed or overwritten. No Geo-FNO training is performed.
-"""
+"""Frozen-model FFT timings and paired backend checks in independent workers."""
 from __future__ import annotations
 
 import os
