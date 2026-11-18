@@ -11,8 +11,8 @@
   },
   {
     "file": ".gitignore",
-    "bytes": 221,
-    "sha256": "d3d8b6753f7c01589e8fce8104c7296e6f945d20ab0759b6c8504da9c808bee9"
+    "bytes": 4881,
+    "sha256": "c16ca2dcde539d43a9ae5154211c808660638e4c5dc094e589a1316b0eeaaeb5"
   },
   {
     "file": "CITATION.cff",
@@ -26,8 +26,8 @@
   },
   {
     "file": "README.md",
-    "bytes": 3613,
-    "sha256": "a4ae27add854b029964ca93ec3a60d154d6ea7cf2a97c74272bf112c5004b682"
+    "bytes": 3673,
+    "sha256": "dd3999d756fcb372e50c7a26b380820fcb1a28976922c5d711b781e5714eb993"
   },
   {
     "file": "THIRD_PARTY_NOTICES.md",

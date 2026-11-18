@@ -1,4 +1,7 @@
-# KGNet: Paper
+# 2026-KGNet-Paper
+Code for Xu and Younis (2026a)
+
+## Reproduction Package
 
 Companion to **KGNet: a kaleidoscopic Green's network for elliptic problems on fixed domains**, including Online Resource 1. The source PDFs are identified by SHA-256 in `provenance/manuscripts.json`; they are not redistributed.
 
