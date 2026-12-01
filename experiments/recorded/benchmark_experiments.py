@@ -25,17 +25,17 @@ import numpy as np
 import pandas as pd
 import psutil
 import torch
-import paper1_checkpoint2 as cp
-import paper1_checkpoint3 as c3
-import paper1_cp3_point_addendum as a3
-import paper1_cp3_sw_point as sw
-import paper1_cp4_kernels as kernels
+import constant_experiments as cp
+import distributed_experiments as c3
+import point_experiments as a3
+import shortley_weller_point as sw
+import fft_benchmarks as kernels
 
 ROOT = Path(__file__).resolve().parent
-SOURCE = ROOT / "paper1_checkpoint3_results/20261005_144649"
-REQUIREMENTS = Path("D:/博士/research/Article/Lattice Green's NN/Drafts/2026-10-02/paper1/checjpoint3_for_zexuan3")
-LATEST = ROOT / "paper1_checkpoint4_latest.json"
-PROTOCOL = "review-v6-paper1-20261006"
+SOURCE = ROOT / "distributed_experiments_results/20261005_144649"
+REQUIREMENTS = ROOT / "inputs" / "protocol"
+LATEST = ROOT / "benchmark_experiments_latest.json"
+PROTOCOL = "review-v6-kgnet-20261006"
 P2 = ROOT / "lgf-benchmark/results/p2_original_20261005_102300_172689"
 CACHED = "all-images-merged-v1-cached"
 POINT_BATCHED = "point-batched-tensor-v1"
@@ -82,7 +82,7 @@ def directory(path=None):
 
 
 def prepare(path=None):
-    path = Path(path or ROOT / "paper1_checkpoint4_results" / datetime.now().strftime("%Y%m%d_%H%M%S")).resolve()
+    path = Path(path or ROOT / "benchmark_experiments_results" / datetime.now().strftime("%Y%m%d_%H%M%S")).resolve()
     path.mkdir(parents=True, exist_ok=True)
     if (path / "config.json").exists():
         return path
@@ -110,12 +110,12 @@ def prepare(path=None):
     inputs.update({str(file.relative_to(path)): digest(file) for file in (path / "sources").glob("*.csv")})
     inputs["runtime_cells.json"] = digest(path / "runtime_cells.json")
     write(path / "frozen_inputs.json", inputs)
-    code_names = ("paper1_checkpoint4.py", "paper1_cp4_kernels.py", "paper1_checkpoint2.py", "paper1_checkpoint3.py", "paper1_cp3_point_addendum.py", "paper1_cp3_sw_point.py")
+    code_names = ("benchmark_experiments.py", "fft_benchmarks.py", "constant_experiments.py", "distributed_experiments.py", "point_experiments.py", "shortley_weller_point.py")
     config = dict(protocol=PROTOCOL, created=now(), accepted_checkpoint3=str(SOURCE),
                   cp1=str(path / "inputs/cp1"), precision="float64", threads=8,
                   cold_repeats=3, warmups=3, timed_repeats=20, distributed_queries=50,
                   point_queries=1000, mask_radius=11.72, gpu_limit_gib=7,
-                  figure_policy="G7 hold: no figures before the consolidated list; G8 F6/Figure16 closed",
+                  figure_policy="No figures are exported by this benchmark",
                   ORCID="0009-0002-3592-6623", credit_roles_confirmed=True,
                   code_hashes={name: digest(ROOT / name) for name in code_names})
     write(path / "config.json", config)
@@ -136,7 +136,7 @@ def prepare(path=None):
         distributed_error="Native WP2 cell-centre grid, uniform area weights, same 50 continuous manufactured loads; no mask or new interpolation rule",
         point_error="Original 1000 continuous sources; common receiver grid M128 or explicitly separate M64 comparison; corrector norm, fixed 11.72 physical mask, nearfield inside the same radius",
         frozen_policy="No tuning on test loads/sources; B1 eta selected from original five independent tuning loads before opening test fields; failures retained",
-        administrative_policy="Author-provided ORCID and confirmed CRediT; no account access, DOI creation or publication"))
+        administrative_policy="Author and contribution metadata only"))
     administrative(path)
     update_status(path)
     manifest(path)
@@ -153,8 +153,7 @@ def administrative(path):
     (path / "AUTHOR_INFORMATION_EN.md").write_text(
         "# Author Information\n\nZexuan Xu ORCID: 0009-0002-3592-6623 (author supplied).\n\n"
         "Confirmed CRediT roles:\n\n- Zexuan Xu: Conceptualization; Methodology; Software; Validation; Writing - Original draft.\n"
-        "- R. M. Younis: Conceptualization; Methodology; Supervision; Writing - Review & Editing; Funding acquisition.\n\n"
-        "Funding wording remains the supervisor's responsibility. G7 figure work is on hold. G8 F6 and Figure16 are closed; existing figures are retained unchanged.\n",
+        "- R. M. Younis: Conceptualization; Methodology; Supervision; Writing - Review & Editing; Funding acquisition.\n",
         encoding="utf-8")
 
 
@@ -393,7 +392,7 @@ def cold_worker(path, spec, destination):
 def run_child(path, mode, spec, destination, suffix=""):
     log = path / "logs" / f"{tag(spec)}_{mode}{suffix}.log"
     with log.open("w", encoding="utf-8") as stream:
-        result = subprocess.run([sys.executable, "-u", str(ROOT / "paper1_checkpoint4.py"), mode,
+        result = subprocess.run([sys.executable, "-u", str(ROOT / "benchmark_experiments.py"), mode,
                                 "--directory", str(path), "--spec", json.dumps(spec), "--destination", str(destination)],
                                 stdout=stream, stderr=subprocess.STDOUT)
     if result.returncode:
@@ -782,8 +781,8 @@ def update_status(path):
         rows.append(dict(item=name, status="delivered" if ok == count else ("partial" if results else "not_run"),
                          completed=ok, requested=count, reason="Complete" if ok == count else "Pending cases or preserved failures; see logs and chunks"))
     rows.extend([dict(item="G6", status="delivered", reason="Author ORCID supplied; CRediT roles explicitly confirmed"),
-                 dict(item="G7", status="not_run", reason="Supervisor explicitly requires waiting for consolidated figure list"),
-                 dict(item="G8", status="delivered", reason="F6 and Figure16 closed; old figures retained without Origin export")])
+                 dict(item="G7", status="not_run", reason="No figure export in this benchmark"),
+                 dict(item="G8", status="delivered", reason="Existing figures retained")])
     pd.DataFrame(rows).to_csv(path / "delivery_status.csv", index=False)
     return rows
 
@@ -957,14 +956,13 @@ def reference_annotations(path, frame):
 
 def report(path):
     status = pd.read_csv(path / "delivery_status.csv")
-    lines = ["# Paper1 Checkpoint 4: Matched-Accuracy Measurements", "", f"Protocol: {PROTOCOL}", "",
+    lines = ["# kgnet Checkpoint 4: Matched-Accuracy Measurements", "", f"Protocol: {PROTOCOL}", "",
              "Checkpoint 3 numerical results are retained unchanged. This run supplies the missing coarse-grid and point-query costs, cached-map timing, nearfield measurements and the reference-truncation audit. No new figure work or Geo-FNO training was performed.", "",
              "## Status", "", markdown(status), "",
              "## Cost Protocol", "", "Online values are medians and quartiles of twenty host-to-host full-query batch averages after three warmups. CUDA synchronization brackets every GPU timing. CPU threading is fixed to eight; real arithmetic is float64 and TF32 is disabled. Offline costs use three new independent cold Python processes and include fitting and preparation. Seeded LGNN fits are repeated solely for cost measurement and compared against the frozen coefficients; all test fields use those frozen coefficients, never a newly selected fit.", "",
              "## Accuracy", "", "Distributed rows retain the native-grid WP2 error definition over the same fifty continuous loads. Point-source rows use the original thousand physical positions and an explicitly identified M128 or M64 receiver grid. Both the median and p95 corrector discrepancy must pass for a point-source matched-accuracy comparison; mean relative L2 controls distributed matching.", "",
-             "## Configuration Count", "", "G2's sentence says eleven configurations, but its explicit list contains twelve, including square q1 K3 M512. All twelve enumerated configurations are handled and archived; no row is silently omitted.", "",
-             "## Scope", "", "The additional LGNN point path changes only tensor execution, not coefficients, source locations, image family or arithmetic precision. Source subbatches bound memory; every image term and receiver is evaluated. The reference-floor check compares identical separated-series conventions at 1024 and 2048 modes; their difference is an empirical resolution indicator, not a certified exact-solution error bound.", "",
-             "G7 figure work remains on hold. G8 F6 and Figure16 are closed and the old figures stay unchanged. Author ORCID and confirmed CRediT roles are in AUTHOR_INFORMATION_EN.md."]
+             "## Configuration Count", "", "The sweep includes twelve configurations, including square q=1, K=3, M=512.", "",
+             "## Scope", "", "The additional LGNN point path changes only tensor execution, not coefficients, source locations, image family or arithmetic precision. Source subbatches bound memory; every image term and receiver is evaluated. The reference-floor check compares identical separated-series conventions at 1024 and 2048 modes; their difference is an empirical resolution indicator, not a certified exact-solution error bound."]
     for filename,title,columns in (
         ("wp2d.csv","New Distributed Measurements",["stage","domain","method","q","K","M","N_s","eta","E_mean","E_max","A_s","b_median_s","b_q1_s","b_q3_s","storage_MiB","mapping_cached","status"]),
         ("wp1b_timings.csv","New Point-Query Measurements",["domain","method","q","K","N_s","M","evaluation_grid_M","corrector_median","corrector_p95","A_s","b_s","b_q1_s","b_q3_s","persistent_mib","backend","status"]),

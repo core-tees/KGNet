@@ -504,7 +504,7 @@ def g47_wp1_pointload(domains=('circle', 'triangle', 'square'), n_sources=1000):
 
 def g47_wp1_kelvin_table2():
     """Use the saved Section 4.3.3 positions and refitted errors."""
-    candidates = [Path(DATA_DIR) / 'section433_circle_test_errors.csv', Path('D:\\博士\\research\\Green_function\\code\\section4_lgnn_outputs\\data\\section433_circle_test_errors.csv')]
+    candidates = [Path(DATA_DIR) / 'section433_circle_test_errors.csv']
     available = next((p for p in candidates if p.exists()), None)
     if available is None:
         print('[4.7.1] Table-2 circle source CSV unavailable; Kelvin audit deferred.')

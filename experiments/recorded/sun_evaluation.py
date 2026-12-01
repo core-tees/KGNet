@@ -14,8 +14,8 @@ import numpy as np
 import pandas as pd
 import torch
 
-import paper1_checkpoint5 as cp5
-from paper1_cp5_sun import TRAIN_DIR
+import comparison_experiments as cp5
+from sun_training import TRAIN_DIR
 
 RADIUS = 250.
 CENTER = (250., 250.)

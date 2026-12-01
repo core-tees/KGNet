@@ -71,7 +71,7 @@
     }
   ],
   "E3c": {
-    "source": "C:\\Users\\Zexuan Xu\\Documents\\Codex\\2026-05-25\\files-mentioned-by-the-user-bin\\paper1_checkpoint3_results\\20261005_144649\\reports\\source_excerpts\\section46_current.py",
+    "source": "Original run archive: section46_current.py",
     "source_sha256": "876548713b44fc27dcde5621db2b69f378d7947547fca9aca177c29d456ce616",
     "matches_current_notebook": true,
     "top_flux": "Direct Green Neumann boundary integral via _s46_top_flux_field, flux=-2; no lift",

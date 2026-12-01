@@ -1,15 +1,15 @@
-# 2026-KGNet-Paper
-Code for Xu and Younis (2026a)
+# KGNet
+Code and reproducibility materials for Xu and Younis.
 
 ## Reproduction Package
 
-Companion to **KGNet: a kaleidoscopic Green's network for elliptic problems on fixed domains**, including Online Resource 1. The source PDFs are identified by SHA-256 in `provenance/manuscripts.json`; they are not redistributed.
+Companion to **KGNet: a kaleidoscopic Green's network for elliptic problems on fixed domains**, including Online Resource 1. Manuscript and supplement PDFs are not redistributed here.
 
 ## What Is Included
 
 - The KGNet numerical core, bounding-box MFS-SVD/Arnoldi fit, point evaluation, and merged-image single-convolution evaluation.
 - Frozen KGNet coefficients, the exact physical test-source positions, and manufactured-load parameters.
-- Constant-coefficient, variable-coefficient flower, cube, and supplementary study recipes from the current manuscript.
+- Constant-coefficient, variable-coefficient flower, cube, and supplementary experiment recipes.
 - Analytic-label Geo-FNO/FNO for the constant-coefficient comparisons; the published Shortley-Weller labels for the flower benchmarks.
 - Accepted numerical CSV/NPZ data and raw timing arrays, separated from new computations.
 - Notebook entry points with explicit run switches. No expensive fit starts merely by importing a module.
@@ -50,11 +50,11 @@ python -m kgnet_paper run points --domain square --q 1 --K 3 --M 128 --count 100
 
 ## Guide
 
-- [Paper-to-code map](docs/PAPER_MAP.md)
+- [Experiment-to-code map](docs/PAPER_MAP.md)
+- [Paper and supplement result figures](figures/README.md)
 - [Numerical protocol and run instructions](docs/REPRODUCTION.md)
-- [GitHub upload guide, Chinese](docs/GITHUB_UPLOAD_ZH.md)
 - [Third-party provenance and licenses](THIRD_PARTY_NOTICES.md)
 
-The public API is `kgnet`. `lgnn` and `experiments/recorded` retain historical identifiers for provenance; launch published experiments through `kgnet_paper` or the notebooks, not their old workstation-specific administrative `main` functions.
+The public API is `kgnet`. Run the experiments through `kgnet_paper` or the notebooks. Modules under `experiments/` are implementation details, not standalone entry points.
 
 The superseded constant-coefficient FD training runs and classical comparison experiments are not part of this release. The flower FD recipe and polygon reference solvers are still required by the paper; they are not deprecated.

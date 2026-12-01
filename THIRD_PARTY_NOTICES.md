@@ -2,7 +2,7 @@
 
 ## KGNet
 
-Original project code retains its existing MIT license. Zexuan Xu: ORCID 0009-0002-3592-6623. R. M. Younis is listed as coauthor. Manuscript PDFs are not redistributed. No unassigned DOI, journal acceptance, or GitHub URL is asserted.
+KGNet is distributed under the MIT license. Author and citation information is in `CITATION.cff`.
 
 ## Geo-FNO
 
@@ -18,4 +18,4 @@ No redistribution license was found in the available upstream checkout. Therefor
 
 The original supplied theta reference files are not redistributed. `kgnet_paper/references.py` independently implements the mathematical formula and is checked against symmetry and boundary identities. The manuscript must still cite its mathematical reference sources; a software license does not replace scholarly citation.
 
-Frozen KGNet models, test inputs and accepted measurements are the authors' scientific artifacts. Historical output metadata can mention the original workstation paths; supported execution paths are relative to this checkout. No credentials, private correspondence, review PDFs or training-resume dumps are intentionally included.
+Frozen KGNet models, test inputs, and archived measurements are included. Local path annotations in the records have been removed or made relative; measurement values are unchanged.

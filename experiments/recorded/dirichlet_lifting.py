@@ -9,9 +9,9 @@ import numpy as np
 import pandas as pd
 import torch
 
-import paper1_checkpoint2 as cp
-import paper1_checkpoint3 as cp3
-from paper1_cp3_dirichlet_diagnosis import harmonic, integrate_exact
+import constant_experiments as cp
+import distributed_experiments as cp3
+from dirichlet_diagnostics import harmonic, integrate_exact
 
 
 def circle_poisson_lift(target, boundary_values, domain):
@@ -185,7 +185,7 @@ def run(directory, levels=(128, 256, 512, 1024)):
         normal = np.column_stack((np.cos(angle), np.sin(angle)))
         source = np.asarray(domain.center)+float(domain.radius)*normal
         probe = np.asarray(domain.center)+np.array([[0, 0], [-50, -50], [50, -50]])
-        from paper1_cp3_dirichlet_diagnosis import free_normal_derivative
+        from dirichlet_diagnostics import free_normal_derivative
         analytic = free_normal_derivative(probe, source, normal)+learned_image_normal_derivative(
             ns, model, probe, source, normal)
         eps = 0.01
@@ -244,7 +244,7 @@ def run(directory, levels=(128, 256, 512, 1024)):
         timing="Lift wall times are diagnostic single CPU/GPU wall measurements, not benchmark A/b",
         historical_diagnostic_sha256=old_hash, models_sha256=original_models))
     for name in (Path(__file__).name, "audit_dirichlet_exact_boundary.py",
-                 "test_paper1_cp3_boundary_fix.py"):
+                 "test_dirichlet_lifting.py"):
         shutil.copy2(cp3.ROOT/name, directory/name)
     return pd.DataFrame(rows)
 

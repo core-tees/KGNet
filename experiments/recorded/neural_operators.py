@@ -18,9 +18,9 @@ import torch
 from torch import nn
 import torch.nn.functional as F
 
-import paper1_checkpoint5 as cp5
-import paper1_checkpoint2 as cp2
-from paper1_cp5_sun import atomic_save, rng, restore_rng
+import comparison_experiments as cp5
+import constant_experiments as cp2
+from sun_training import atomic_save, rng, restore_rng
 
 TRAIN_SEED = 20261008
 FIT_SEEDS = (20261009, 20261010, 20261011)

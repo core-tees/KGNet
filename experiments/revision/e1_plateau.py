@@ -27,7 +27,7 @@ import e0_compression as E0
 
 HERE = Path(__file__).resolve().parent
 WORKSPACE = HERE.parent
-PROTOCOL = "paper1-revision-E1-20261022-v1"
+PROTOCOL = "kgnet-revision-E1-20261022-v1"
 MAIN = (("circle",16,3), ("triangle",16,5), ("square",16,3), ("square",1,3))
 SWEEP = tuple((domain,q,K) for domain,K in (("circle",3),("triangle",5),("square",3))
               for q in (1,2,4,8,16))
@@ -414,7 +414,7 @@ def cold_worker(directory,domain_name,q,K,repeat,destination):
         seed=ns["SEED"],sources_per_cell=max(16,math.ceil(1024/q**2)),
         val_sources_per_cell=max(4,math.ceil(256/q**2)),rcond=1e-12)
     torch.cuda.synchronize();fit_s=time.perf_counter()-t0
-    import paper1_cp4_kernels as kernels
+    import fft_benchmarks as kernels
     t0=time.perf_counter()
     plan=kernels.cached_fft_plan(ns,trained["model"],domain,256,sample_limit=8)
     torch.cuda.synchronize();plan_s=time.perf_counter()-t0
@@ -479,7 +479,7 @@ def score_sweep(directory,ns,model,costs,origin):
         raise RuntimeError("Unmatched distributed test dataset")
     fields=ns["_evaluate_mms_family"](model.domain,256,{k:np.asarray(v) for k,v in parameters["parameters"].items()},
                                       output_dtype=np.float64)
-    import paper1_cp4_kernels as kernels
+    import fft_benchmarks as kernels
     plan=kernels.cached_fft_plan(ns,model,model.domain,256,sample_limit=8)
     pred=ns["apply_merged_image_fft_batch"](model,model.domain,fields["f"].to(ns["DEVICE"]),plan).cpu().numpy()
     exact=fields["u"].numpy();mask=np.asarray(fields["mask"],bool)

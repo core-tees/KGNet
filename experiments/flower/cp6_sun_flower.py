@@ -29,7 +29,7 @@ import cp6_definitions as D
 
 VENDOR = ROOT/"vendor/SgEncd_Green_Function"
 if not VENDOR.is_dir():
-    VENDOR = ROOT.parent/"paper1_checkpoint5/vendor/SgEncd_Green_Function"
+    VENDOR = ROOT.parent/"comparison_experiments/vendor/SgEncd_Green_Function"
 TRAIN = VENDOR/"Exp_Poisson2D/SgEncd_Green_Poisson2D/Train_SgEncd_Green_Poisson2D"
 SCRIPT = TRAIN/"train_SgEncd_Green_Poisson2D.py"
 MODEL = TRAIN/"Models/FcNet/FcNet.py"

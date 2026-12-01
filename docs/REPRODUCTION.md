@@ -2,11 +2,11 @@
 
 ## Keep the Two Load Families Separate
 
-The fixed manufactured problem in Figure 3/11 and Figures S2-S5 is `manufactured_solution` in `experiments/fixed/fixed_quadrature.py`: a boundary-vanishing factor times a baseline and three signed isotropic Gaussians. All grid sizes use the same parameters.
+Figures 5 and 13 and Figures S2-S5 use the fixed load in `manufactured_solution` (`experiments/fixed/fixed_quadrature.py`). It is a boundary-vanishing factor times a baseline and three signed isotropic Gaussians, with the same parameters on every grid.
 
 The multi-query experiments use the **frozen 50-load parameter files**, not a new sample drawn with count 50. The family is a boundary-vanishing factor times a positive baseline and five anisotropic Gaussians. A different number of random draws can change this set even at the same seed. `kgnet.load_family` reads the deposited parameters.
 
-The historical fixed-load refinement curves also retain their **equal-area-disk self-cell value**. Later multi-query performance experiments use the exact square-cell self value, and the tight flower box uses the exact rectangular-cell mean. These are distinct diagonal quadrature conventions, not different FFT backends. `fixed-grid` sets `self_scheme='disk'`; the public API defaults to `'square'` for the performance cases. At square q1,K3,M32, using the disk convention gives 0.00165281645 as in Figure 3, whereas silently substituting the square convention gives about 0.00173743. Both use the merged-image single convolution. Keep this distinction when regenerating figures.
+Fixed-load refinement uses the equal-area-disk self-cell value (`self_scheme='disk'`). The multi-query experiments use the exact square-cell value, and the flower box uses the exact rectangular-cell mean. At q=1, K=3, and M=32 on the square, the disk rule gives 0.00165281645 (Figure 5b); the square rule gives about 0.00173743. Both use the merged-image single convolution.
 
 ## Fits and References
 
@@ -62,8 +62,6 @@ The boundary is `r(theta)=0.8+0.15*cos(5*theta)`. Both selected models use the d
 The variable layer solves `(I+S0 V)v=S0(f/s)`, `u=v/s`, with `s=sqrt(a)` and `V=Delta(s)/s`. For a point load it solves for the regular corrector, with the exact rectangular cell mean in the source cell. GMRES: projected residual <=1e-8, restart 50, maximum 400. Acceptance additionally requires the true residual <=max(1e-6,5*rounding_floor), using the deposited `R3_thresholds.csv`.
 
 Reference grids: 64 -> 960/check832, 128 ->1152/check896, 256 ->1280/check768. Evaluation cell centers coincide with reference centers; restriction, not interpolation. The standalone variable recipes recompute predictions and references. For the identical frozen tests they reuse only the deposited per-query reference-resolution metadata (not predictions or error values), explicitly labelled in the new CSV. Unmatched tests remain `unchecked_new_run`, not accepted as resolved by default. Keep raw errors separate from the `error >= 2*rho` reporting flag and the `resolution_proxy` marker.
-
-The E3 mixed-triangle experiment from the revision work was not included as a passed result in this paper. It is not an advertised reproduction target.
 
 ## Learned Baselines
 

@@ -1,10 +1,10 @@
 {
-  "protocol": "paper1-revision-E1-20261022-v1",
+  "protocol": "kgnet-revision-E1-20261022-v1",
   "recorded_utc": "2026-10-22T06:40:58.069998+00:00",
   "configuration": {
-    "protocol": "paper1-revision-E1-20261022-v1",
-    "accepted_snapshot": "C:\\Users\\Zexuan Xu\\Documents\\Codex\\2026-05-25\\files-mentioned-by-the-user-bin\\paper1_checkpoint4_results\\20261006_184904",
-    "accepted_E0": "C:\\Users\\Zexuan Xu\\Documents\\Codex\\2026-05-25\\files-mentioned-by-the-user-bin\\paper1_revision_20261021\\results\\20261021_224138",
+    "protocol": "kgnet-revision-E1-20261022-v1",
+    "accepted_snapshot": "Original run archive: 20261006_184904",
+    "accepted_E0": "Original run archive: 20261021_224138",
     "main_specs": [
       [
         "circle",
@@ -677,7 +677,7 @@
       "domain": "circle",
       "q": 16,
       "K": 3,
-      "file": "C:\\Users\\Zexuan Xu\\Documents\\Codex\\2026-05-25\\files-mentioned-by-the-user-bin\\paper1_revision_20261021\\E1_results\\20261022_001338\\inputs\\models\\circle_q16_K3.pt",
+      "file": "Original run archive: circle_q16_K3.pt",
       "sha256": "433004ba4c42922500255cdd03937c1a35a321cb528f9f33007489415a74c184",
       "origin": "accepted"
     },
@@ -685,7 +685,7 @@
       "domain": "triangle",
       "q": 16,
       "K": 5,
-      "file": "C:\\Users\\Zexuan Xu\\Documents\\Codex\\2026-05-25\\files-mentioned-by-the-user-bin\\paper1_revision_20261021\\E1_results\\20261022_001338\\inputs\\models\\triangle_q16_K5.pt",
+      "file": "Original run archive: triangle_q16_K5.pt",
       "sha256": "b9973a3db7eb0d3410190430b087f58bf097bcb1458769ac76ef5d2f09a56257",
       "origin": "accepted"
     },
@@ -693,7 +693,7 @@
       "domain": "square",
       "q": 16,
       "K": 3,
-      "file": "C:\\Users\\Zexuan Xu\\Documents\\Codex\\2026-05-25\\files-mentioned-by-the-user-bin\\paper1_revision_20261021\\E1_results\\20261022_001338\\inputs\\models\\square_q16_K3.pt",
+      "file": "Original run archive: square_q16_K3.pt",
       "sha256": "6b8fee9d166b009f895f61d9d1b7ee5627fcbbd110688a44c9de9731bc042e4c",
       "origin": "accepted"
     },
@@ -701,7 +701,7 @@
       "domain": "square",
       "q": 1,
       "K": 3,
-      "file": "C:\\Users\\Zexuan Xu\\Documents\\Codex\\2026-05-25\\files-mentioned-by-the-user-bin\\paper1_revision_20261021\\E1_results\\20261022_001338\\inputs\\models\\square_q1_K3.pt",
+      "file": "Original run archive: square_q1_K3.pt",
       "sha256": "78a65f96ce7ef740331f3c419f156faba72e4cd7f44cc85d0143e002f3979fe3",
       "origin": "accepted"
     }

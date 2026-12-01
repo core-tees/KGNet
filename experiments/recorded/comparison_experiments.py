@@ -19,27 +19,27 @@ import traceback
 
 if __name__ == "__main__":
     # Workers and their imported helpers must share the same pause exception.
-    sys.modules["paper1_checkpoint5"] = sys.modules[__name__]
+    sys.modules["comparison_experiments"] = sys.modules[__name__]
 
 import numpy as np
 import pandas as pd
 import psutil
 import torch
-import paper1_checkpoint4 as c4
-import paper1_checkpoint2 as c2
-import paper1_checkpoint3 as c3
-import paper1_cp3_point_addendum as point
-import paper1_cp3_sw_point as sw
-import paper1_cp4_sw_interpolation as interpolation
-import paper1_cp3_point_geofno as gf
+import benchmark_experiments as c4
+import constant_experiments as c2
+import distributed_experiments as c3
+import point_experiments as point
+import shortley_weller_point as sw
+import shortley_weller_interpolation as interpolation
+import geofno_point as gf
 
 ROOT = Path(__file__).resolve().parent
-INPUT = ROOT / "paper1_checkpoint5/requirements"
-CP4 = ROOT / "paper1_checkpoint4_results/20261006_184904"
+INPUT = ROOT / "comparison_experiments/requirements"
+CP4 = ROOT / "benchmark_experiments_results/20261006_184904"
 CP3 = c4.SOURCE
 CP2 = c3.CP2
-LATEST = ROOT / "paper1_checkpoint5_latest.json"
-PROTOCOL = "review-v7-paper1-20261007"
+LATEST = ROOT / "comparison_experiments_latest.json"
+PROTOCOL = "review-v7-kgnet-20261007"
 ITEMS = ("E5a", "E5b", "E5c", "E5d", "E3.1", "E3.2", "E1", "E2", "E4")
 CONFIG_KEYS = ("domain", "q", "K", "N_s", "eta", "M", "evaluation_grid_M", "backend")
 
@@ -85,7 +85,7 @@ def status(path=None):
     rows = []
     for item in ITEMS:
         file = path / "status" / f"{item}.json"
-        rows.append(read(file) if file.exists() else dict(item=item, status="not_run", reason="Pending in teacher-specified order"))
+        rows.append(read(file) if file.exists() else dict(item=item, status="not_run", reason="Pending earlier experiment stages"))
     frame = pd.DataFrame(rows)
     frame.to_csv(path / "delivery_status.csv", index=False)
     lines = ["# Checkpoint 5 Results", "", f"Updated: {stamp()}", "",
@@ -93,7 +93,7 @@ def status(path=None):
              "| Item | Status | Detail |", "|---|---|---|"]
     lines += [f"| {r['item']} | {r['status']} | {r['reason'].replace('|', ';')} |" for r in rows]
     lines += ["", "## Interpretation", "",
-              "Paper 1's main comparison class is learned Green functions and neural operators (Engineering with Computers). The settling classical comparisons are retained for the companion project and the compact disclosure appendix.", "",
+              "KGNet's main comparison class is learned Green functions and neural operators (Engineering with Computers). The settling classical comparisons are retained for the companion project and the compact disclosure appendix.", "",
               "Theta scores are discrepancies against the supplied closed-form reference, not certified continuum error bounds. Old series-based scores are retained alongside them. Matched selections require the specified accuracy criterion before comparing costs.", "",
               "The Sun gate uses the author's original loss, FP64, width 40, depth 3, AdamW, sample counts and all 30,000 epochs. Resume scaffolding preserves optimizer, scheduler and random states; it does not add early stopping. E3.2 is prohibited if the retraining gate fails.", "",
               "No figures, public repository, DOI or uploads have been created. Author identifiers are recorded in the E4 coverage and author-information files.", ""]
@@ -121,7 +121,7 @@ def status(path=None):
 def prepare(path=None):
     if path is None and LATEST.exists():
         return directory()
-    path = Path(path or ROOT / "paper1_checkpoint5_results" / datetime.now().strftime("%Y%m%d_%H%M%S")).resolve()
+    path = Path(path or ROOT / "comparison_experiments_results" / datetime.now().strftime("%Y%m%d_%H%M%S")).resolve()
     path.mkdir(parents=True, exist_ok=True)
     for name in ("inputs/cp1", "inputs/cp2", "inputs/cp3", "inputs/cp4", "inputs/requirements", "code/reference", "models", "sources", "references", "fields", "chunks", "cold", "timings", "logs", "status", "e3_sun", "config"):
         (path / name).mkdir(parents=True, exist_ok=True)
@@ -502,7 +502,7 @@ def settling(path):
             rows.append(run_case(path, "distributed", spec))
             pd.DataFrame(rows).to_csv(path / "wp2e.csv", index=False)
         set_status(path, item, "delivered", f"{len(cases)} configurations, three cold repeats and twenty warm batches each")
-    from paper1_cp5_matching import match_all
+    from accuracy_matching import match_all
     match_all(path)
     set_status(path, "E5d", "delivered", "Complete-pool accuracy-constrained selections, all dominators and N=1000 minima retained")
     manifest(path)
@@ -529,24 +529,18 @@ def run(path=None, stages=("E5", "E3")):
         if "E3" in stages:
             if not all(read(path / "status" / f"{item}.json")["status"] == "delivered" for item in ("E5a", "E5b", "E5c", "E5d")):
                 raise RuntimeError("E5 must finish before the E3 gate")
-            from paper1_cp5_sun import train_gate
+            from sun_training import train_gate
             train_gate(path)
         for item in ("E1", "E2"):
             if item in stages:
                 if not (path / "e3_sun/gate_complete.json").exists():
-                    raise RuntimeError("Complete the E3 gate before E1/E2, following the teacher's order")
-                from paper1_cp5_neural import experiments
+                    raise RuntimeError("Complete the E3 gate before E1/E2, as required by the validation protocol")
+                from neural_operators import experiments
                 experiments(path, item)
         if "E32" in stages:
-            from paper1_cp5_sun_evaluation import evaluate
+            from sun_evaluation import evaluate
             run_case(path, "sun-eval", dict(stage="E3.2", implementation="direct-corrector-v1"))
-        if "E4" in stages:
-            from prepare_paper1_cp5_complete_repository import prepare_all
-            prepare_all(path)
-        from finalize_paper1_cp5_completion import finalize
-        finalize(path)
-        write(path / "progress.json",dict(status="queue_finished",stages=list(stages),updated=stamp(),
-                                          completion=read(path / "completion.json")))
+        write(path / "progress.json", dict(status="queue_finished", stages=list(stages), updated=stamp()))
     except CheckpointPause as error:
         print(str(error), flush=True)
         write(path / "progress.json", dict(status="paused_at_checkpoint", updated=stamp()))
@@ -601,10 +595,10 @@ if __name__ == "__main__":
         run(args.directory, args.stages)
     else:
         if args.mode == "neural":
-            from paper1_cp5_neural import worker
+            from neural_operators import worker
             function = worker
         elif args.mode == "sun-eval":
-            from paper1_cp5_sun_evaluation import evaluate
+            from sun_evaluation import evaluate
             function = evaluate
         else:
             function = {"rescore": rescore_case, "distributed": distributed_case, "extra-mi": extra_mi_case}[args.mode]

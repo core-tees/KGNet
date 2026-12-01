@@ -1,5 +1,5 @@
 {
-  "protocol": "paper1-revision-E1-20261022-v1",
+  "protocol": "kgnet-revision-E1-20261022-v1",
   "domain": "square",
   "q": 4,
   "K": 3,
@@ -32,5 +32,5 @@
   "peak_memory_bytes": 188312576,
   "worker_sha256": "6d46e6ac93a6c4be518f47e9a102bdfbf516d711b8f75cc2507380d2fd21fe46",
   "timing_origin": "new_independent_cold_process",
-  "model_file": "C:\\Users\\Zexuan Xu\\Documents\\Codex\\2026-05-25\\files-mentioned-by-the-user-bin\\paper1_revision_20261021\\E1_results\\20261022_001338\\models\\square_q4K3_repeat2.pt"
+  "model_file": "Original run archive: square_q4K3_repeat2.pt"
 }

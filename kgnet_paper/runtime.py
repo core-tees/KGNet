@@ -60,11 +60,11 @@ def fixed(name, output):
 def recorded(output):
     """Load recorded experiments with repository-relative paths."""
     ns = load(output)
-    cp2 = importlib.import_module("paper1_checkpoint2")
+    cp2 = importlib.import_module("constant_experiments")
     cp2.load_scope = lambda directory: load(directory)
     cp2.fp32_namespace = fp32_namespace
-    import paper1_cp3_sw_point as sw
-    import paper1_cp4_sw_interpolation as sw_trace
+    import shortley_weller_point as sw
+    import shortley_weller_interpolation as sw_trace
     sw.interpolation_plan=sw_trace.interpolation_plan
     return ns
 
@@ -120,7 +120,7 @@ def prepare(output):
         for folder in ("sources", "inputs/sources",'point_addendum/sources'):
             shutil.copy2(file, out/folder/file.name)
     shutil.copy2(ROOT/"experiments/frozen/runtime_cells.json",out/"runtime_cells.json")
-    cfg = dict(protocol="paper1-v3-portable", E3_seed=20261007, no_test_selection=True,
+    cfg = dict(protocol="kgnet-reproduction-v1", E3_seed=20261007, no_test_selection=True,
         source_seed=20260926, load_seed=20260924, mask_radius=3*500/128,
         tau_svd=1e-12, boundary_points=2000,
         E1=str(ROOT/'data/published/revision/E1'))

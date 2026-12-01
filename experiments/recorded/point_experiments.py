@@ -25,13 +25,25 @@ import pandas as pd
 import psutil
 import torch
 
-import paper1_checkpoint2 as cp
-import paper1_checkpoint3 as c3
-import paper1_cp3_sw_point as sw
-from finalize_paper1_checkpoint3 import markdown_table
+import constant_experiments as cp
+import distributed_experiments as c3
+import shortley_weller_point as sw
+
+def markdown_table(frame):
+    values=[]
+    for _,row in frame.iterrows():
+        line=[]
+        for val in row:
+            if isinstance(val,(float,np.floating)):
+                line.append("" if np.isnan(val) else f"{val:.6g}")
+            else:
+                line.append(str(val))
+        values.append("| "+" | ".join(line)+" |")
+    return "| "+" | ".join(frame.columns)+" |\n| "+" | ".join(["---"]*len(frame.columns))+" |\n"+"\n".join(values)
+
 
 ROOT = Path(__file__).resolve().parent
-REQUIREMENTS = Path("D:/博士/research/Article/Lattice Green's NN/Drafts/2026-10-02/paper1/checkpoint3_for_zexuan_2/checkpoint3_for_zexuan")
+REQUIREMENTS = ROOT / "inputs" / "protocol"
 PROTOCOL = "checkpoint3-point-addendum-20261006-v1"
 MASK_RADIUS = 11.72
 BRACKET_PAIR = (10, 2)
@@ -86,7 +98,7 @@ def initialize(directory=None):
             shutil.copy2(source, destination)
         if source.exists() and cp.digest(destination) != cp.digest(source):
             raise RuntimeError(f"Accepted CP2 input changed: {name}")
-    for name in ("paper1_cp3_sw_point.py", "paper1_cp3_point_addendum.py", "paper1_cp3_point_geofno.py", "test_paper1_cp3_sw_point.py"):
+    for name in ("shortley_weller_point.py", "point_experiments.py", "geofno_point.py", "test_shortley_weller_point.py"):
         if (ROOT / name).is_file():
             if (ROOT / name).resolve() != (directory / name).resolve():
                 shutil.copy2(ROOT / name, directory / name)
@@ -233,7 +245,7 @@ def cold_sw(directory, ns, name, M):
         path = root / "cold" / f"B2_{name}_M{M}_r{repeat}.json"
         if not path.exists():
             with path.with_suffix(".log").open("w", encoding="utf-8") as log:
-                subprocess.run([sys.executable, str(ROOT / "paper1_cp3_sw_point.py"),
+                subprocess.run([sys.executable, str(ROOT / "shortley_weller_point.py"),
                                 "--geometry", str(geometry_path), "--M", str(M), "--destination", str(path)],
                                stdout=log, stderr=subprocess.STDOUT, check=True)
         records.append(c3.read(path))
@@ -512,7 +524,7 @@ def cold_gpu(directory, spec):
         destination = addon(directory) / "cold" / f"{tag}_r{repeat}.json"
         if not destination.exists():
             with destination.with_suffix(".log").open("w", encoding="utf-8") as log:
-                subprocess.run([sys.executable, str(ROOT / "paper1_cp3_point_addendum.py"),
+                subprocess.run([sys.executable, str(ROOT / "point_experiments.py"),
                     "--directory", str(directory), "--cold-point-spec", json.dumps(spec),
                     "--destination", str(destination)], stdout=log, stderr=subprocess.STDOUT, check=True)
         rows.append(c3.read(destination))
@@ -891,7 +903,7 @@ def run_stage(directory, stage, function):
 
 def run_all(directory=None, stages=("E4", "E6", "E7", "E5")):
     directory = initialize(directory)
-    from paper1_cp3_point_geofno import run_e5
+    from geofno_point import run_e5
     dispatch = dict(E4=run_e4, E6=run_e6, E7=run_e7, E5=run_e5)
     for stage in stages:
         write(addon(directory) / "progress.json", dict(status="running", stage=stage, updated=now(), pid=os.getpid()))
@@ -910,7 +922,7 @@ def write_report(directory):
     status = pd.read_csv(Path(directory) / "delivery_status.csv")
     comparisons = pd.read_csv(addon(directory) / "requirement_comparison.csv")
     report = ["# Checkpoint 3: point-source addendum", "", f"Updated: {now()}", "",
-              "## Scope and Status", "", "The original E1--E3 measurements, coefficient files, distributed-load Geo-FNO results, and documented nonzero-Dirichlet diagnosis are retained. The teacher's new point-source addendum adds E4--E7; these are additional experiments, not a replacement of the accepted distributed benchmark.", "",
+              "## Scope", "", "These point-load experiments complement the distributed-load benchmarks.", "",
               markdown_table(status), "", "## Requirement Integrity", "", markdown_table(comparisons), "",
               "## Nonzero Dirichlet", "",
               "The decomposition is u=v+w, with -Delta v=f, v|Gamma=0, and -Delta w=0, w|Gamma=g. The earlier approximately 0.39 full-field discrepancy was traced to near-boundary differentiation/quadrature, not removed by relabelling it. The archived numerical harmonic-lifting route and the boundary-only circle product-integration verification are distinguished from directly differentiating the learned Green kernel. See DIRICHLET_CORRECTION_EN.md, DIRICHLET_DIAGNOSIS_EN.md, and dirichlet_repair/boundary_repair_summary.csv for the unchanged detailed comparisons. No exact lifting is claimed as evidence of learned-kernel derivative accuracy.", "",
@@ -936,7 +948,7 @@ def launch(directory=None, stages=("E4", "E6", "E7", "E5")):
                 raise RuntimeError(f"An addendum worker is already running, PID {old['pid']}")
     logfile = addon(directory) / "logs" / f"coordinator_{datetime.now().strftime('%Y%m%d_%H%M%S')}.log"
     with logfile.open("w", encoding="utf-8") as log:
-        process = subprocess.Popen([sys.executable, "-u", str(ROOT / "paper1_cp3_point_addendum.py"),
+        process = subprocess.Popen([sys.executable, "-u", str(ROOT / "point_experiments.py"),
             "--directory", str(directory), "--stages", *stages], cwd=str(ROOT),
             stdout=log, stderr=subprocess.STDOUT,
             creationflags=(subprocess.CREATE_NO_WINDOW | subprocess.DETACHED_PROCESS) if os.name == "nt" else 0)

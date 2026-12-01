@@ -96,7 +96,7 @@ def collect_failures(directory):
 def report(directory):
     collect_failures(directory)
     state=pd.read_csv(directory/'delivery_status.csv')
-    lines=['# Paper 1: checkpoint 6 continuation','',
+    lines=['# KGNet: checkpoint 6 continuation','',
         f"Updated (UTC): {datetime.now(timezone.utc).isoformat()}.",'',
         state.to_markdown(index=False) if __import__('importlib').util.find_spec('tabulate') else state.to_string(index=False),'',
         'E2/E3 have complete case records, not universal strict-residual passes. See E23_RESIDUAL_AUDIT_EN.md. No old result, fitted coefficient or stopping tolerance was replaced.',

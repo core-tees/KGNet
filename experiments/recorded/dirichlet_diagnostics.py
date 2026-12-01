@@ -6,8 +6,8 @@ import time
 import numpy as np
 import pandas as pd
 import torch
-import paper1_checkpoint2 as cp
-import paper1_checkpoint3 as cp3
+import constant_experiments as cp
+import distributed_experiments as cp3
 
 
 def harmonic(points):
@@ -205,7 +205,7 @@ def main(directory):
         cp.release()
     for q in (4,16):
         save('exact_harmonic_lifting_control',0,None,exact_w,q)
-    source=cp3.ROOT/'paper1_data_20261003/data/current/WP1/wp1b_dirichlet_per_query.csv'
+    source=cp3.ROOT/'kgnet_data_20261003/data/current/WP1/wp1b_dirichlet_per_query.csv'
     if source.is_file():
         import shutil
         shutil.copy2(source,output/'accepted_CP2_lifting_errors.csv')

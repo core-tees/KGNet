@@ -9,8 +9,8 @@
       "Sun_online_assumed_s": 0.0,
       "N_zero_online": 53651287.44058546,
       "scope": "Uses archived same-grid point timing; no comparable-error assertion implied",
-      "source_Sun": "C:\\Users\\Zexuan Xu\\Documents\\Codex\\2026-05-25\\files-mentioned-by-the-user-bin\\paper1_checkpoint5_results\\20261007_185910\\e3_sun_timings.csv",
-      "source_KGNet": "C:\\Users\\Zexuan Xu\\Documents\\Codex\\2026-05-25\\files-mentioned-by-the-user-bin\\paper1_checkpoint4_results\\20261006_184904\\wp1b_timings.csv"
+      "source_Sun": "data/published/cp5/e3_sun_timings.csv",
+      "source_KGNet": "data/published/cp4/wp1b_timings.csv"
     },
     {
       "comparison": "Point source, circle",
@@ -21,8 +21,8 @@
       "Sun_online_assumed_s": 0.0,
       "N_zero_online": 14627310.174095167,
       "scope": "Uses archived same-grid point timing; no comparable-error assertion implied",
-      "source_Sun": "C:\\Users\\Zexuan Xu\\Documents\\Codex\\2026-05-25\\files-mentioned-by-the-user-bin\\paper1_checkpoint5_results\\20261007_185910\\e3_sun_timings.csv",
-      "source_KGNet": "C:\\Users\\Zexuan Xu\\Documents\\Codex\\2026-05-25\\files-mentioned-by-the-user-bin\\paper1_checkpoint4_results\\20261006_184904\\wp1b_timings.csv"
+      "source_Sun": "data/published/cp5/e3_sun_timings.csv",
+      "source_KGNet": "data/published/cp4/wp1b_timings.csv"
     },
     {
       "comparison": "Distributed, flower H1",
@@ -33,8 +33,8 @@
       "Sun_online_assumed_s": 0.0,
       "N_zero_online": 33978057.36191131,
       "scope": "Archived b already is batch wall time divided by query count; do not divide it twice",
-      "source_Sun": "C:\\Users\\Zexuan Xu\\Documents\\Codex\\2026-05-25\\files-mentioned-by-the-user-bin\\paper1_checkpoint6\\results\\20261015_162746\\amendment2\\e4_sun_loads.csv",
-      "source_KGNet": "C:\\Users\\Zexuan Xu\\Documents\\Codex\\2026-05-25\\files-mentioned-by-the-user-bin\\paper1_checkpoint6\\results\\20261015_162746\\amendment2\\e2_kgnetv_loads.csv"
+      "source_Sun": "Original run archive: e4_sun_loads.csv",
+      "source_KGNet": "Original run archive: e2_kgnetv_loads.csv"
     },
     {
       "comparison": "Distributed, flower H1",
@@ -45,8 +45,8 @@
       "Sun_online_assumed_s": 0.0,
       "N_zero_online": 1422564.469808485,
       "scope": "Archived b already is batch wall time divided by query count; do not divide it twice",
-      "source_Sun": "C:\\Users\\Zexuan Xu\\Documents\\Codex\\2026-05-25\\files-mentioned-by-the-user-bin\\paper1_checkpoint6\\results\\20261015_162746\\amendment2\\e4_sun_loads.csv",
-      "source_KGNet": "C:\\Users\\Zexuan Xu\\Documents\\Codex\\2026-05-25\\files-mentioned-by-the-user-bin\\paper1_checkpoint6\\results\\20261015_162746\\amendment2\\e2_kgnetv_loads.csv"
+      "source_Sun": "Original run archive: e4_sun_loads.csv",
+      "source_KGNet": "Original run archive: e2_kgnetv_loads.csv"
     },
     {
       "comparison": "Point, flower H1",
@@ -57,8 +57,8 @@
       "Sun_online_assumed_s": 0.0,
       "N_zero_online": 19948470.071493622,
       "scope": "Archived b already is batch wall time divided by query count; do not divide it twice",
-      "source_Sun": "C:\\Users\\Zexuan Xu\\Documents\\Codex\\2026-05-25\\files-mentioned-by-the-user-bin\\paper1_checkpoint6\\results\\20261015_162746\\amendment2\\e4_sun_sources.csv",
-      "source_KGNet": "C:\\Users\\Zexuan Xu\\Documents\\Codex\\2026-05-25\\files-mentioned-by-the-user-bin\\paper1_checkpoint6\\results\\20261015_162746\\amendment2\\e3_kgnetv_sources.csv"
+      "source_Sun": "Original run archive: e4_sun_sources.csv",
+      "source_KGNet": "Original run archive: e3_kgnetv_sources.csv"
     },
     {
       "comparison": "Point, flower H1",
@@ -69,8 +69,8 @@
       "Sun_online_assumed_s": 0.0,
       "N_zero_online": 1441331.9920184677,
       "scope": "Archived b already is batch wall time divided by query count; do not divide it twice",
-      "source_Sun": "C:\\Users\\Zexuan Xu\\Documents\\Codex\\2026-05-25\\files-mentioned-by-the-user-bin\\paper1_checkpoint6\\results\\20261015_162746\\amendment2\\e4_sun_sources.csv",
-      "source_KGNet": "C:\\Users\\Zexuan Xu\\Documents\\Codex\\2026-05-25\\files-mentioned-by-the-user-bin\\paper1_checkpoint6\\results\\20261015_162746\\amendment2\\e3_kgnetv_sources.csv"
+      "source_Sun": "Original run archive: e4_sun_sources.csv",
+      "source_KGNet": "Original run archive: e3_kgnetv_sources.csv"
     }
   ],
   "formula": "N0=(A_Sun-A_KGNet)/b_KGNet with Sun b set to zero; cost algebra, not an accuracy comparison",
@@ -88,7 +88,7 @@
     "author_log_best": 4.87e-06,
     "author_log_best_epoch": 19138,
     "author_log_final": 7.2e-06,
-    "teacher_comparison_value": 4.87e-06,
+    "published_comparison_value": 4.87e-06,
     "mathematical_changes": "none: original train_epoch/test_epoch, model, data and optimizer unchanged",
     "administrative_changes": "Seed recorded; figures skipped; atomic epoch-boundary checkpoint and append-only CSV; true resume after scheduler step",
     "author_best_selection": "minimum TRAIN loss (preserved); additional best TEST checkpoint only for gate diagnosis",

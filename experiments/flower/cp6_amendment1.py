@@ -62,8 +62,8 @@ def apply_amendment1(directory):
     for filename in ("g0_conformance_comparison.csv", "CONFORMANCE_NOTE_EN.md", "conformance_decision.json"):
         if (directory/filename).is_file() and not (history/filename).exists():
             shutil.copy2(directory/filename, history/filename)
-    notebook = ROOT/"Paper1_Checkpoint6_20261015.ipynb"
-    old_notebook = history/"Paper1_Checkpoint6_before_amendment1.ipynb"
+    notebook = ROOT/"kgnet_Checkpoint6_20261015.ipynb"
+    old_notebook = history/"kgnet_Checkpoint6_before_amendment1.ipynb"
     if notebook.is_file() and not old_notebook.exists():
         shutil.copy2(notebook, old_notebook)
     shutil.copy2(amendment, directory/"inputs"/amendment.name)
@@ -73,7 +73,7 @@ def apply_amendment1(directory):
     comparison.to_csv(directory/"g0_conformance_amendment1_comparison.csv", index=False)
     score = comparison[comparison.metric.isin(["err_load", "err_corr", "masked"])]
     resolution = comparison[comparison.metric.isin(["ref_res_load", "ref_res_corr"])]
-    summary = dict(protocol="review-v8-paper1-cp6-20261015", criterion="checkpoint6_amendment_1",
+    summary = dict(protocol="review-v8-kgnet-cp6-20261015", criterion="checkpoint6_amendment_1",
                    passed=bool(comparison.passed.all()), compared_numeric_values=len(comparison),
                    matched_values=int(comparison.passed.sum()), amendment_sha256=sha256(amendment),
                    amendment_file=str(directory/"inputs"/amendment.name),

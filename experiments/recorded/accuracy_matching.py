@@ -6,7 +6,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-PROTOCOL = "review-v7-paper1-20261007"
+PROTOCOL = "review-v7-kgnet-20261007"
 
 
 def valid(frame):
@@ -75,7 +75,7 @@ def match_distributed(path):
 
 
 def match_point(path):
-    from paper1_checkpoint5 import normalized
+    from comparison_experiments import normalized
     timings = []
     for label in ("cp2", "cp3", "cp4"):
         frame = normalized(pd.read_csv(path / "inputs" / label / "wp1b_timings.csv", low_memory=False))
@@ -161,8 +161,8 @@ def match_point(path):
 
 def complete_point_timing_coverage(path):
     """Retain every original 1000-source target without borrowing FFT costs."""
-    import paper1_checkpoint5 as cp5
-    from paper1_checkpoint4 import POINT_ORIGINAL
+    import comparison_experiments as cp5
+    from benchmark_experiments import POINT_ORIGINAL
     source = pd.read_csv(path / "inputs/cp4/wp1b_pointload_L.csv", low_memory=False)
     timings = cp5.normalized(pd.read_csv(path / "inputs/cp4/wp1b_timings.csv", low_memory=False))
     output = path / "matching_missing_point_timings.csv"

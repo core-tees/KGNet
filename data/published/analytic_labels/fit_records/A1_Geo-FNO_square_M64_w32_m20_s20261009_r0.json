@@ -26,7 +26,7 @@
   "timing_scope": "host-to-host batch wall time / query count",
   "raw_timing_file": "timings/2b6585901c1fe2a5cee0.npy",
   "status": "ok",
-  "protocol": "paper1-label-accuracy-v1",
+  "protocol": "kgnet-label-accuracy-v1",
   "precision": "float32",
   "AMP": false,
   "TF32": false,

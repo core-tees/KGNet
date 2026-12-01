@@ -25,12 +25,11 @@ import torch
 HERE = Path(__file__).resolve().parent
 WORKSPACE = HERE.parent
 sys.path.insert(0, str(WORKSPACE))
-sys.path.insert(0, str(WORKSPACE / "paper1_checkpoint6"))
-import paper1_checkpoint2 as cp
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "flower"))
+import constant_experiments as cp
 from cp6_preflight import check_host, require_clear_host
 
-PROTOCOL = "paper1-revision-E0-20261021-v1"
-SPEC_ATTACHMENT = Path("C:/Users/Zexuan Xu/.codex/attachments/de87fe47-3fef-4d3a-96e7-99d7397ac573/已粘贴的文本.txt")
+PROTOCOL = "kgnet-revision-E0-20261021-v1"
 SPECS = (("circle", 16, 3), ("triangle", 16, 5), ("square", 1, 3))
 
 
@@ -88,13 +87,11 @@ def prepare(directory=None):
     directory = Path(directory or HERE / "results" / datetime.now().strftime("%Y%m%d_%H%M%S")).resolve()
     if (directory / "config.json").exists():
         return directory
-    accepted = Path(read(WORKSPACE / "paper1_checkpoint4_latest.json")["directory"])
+    accepted = Path(read(WORKSPACE / "benchmark_experiments_latest.json")["directory"])
     directory.mkdir(parents=True, exist_ok=True)
     for name in ("inputs/models", "inputs/loads", "inputs/sources", "spectra", "models", "cold", "scores", "references", "logs", "code", "diagnostics"):
         (directory / name).mkdir(parents=True, exist_ok=True)
     shutil.copy2(accepted / "runtime_cells.json", directory / "runtime_cells.json")
-    if SPEC_ATTACHMENT.exists():
-        shutil.copy2(SPEC_ATTACHMENT, directory / "inputs/experiment_design.md")
     for name, q, K in SPECS:
         shutil.copy2(accepted / "models" / f"{name}_q{q}_K{K}.pt", directory / "inputs/models")
         shutil.copy2(accepted / "inputs/cp1" / f"loads_{name}.json", directory / "inputs/loads")
@@ -320,7 +317,7 @@ def cold_worker(directory, name, q, K, factor, repeat, destination):
     torch.cuda.synchronize()
     fit_s = time.perf_counter()-t0
     start = time.perf_counter()
-    import paper1_cp4_kernels as kernels
+    import fft_benchmarks as kernels
     plan = kernels.cached_fft_plan(ns, trained["model"], domain, 256, sample_limit=8)
     torch.cuda.synchronize()
     plan_s = time.perf_counter()-start
@@ -392,7 +389,7 @@ def point_reference(directory, ns, name, sources):
 
 @torch.inference_mode()
 def score_model(directory, ns, model, factor_label, trace):
-    import paper1_cp4_kernels as kernels
+    import fft_benchmarks as kernels
     root = Path(directory)
     domain, q, K = model.domain, model.q, model.K
     tag = f"{domain.name}_q{q}K{K}_{factor_label}"

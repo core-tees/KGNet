@@ -13,7 +13,7 @@ import time
 import psutil
 
 COMPUTE_NAMES = re.compile(r"python|jupyter|matlab|moose|wsl|octave", re.I)
-TRAIN_COMMAND = re.compile(r"train|paper2|p2_original|GF-Net|checkpoint5|cp6_sun_flower", re.I)
+TRAIN_COMMAND = re.compile(r"train|GF-Net|comparison_experiments|cp6_sun_flower", re.I)
 
 
 def inspect_workload(interval=3.0):

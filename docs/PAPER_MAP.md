@@ -1,45 +1,44 @@
 # Manuscript and Supplement Map
 
-This map targets `KGNet_Zexuan_Xu_1_humanized_v2.pdf` and Online Resource 1 (`ESM_1.pdf`), identified in `provenance/manuscripts.json`. Run commands are `python -m kgnet_paper run RECIPE ...`. Published data are under `data/published`; `scripts/archive_index.py` lists deposited files and columns. The manuscript scope excludes the superseded constant-coefficient FD training and classical benchmark tables.
+Run recipes with `python -m kgnet_paper run RECIPE ...`. Archive paths are relative to `data/published`. Figure and table numbers follow the current manuscript and Online Resource 1; archived filenames are unchanged.
 
-| Paper item | Fresh numerical recipe | Deposited evidence / note |
+| Manuscript item | Recipe or source | Archive or note |
 |---|---|---|
-| Figures 1-2: construction and workflow | Core image-generation functions in `lgnn/core.py` | Conceptual drawings; no fabricated numerical recreation |
-| Tables 1-2: scope/settings | Definitions and run protocol | Descriptive, not new fits |
-| Figure 3: fixed square grid convergence | `fixed-grid --domain square --K 1 --allow-training`, then K=3 | `fixed/` and original source `fixed_quadrature.py`; single fixed MMS, not the 50-load family |
-| Table 3: reciprocity and source-cell jumps | `structural` for circle(4,3),(16,3), triangle(4,5),(16,5), square(1,3),(16,3) | Frozen 2,000 pairs; source-face sets where q>1; no new random pairs |
-| Table 4 and Figure 4: point loads | `points --domain ... --q ... --K ... --M 128 --count 1000` | `cp5/wp1b_pointload_L_theta.csv`; group/band records in `cp5/wp1b_bands_theta.csv` |
-| Table 5: q dependence | `grid` (M256,50 loads) and `points` (M256,count200); q=1,2,4,8,16, K=3 disc/square, K=5 triangle | `revision/E1/T2.csv` and `E1b_*` per-source/load records; missing frozen q values require `--refit --allow-training` |
-| Table 6: KGNet grid, cost, storage | `grid`, `benchmark`, selected cold fitting functions | `cp3/wp2c.csv`, `revision/E1/T2.csv`; new timing differs from archived timing |
-| Table 7: learned point comparisons | `neural-point`, `sun`, `sun-evaluate`, and `points` | Analytic correctors at M=64, `analytic_labels/A_paper_summary.csv` and `cp5/e3_sun_point_summary_EN.csv` |
-| Table 8: distributed learned comparisons | `neural-distributed`, `sun`, `sun-evaluate`, and `grid` | Analytic MMS targets at M=64 (plain square FNO also at M=128); `analytic_labels/A_paper_summary.csv`, `cp5/e3_sun_distributed.csv` |
-| Figure 5: learned accuracy/cost | Replot deposited Tables 7-8 | `analytic_labels/Fig5_replacement_plot_data.csv`; no training needed to reproduce the published plot data |
-| Table 9: coefficient families | `experiments/flower/cp6/materials/cp6_definitions.py` | Definition/seeds, no training |
-| Tables 10-11: flower H1/all 30 fields | `variable`, `neural-flower`, `sun-flower` | Latest `cp6/` amended per-load/per-source CSV plus neural summaries in `cp6/` |
-| Figures 6-7,12: flower fields/coefficient families/convergence/cost | `variable --save-fields` and supplied field inputs; use archived arrays for paper layout | `cp6/F8_panels.npz`, `cp6/` amended tables. `variable` emits fresh error records; legacy F8 plotting code remains in flower sources |
-| Figure 8: both 3D cube cases | `cube --grid3d 50 50 25 --mode both` | `revision/E4/`; analytic reference for both cases; no new MOOSE requirement |
-| Table 12: trace compression sensitivity | `compression --domain ... --q ... --K ... --allow-training` | `revision/E0/T0b.csv`, pooled residuals, cold audit; half/baseline/double |
-| Table 13: merged/per-cell equivalence | `backend` (M32); `benchmark` and retained oracle timing functions | Retained `experiments/parity_oracle` is an actual separate evaluator; archived fixed/CP data contain the prior comparison |
-| Figures 9-10: fixed-source solver and rank maps | `solver`, `fixed-map` | `fixed/`, original solver/map source retained; numerical rank in raw trace basis |
-| Figure 11: fixed distributed grid refinement | `fixed-grid --domain circle --K 3`, triangle K5, heptagon K5, each with `--allow-training` | `fixed/`; one MMS per domain |
-| Nonzero Dirichlet paragraph | `dirichlet --domain circle --q 4 --K 3`, then q16 | `boundary/boundary_repair_summary.csv`; separate source-derivative route from the successful harmonic-lift route |
+| Table 1: properties of learned methods | Manuscript literature comparison | No numerical run |
+| Figures 1-3: KGNet workflow and image lattice | `lgnn/core.py` | Schematics |
+| Table 2 and Figure 4: shared point-load errors | `points --domain ... --q ... --K ... --M 128 --count 1000` | `cp5/wp1b_pointload_L_theta.csv` and `cp5/wp1b_bands_theta.csv` |
+| Table 3: accuracy versus q | `grid` (50 loads) and `points` (200 sources), M=256 | `revision/E1/T2.csv`; q=1,2,4,8,16; K=3 for disc/square, K=5 for triangle. Missing fits require `--refit --allow-training`. |
+| Figure 5: square grid convergence | `fixed-grid --domain square --K 1 --allow-training`, then K=3 | `fixed/grid_refinement_square.csv`; one manufactured load |
+| Section 4.2.4: nonzero Dirichlet data | `dirichlet --domain circle --q 4 --K 3`, then q=16 | `boundary/boundary_repair_summary.csv`; source-derivative and harmonic-lift results |
+| Table 4: reciprocity and source-cell jumps | `structural` | Frozen 2,000 pairs and source-face sets under `structural/` |
+| Table 5: KGNet accuracy and cost | `grid` for errors, `benchmark` for online time | `cp3/wp2c.csv` and `revision/E1/T2.csv`; use the archived records for offline fit times. |
+| Table 6: learned point-load comparisons | `neural-point`, `sun`, `sun-evaluate`, `points` | `analytic_labels/A_paper_summary.csv` and `cp5/e3_sun_point_summary_EN.csv` |
+| Table 7: learned distributed-load comparisons | `neural-distributed`, `sun`, `sun-evaluate`, `grid` | `analytic_labels/A_paper_summary.csv` and `cp5/e3_sun_distributed.csv` |
+| Figure 6: learned accuracy and cost | Replot the archived data | `analytic_labels/Fig5_replacement_plot_data.csv` |
+| Figure 7: auxiliary images in the flower box | `lgnn/core.py` | Geometry illustration; exterior layers are not shown. |
+| Table 8 and Figure 14: flower coefficient families and example fields | `experiments/flower/cp6/materials/cp6_definitions.py` | Coefficient definitions and seeds |
+| Figure 8 and Table 10: reuse across flower coefficients | `variable --domain flower --all --M 64` and `neural-flower --mode coefficient` | Plot inputs in `cp6/F9_plot.csv`; evaluation records in `cp6/e2_kgnetv_loads.csv` and `cp6/e7_geofno_a_byfield_byseed.csv` |
+| Table 9: H1 point and distributed loads | `variable`, `neural-flower`, `sun-flower`, `sun-flower-evaluate` | H1 records at M=64 under `cp6/` |
+| Figure 9: H1 solution and error fields | `variable` with H1, M=128, `--save-fields` and `--mode jcp-load` or `jcp-point` | `cp6/F8_panels.npz` |
+| Figure 10: mixed and Dirichlet cube cases | `cube --grid3d 50 50 25 --mode both` | `revision/E4/`; both references are analytic. |
+| Table 11: trace-basis size | `compression --domain ... --q ... --K ... --allow-training` | `revision/E0/T0b.csv`; half, baseline, and double basis |
+| Table 12: merged and per-cell evaluation | `backend` for equivalence, `benchmark` for online time | `fixed/backend_equivalence.csv`; per-cell evaluator in `experiments/parity_oracle` |
+| Figure 11: disc solver comparison | `solver --q 1` and `solver --q 4` | K=1 to 20; use the disc rows. |
+| Figure 12: disc and square lattice-parameter maps | `fixed-map --domain circle --allow-training` and the square counterpart | `fixed/fixed_source_rank_error_all.csv` |
+| Figure 13: disc, triangle, and heptagon grid convergence | `fixed-grid --allow-training` with disc K=3, triangle and heptagon K=5 | `fixed/grid_refinement_all.csv`; one manufactured load per domain |
 
 ## Online Resource 1
 
 | Supplement item | Recipe / source | Evidence |
 |---|---|---|
-| Figure S1: triangle/heptagon/bracket fixed-source rank/error maps | `fixed-map`; q=1,2,4,6,8,10,12,14,16, K=1..10 | `fixed/`; engine bracket FDM setting explicitly restored |
-| Figures S2-S5: fixed-load refinement | `fixed-grid` with domain/K in the caption | `fixed/`; disc K1/5/7, triangle K1/3/7, heptagon K1/3/7, square K5/7 |
-| Figure S6: polygon FDM monitor | `fd-monitor --domain heptagon`, then engine_bracket | Original monitor/audit code and `fixed/` CSV; M100..1000, selected600/500 |
-| Figures S7-S9: solver comparisons | `solver`, q=1/2/4, K=1..20 | Same six solver labels; conditions have method-specific definitions |
-| Table S1 and Figure S10: raw single/stacked rank and spectra | `ranks` | `revision/E0/T0a.csv`, `rank_summary.csv`, `spectra/` CSV/NPZ |
-| Table S2 and Figure S11: shared vs per-source refit | `refit --allow-training` | `revision/E1/T1.csv` and per-source tables; Fourier1024 refit reference retained |
-| Table S3: offline phase profile | `profile --allow-training` | `revision/E2/E2c_phases.csv`; three cold processes, M128, profiling overhead included |
-| Table S4: all coefficient fields | `variable --all --M 64`, M128; selected H4 fields at M256 | `cp6/e2_kgnetv_loads.csv` and amended per-load records |
-| Table S5: source distance bands | `variable --mode point ...` on the listed fields | `cp6/e3_bands.csv`, amended per-source records |
+| Figure S1: triangle, heptagon, and bracket lattice maps | `fixed-map --allow-training` | `fixed/fixed_source_rank_error_all.csv`; heptagon and bracket use finite-difference references. |
+| Figures S2-S5: fixed-load grid refinement | `fixed-grid --allow-training` | `fixed/grid_refinement_all.csv`; disc K=1,5,7; triangle and heptagon K=1,3,7; square K=5,7 |
+| Figure S6: finite-difference monitor | `fd-monitor --domain heptagon`, then `engine_bracket` | `fixed/monitor_reference_audit.csv`; retained grids M=600 and 500, respectively |
+| Figures S7-S9: solver comparisons | `solver` for q=1,2,4 and K=1 to 20 | Disc at q=2, square, and triangle, respectively |
+| Table S1 and Figure S10: single-source and stacked ranks and spectra | `ranks` | `revision/E0/T0a.csv`, `revision/E0/rank_summary.csv`, and `revision/E0/spectra/` |
+| Table S2 and Figure S11: shared and per-source fits | `refit --allow-training` | `revision/E1/T1.csv` and per-source records; 1024-term Fourier reference for square and triangle |
+| Table S3: offline time by stage | `profile --allow-training` | `revision/E2/E2c_phases.csv`; three cold processes, M=128 |
+| Table S4: all 30 coefficient fields | `variable --all --M 64` and M=128; selected H4 fields at M=256; `neural-flower --mode coefficient` | `cp6/e2_kgnetv_loads.csv` and `cp6/e7_geofno_a_byfield_byseed.csv` |
+| Table S5: point-source errors by distance band | `variable --mode point --M 128` for the listed flower fields | `cp6/e3_bands.csv` and `cp6/e3_kgnetv_sources_persource.csv` |
 
-## Selection and Audit Boundaries
-
-The archive contains full-precision validation-sweep tables where described in the manuscript, as well as selected rows. Historical checkpoint identifiers are not paper section numbers. Reference-limited values and residual flags are retained as recorded.
-
-Large neural training and CUDA-only flower/3D/profile recipes are provided but were **not all rerun during release assembly**. See `provenance/VERIFICATION.md` for the actual tests. Sun evaluation after training uses the original retained evaluator and its online tiled summation, not an invented N-by-N cached Green matrix.
+See [reproduction notes](REPRODUCTION.md) for full commands and [verification scope](../provenance/VERIFICATION.md) for the runs checked during release assembly.

@@ -78,7 +78,7 @@ def dirichlet(args,out):
     from .cases import selected_model, relative
     if args.domain!='circle':raise ValueError('The published nonzero boundary check is on the disc')
     ns=runtime.recorded(out)
-    from paper1_cp3_boundary_fix import harmonic,unknown_boundary,circle_poisson_lift,learned_green_product_lift
+    from dirichlet_lifting import harmonic,unknown_boundary,circle_poisson_lift,learned_green_product_lift
     model=selected_model(args);M=args.M or 128
     fields=kgnet.load_family('circle',M);mask=np.asarray(fields['mask'],bool)
     _,_,points,_,_=kgnet.core.cell_centered_grid(model.domain,M)
@@ -139,9 +139,9 @@ def train_extra(args,out):
     if not args.allow_training:raise ValueError('Use --allow-training explicitly; these are long fits')
     host_check(out);out=runtime.prepare(out);ns=runtime.recorded(out)
     if args.case=='neural-point':
-        import paper1_cp3_point_geofno as N
-        from paper1_checkpoint4 import timing
-        from paper1_cp3_sw_point import free_field
+        import geofno_point as N
+        from benchmark_experiments import timing
+        from shortley_weller_point import free_field
         from .references import corrector as reference
         if args.domain not in ('circle','square','triangle') or args.M not in (None,64):
             raise ValueError('The published analytic point recipes use disc/square/triangle at M=64')
@@ -158,7 +158,7 @@ def train_extra(args,out):
         exact=reference(args.domain,data['target'],data['test_sources'])
         errors=np.linalg.norm(corrector-exact,axis=1)/np.linalg.norm(exact,axis=1)
         xi = data['test_sources']
-        from paper1_cp3_point_addendum import edge_metadata, geometry
+        from point_experiments import edge_metadata, geometry
         distance, _ = edge_metadata(geometry(ns,args.domain),xi)
         pd.DataFrame(dict(source_id=np.arange(len(errors)),xi_x=xi[:,0],xi_y=xi[:,1],
                           corrector_error=errors,distance_to_boundary=distance)).to_csv(out/'point_errors.csv',index=False)
@@ -195,7 +195,7 @@ def sun_evaluate(args,out):
     """Evaluate the Sun kernel in tiles without caching a dense operator."""
     from . import references
     ns=runtime.recorded(out)
-    import paper1_cp5_sun_evaluation as N
+    import sun_evaluation as N
     vendor=ROOT/'external/SgEncd_Green_Function'
     N.TRAIN_DIR=vendor/'Exp_Poisson2D/SgEncd_Green_Poisson2D/Train_SgEncd_Green_Poisson2D'
     model,metadata=N.load_model(out,ns['DEVICE'])

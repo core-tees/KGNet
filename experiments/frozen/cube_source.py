@@ -35,7 +35,7 @@ SECTION46_CASE1_FIGURE_FILENAME = "case1_lgnn_vs_analytical.png"
 SECTION46_MOOSE_MIXED_CSV = str((Path.cwd() / SECTION46_CASE1_MOOSE_FILENAME).resolve())
 SECTION46_MOOSE_MIXED_LEGACY_PATH = SECTION46_MOOSE_MIXED_CSV
 SECTION46_MOOSE_MMS_CSV = "moose/moose_mms3d_dirichlet_csv_out_nodal_vals_0002.csv"
-SECTION46_MOOSE_MMS_LEGACY_PATH = r"D:\\博士\\research\\Green_function\\code\\moose\\moose_mms3d_dirichlet_csv_out_nodal_vals_0002.csv"
+SECTION46_MOOSE_MMS_LEGACY_PATH = SECTION46_MOOSE_MMS_CSV
 
 
 def _s46_yukawa(r, kappa=SECTION46_KAPPA):

@@ -27,7 +27,7 @@ from cp6_flower_runtime import cleanup
 
 
 def progress(out,stage,**data):
-    write_json(out/'progress.json',dict(protocol='review-v8-paper1-cp6-amend2-20261017',
+    write_json(out/'progress.json',dict(protocol='review-v8-kgnet-cp6-amend2-20261017',
         status='running',stage=stage,pid=os.getpid(),recorded_utc=datetime.now(timezone.utc).isoformat(),**data))
 
 
@@ -240,7 +240,7 @@ def run(directory=None):
         notes(source,out,tau,results,summary,failed)
         delivery(source,'R3','partial' if failed else 'delivered','V1 gate failed for '+','.join(failed) if failed else 'Measured GPU floors and amended flags; original strict flags retained')
         delivery(source,'V1','partial' if failed else 'delivered',f"{int(results['pass'].sum())}/7 stability checks pass; no official solution replaced")
-        write_json(out/'progress.json',dict(protocol='review-v8-paper1-cp6-amend2-20261017',
+        write_json(out/'progress.json',dict(protocol='review-v8-kgnet-cp6-amend2-20261017',
             status='phase1_complete' if not failed else 'phase1_hold_V1_failed',stage='R1_R3_V1_complete',
             pid=os.getpid(),recorded_utc=datetime.now(timezone.utc).isoformat(),
             V1_passed=not failed,E10_unlocked=not failed))

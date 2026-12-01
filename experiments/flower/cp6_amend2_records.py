@@ -14,7 +14,7 @@ from cp6_driver import ROOT, MATERIALS, prepare_run, read_json, write_json, sha2
 sys.path.insert(0,str(MATERIALS))
 import cp6_definitions as D
 
-PROTOCOL='review-v8-paper1-cp6-amend2-20261017'
+PROTOCOL='review-v8-kgnet-cp6-amend2-20261017'
 ITEMS=('R1','R2','R3','V1','E10a','E10b','E10c','E12')
 
 
@@ -332,7 +332,7 @@ def archive_records(source,out):
         'rho_corrector and rho_masked use distinct reference denominators at the same source. rho_load is per load. If no field check exists, source proxies use the same-family/sigma/ell/M boundary-band p95; load proxies use the matching load-set p95, with JCP treated separately. resolution_proxy and resolution_proxy_source identify every proxy.',
         'R2_resolution_by_band.csv stores checked-field band statistics. A resolution cache contains only reference/check comparisons, not a new reference solution. No check grid, model, or prediction was recomputed.']
     (out/'R2_NOTE_EN.md').write_text('\n\n'.join(text)+'\n',encoding='utf-8')
-    for pattern in ('cp6_amend2*.py','build_amend2_notebook.py','test_cp6_amend2*.py','Paper1_Checkpoint6_Amendment2*.ipynb'):
+    for pattern in ('cp6_amend2*.py','build_amend2_notebook.py','test_cp6_amend2*.py','kgnet_Checkpoint6_Amendment2*.ipynb'):
         for file in ROOT.glob(pattern):shutil.copy2(file,out/'code'/file.name)
     shutil.copy2(source/'delivery_status.csv',out/'delivery_status_current.csv')
     refresh_manifest(out)

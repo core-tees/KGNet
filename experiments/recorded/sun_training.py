@@ -19,9 +19,9 @@ import numpy as np
 import pandas as pd
 import torch
 
-from paper1_checkpoint5 import ROOT, write, read, set_status, PROTOCOL
+from comparison_experiments import ROOT, write, read, set_status, PROTOCOL
 
-VENDOR = ROOT / "paper1_checkpoint5/vendor/SgEncd_Green_Function"
+VENDOR = ROOT / "comparison_experiments/vendor/SgEncd_Green_Function"
 ORIGINAL = VENDOR / "Exp_Poisson2D/SgEncd_Green_Poisson2D"
 TRAIN_DIR = ORIGINAL / "Train_SgEncd_Green_Poisson2D"
 SCRIPT = TRAIN_DIR / "train_SgEncd_Green_Poisson2D.py"
@@ -110,7 +110,7 @@ def train_gate(path):
                   author_checkpoint_sha256=hashlib.sha256(AUTHOR_MODEL.read_bytes()).hexdigest(),
                   precision="float64", width=40, depth=3, README_depth=4, epochs=30000,
                   author_log_rows=len(log), author_log_best=float(author_loss.min()), author_log_best_epoch=int(author_loss.idxmin())+1,
-                  author_log_final=float(author_loss.iloc[-1]), teacher_comparison_value=PAPER_BEST,
+                  author_log_final=float(author_loss.iloc[-1]), published_comparison_value=PAPER_BEST,
                   mathematical_changes="none: original train_epoch/test_epoch, model, data and optimizer unchanged",
                   administrative_changes="Seed recorded; figures skipped; atomic epoch-boundary checkpoint and append-only CSV; true resume after scheduler step",
                   author_best_selection="minimum TRAIN loss (preserved); additional best TEST checkpoint only for gate diagnosis",

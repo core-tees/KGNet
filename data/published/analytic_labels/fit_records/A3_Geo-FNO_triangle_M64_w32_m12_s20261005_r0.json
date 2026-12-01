@@ -40,7 +40,7 @@
   "numpy": "2.3.3",
   "python": "3.13.3 (tags/v3.13.3:6280bb5, Apr  8 2025, 14:47:33) [MSC v.1943 64 bit (AMD64)]",
   "gpu": "NVIDIA GeForce RTX 3070 Laptop GPU",
-  "protocol": "paper1-label-accuracy-v1",
+  "protocol": "kgnet-label-accuracy-v1",
   "script_sha256": "43ef8f416481730f07f1d9a6ae3fd05c0fb93b6d871673e8e214cda7bbb4ef11",
   "started_utc": "2026-11-12T22:57:58.874132+00:00",
   "completed_utc": "2026-11-12T23:04:43.599696+00:00"

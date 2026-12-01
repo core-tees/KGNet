@@ -1,4 +1,4 @@
-"""Adapt the frozen Paper1 KGNet solver/merged FFT to the exact CP6 flower."""
+"""Adapt the frozen kgnet KGNet solver/merged FFT to the exact CP6 flower."""
 from __future__ import annotations
 
 import ast

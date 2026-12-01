@@ -1,6 +1,6 @@
 # Release Verification Scope
 
-## Current Manuscript Refresh (2026-11-17)
+## Analytic-label data verification (2026-11-17)
 
 The constant-coefficient target generators were checked on all seven reported
 dataset/domain/grid combinations. Their input/target SHA-256 values match the
@@ -29,10 +29,9 @@ All of the above numerical smoke runs used CPU with CUDA hidden to avoid competi
 - Every high-q/high-K fit, all K<=20 solver curves, and the complete fixed-source heatmaps.
 - Full neural architecture sweeps, three-seed long fits, and the 30,000-epoch Sun trainings.
 - All formal GPU cold-process and online timing repetitions.
-- The GitHub Actions workflow on a remote runner; it is supplied but has not yet been triggered by an upload.
 
 These recipes and the accepted measurements are supplied. Passing integrity/smoke tests is not equivalent to independently re-running every paper table. Neural results can vary with GPU/software/nondeterministic kernels; timing is device- and system-dependent.
 
 ## Release Audit
 
-`source_manifest.json` records unchanged copies and AST-only notebook extraction. `release_manifest.json` inventories the assembled distributable (excluding itself and generated output/cache directories). `.gitattributes` disables newline conversion so the deposited byte hashes survive a Git checkout on another OS. These hashes validate file identity, not scientific correctness.
+`source_manifest.json` records the origin and current hashes of the source and data files. `release_manifest.json` inventories the distribution, excluding itself and generated outputs. The public copy uses descriptive module names and omits private workstation paths. Original source hashes and recorded numerical values are retained. `.gitattributes` disables newline conversion so the deposited byte hashes survive a Git checkout on another OS. These hashes validate file identity, not scientific correctness.

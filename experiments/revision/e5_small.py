@@ -165,7 +165,7 @@ def operator_estimates(root):
     root=Path(root);out=root/"E5";cfg=E.read(root/"config.json")
     if (out/"E5c_summary.json").exists():return
     cp6=Path(cfg["CP6"])
-    sys.path.insert(0,str(E.WORKSPACE/"paper1_checkpoint6"))
+    sys.path.insert(0,str(E.WORKSPACE/"kgnet_checkpoint6"))
     from cp6_driver import MATERIALS
     sys.path.insert(0,str(MATERIALS))
     import cp6_definitions as D

@@ -33,5 +33,5 @@
   "mapping_cached": true,
   "scope": "A excludes phase0 and phase10; includes validation7 and kernel/map8/9; synchronized instrumentation overhead is retained",
   "source_sha256": "5641214e0e364c3b5879fe7871f202b508c12f8dca1d3756bb5f16cca4a3725f",
-  "model_path": "C:\\Users\\Zexuan Xu\\Documents\\Codex\\2026-05-25\\files-mentioned-by-the-user-bin\\paper1_revision_20261021\\remaining_results\\20261022_112010\\E2\\models\\triangle_q16K5_r2.pt"
+  "model_path": "Original run archive: triangle_q16K5_r2.pt"
 }

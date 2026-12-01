@@ -11,10 +11,10 @@ import numpy as np
 import pandas as pd
 import torch
 
-import paper1_checkpoint2 as cp
-import paper1_checkpoint3 as c3
-import paper1_cp3_sw_point as sw
-import paper1_cp3_point_addendum as a
+import constant_experiments as cp
+import distributed_experiments as c3
+import shortley_weller_point as sw
+import point_experiments as a
 
 
 def encode_source(target, sources, h=500 / 64):

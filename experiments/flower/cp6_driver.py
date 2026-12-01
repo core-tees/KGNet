@@ -21,7 +21,7 @@ import pandas as pd
 ROOT = Path(globals().get("CP6_PROJECT", Path(__file__).resolve().parent
                         if "__file__" in globals() else Path.cwd()))
 MATERIALS = ROOT / "cp6" / "materials"
-PROTOCOL = "review-v8-paper1-cp6-20261015"
+PROTOCOL = "review-v8-kgnet-cp6-20261015"
 RTOL = 1.0e-8
 ATOL = 0.0
 CLOCK_FIELDS = {"t_ref_s", "t_loads_s"}
@@ -61,7 +61,7 @@ def prepare_run(directory=None):
             shutil.copy2(file, destination)
             frozen.append(dict(file=file.relative_to(ROOT).as_posix(), sha256=sha256(file),
                                copy_sha256=sha256(destination)))
-    instructions = ROOT / "cp6" / "checkpoint6_instructions_paper1.md"
+    instructions = ROOT / "cp6" / "flower_experiment_protocol.md"
     shutil.copy2(instructions, directory / "inputs" / instructions.name)
     write_json(directory / "input_hashes.json", frozen)
     config = dict(protocol=PROTOCOL, created=datetime.now().isoformat(),
@@ -249,7 +249,7 @@ def run_conformance(directory, adopt_existing=None):
         write_json(record, dict(mode="adopt_original_unmodified_script_result", source=str(source),
                                 source_mtime=datetime.fromtimestamp(source.stat().st_mtime).isoformat(),
                                 source_sha256=sha256(source), full_process_elapsed_s=None,
-                                note="First execution was launched directly by Codex; per-case timings are in the original output JSON"))
+                                note="Per-case timings are in the original output JSON"))
     elif not output.exists():
         command = [sys.executable, "-X", "utf8", str(directory / "inputs" / "cp6_conformance_test.py"), "64"]
         started = time.perf_counter()

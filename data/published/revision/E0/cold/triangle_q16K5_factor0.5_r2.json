@@ -1,5 +1,5 @@
 {
-  "protocol": "paper1-revision-E0-20261021-v1",
+  "protocol": "kgnet-revision-E0-20261021-v1",
   "domain": "triangle",
   "q": 16,
   "K": 5,
@@ -699,5 +699,5 @@
   "validation_sources": 544,
   "archived_source_sha256": "42ed7b5d4b9dcda81287d9ee5cba86541f44512efd11853747b4337a15238249",
   "timing_scope": "Post-import cold fit including validation plus merged FFT kernel/scatter preparation at M=256; no scoring/file I/O",
-  "model_file": "C:\\Users\\Zexuan Xu\\Documents\\Codex\\2026-05-25\\files-mentioned-by-the-user-bin\\paper1_revision_20261021\\results\\20261021_224138\\models\\triangle_q16K5_factor0.5_repeat2.pt"
+  "model_file": "Original run archive: triangle_q16K5_factor0.5_repeat2.pt"
 }

@@ -273,165 +273,116 @@
     "operation": "unchanged copy"
   },
   {
-    "file": "experiments/recorded/paper1_checkpoint2.py",
-    "source_name": "paper1_checkpoint2.py",
+    "file": "experiments/recorded/constant_experiments.py",
+    "source_name": "constant_experiments.py",
     "source_sha256": "a1515fc60390ce0d43cc7f6075239a7046719ac2b42dffb9faf4b835082f8dd6",
-    "sha256": "f11d02950b9a992a464e01398f51fe1385702a71e6bccdc6bf88f1bb0edeab0f",
-    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
+    "sha256": "42f3ab1dd42f166c4aa0b2c4970115ac063b2c69ba4ff4e24ac57ccdf240f17d",
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged); public-release naming or path metadata updated"
   },
   {
-    "file": "experiments/recorded/paper1_checkpoint3.py",
-    "source_name": "paper1_checkpoint3.py",
+    "file": "experiments/recorded/distributed_experiments.py",
+    "source_name": "distributed_experiments.py",
     "source_sha256": "9a5069a0ab601f7b3e33648197ea19c4de5dd5ef8d67a40232665ac4ce2da967",
-    "sha256": "28e04b68ce2f5ff0d640660bce4d331e7638f09fbaa967ebe8a8b8c4e7fdf6a2",
-    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
+    "sha256": "f2ecd30f22fa7a186b2e09c64acc8010bafe2ffa9c5fa5a9bc2699ad448dbbbf",
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged); public-release naming or path metadata updated"
   },
   {
-    "file": "experiments/recorded/paper1_checkpoint4.py",
-    "source_name": "paper1_checkpoint4.py",
+    "file": "experiments/recorded/benchmark_experiments.py",
+    "source_name": "benchmark_experiments.py",
     "source_sha256": "998bce7804ca63339f1e8bb8409694b17fe68b1669460d0ba63e3aae272f4228",
-    "sha256": "d44c286b4d6e43c29f9807d651facf605bead3f4f2ef273e5b2c0ea5f0f4d610",
-    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
+    "sha256": "0b3052fb35be73762f86ee96c3b71f524fc84a839f9fe2549823476ae2590112",
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged); public-release naming or path metadata updated"
   },
   {
-    "file": "experiments/recorded/paper1_checkpoint5.py",
-    "source_name": "paper1_checkpoint5.py",
+    "file": "experiments/recorded/comparison_experiments.py",
+    "source_name": "comparison_experiments.py",
     "source_sha256": "a7c4ff4dc3d79a3c603c4d7baa6d3dc60ba18b791b3fb53cf705933a59429b17",
-    "sha256": "4cc15100bd97ba83942192b60b475379b0187a7259f01cd0ddd79d821f633aa1",
-    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
+    "sha256": "b2b3dafb1b05a826d37a188d25f0a07722fa78ddfca46af758c1e502fc89ac27",
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged); public-release naming or path metadata updated"
   },
   {
-    "file": "experiments/recorded/paper1_cp4_kernels.py",
-    "source_name": "paper1_cp4_kernels.py",
+    "file": "experiments/recorded/fft_benchmarks.py",
+    "source_name": "fft_benchmarks.py",
     "source_sha256": "b1a298b17a7b8b9cef5f40a4794fa7350ad91451b7fc7e5c5419bcf5c12cefc4",
     "sha256": "b363050305eedb566cf7c11747053a519827f9b200496f993ec986c508b45652",
-    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged); public-release naming or path metadata updated"
   },
   {
-    "file": "experiments/recorded/paper1_cp4_sw_interpolation.py",
-    "source_name": "paper1_cp4_sw_interpolation.py",
+    "file": "experiments/recorded/shortley_weller_interpolation.py",
+    "source_name": "shortley_weller_interpolation.py",
     "source_sha256": "6808344efc696de2b7119429f555eaef65ccc60267cd7e85427a60ea5ec1d450",
-    "sha256": "6808344efc696de2b7119429f555eaef65ccc60267cd7e85427a60ea5ec1d450",
-    "operation": "unchanged copy"
+    "sha256": "19636aae3b2478be3a30cdffc9e11fda0cf6e062c798ccc412cc9276af63689b",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
-    "file": "experiments/recorded/paper1_cp3_point_addendum.py",
-    "source_name": "paper1_cp3_point_addendum.py",
+    "file": "experiments/recorded/point_experiments.py",
+    "source_name": "point_experiments.py",
     "source_sha256": "012b59096575c2cb0fb7dee158a45ac1a4d99525485e380940f9280bc74b736f",
-    "sha256": "012b59096575c2cb0fb7dee158a45ac1a4d99525485e380940f9280bc74b736f",
-    "operation": "unchanged copy"
+    "sha256": "3f826f6939d855817aa0e5adb6b60ceae0a51f4ac7c88ef79649ef787786e91f",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
-    "file": "experiments/recorded/paper1_cp3_sw_point.py",
-    "source_name": "paper1_cp3_sw_point.py",
+    "file": "experiments/recorded/shortley_weller_point.py",
+    "source_name": "shortley_weller_point.py",
     "source_sha256": "ffd205d3d3a388057546dfca9f83d078cebce85994352717be42a9ea8b1eafce",
     "sha256": "ffd205d3d3a388057546dfca9f83d078cebce85994352717be42a9ea8b1eafce",
-    "operation": "unchanged copy"
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
-    "file": "experiments/recorded/paper1_cp3_point_geofno.py",
-    "source_name": "paper1_cp3_point_geofno.py",
+    "file": "experiments/recorded/geofno_point.py",
+    "source_name": "geofno_point.py",
     "source_sha256": "6fcc0b4f62fb4dd4e0745ecdbf4e1a8c10ca82e8147147be008c2252efd639a9",
-    "sha256": "4d6f6d53700a426001029c8e27a63c2cc944b0d8366933ff83974ed8b41fa420",
-    "operation": "updated for the current manuscript; comment/docstring cleanup (numerical code unchanged)"
+    "sha256": "d279ad10560412fe777b7d57397dee0290245fe6cf5f30ea64b1e10104af3acc",
+    "operation": "updated for the current manuscript; comment/docstring cleanup (numerical code unchanged); public-release naming or path metadata updated"
   },
   {
-    "file": "experiments/recorded/paper1_cp3_dirichlet_diagnosis.py",
-    "source_name": "paper1_cp3_dirichlet_diagnosis.py",
+    "file": "experiments/recorded/dirichlet_diagnostics.py",
+    "source_name": "dirichlet_diagnostics.py",
     "source_sha256": "2324c7c6f56a1e75c284ec2c3d3345b2401109df4d4fc26228ab1b744803da3a",
-    "sha256": "353b10efe717e815cbfde4b94d4ec1c30f2b8f2fa26569e799d6ecd3836d416c",
-    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
+    "sha256": "f5ad4a50638d7337f313f9d916855905b0c78791ad5420ff20b23085bb9bfb97",
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged); public-release naming or path metadata updated"
   },
   {
-    "file": "experiments/recorded/paper1_cp3_boundary_fix.py",
-    "source_name": "paper1_cp3_boundary_fix.py",
+    "file": "experiments/recorded/dirichlet_lifting.py",
+    "source_name": "dirichlet_lifting.py",
     "source_sha256": "9a6d45318390a6aefb4ad4a040cb8cf159f653fcb44e9246323f5badc4335320",
-    "sha256": "7bb31ba6198491dd78e692fd601b6ffe0c8afbbf2f3779e140fe4576a53865b5",
-    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
+    "sha256": "3053e0a3c003af8f1d6d5acedf65d6cba66b594407344cec25bfa20e43751ca5",
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged); public-release naming or path metadata updated"
   },
   {
-    "file": "experiments/recorded/paper1_cp5_neural.py",
-    "source_name": "paper1_cp5_neural.py",
+    "file": "experiments/recorded/neural_operators.py",
+    "source_name": "neural_operators.py",
     "source_sha256": "48fc9fedad6a14894991aa76501b137c014fddfc7d02e4ae87b4baf724818c3e",
-    "sha256": "ce6a5016ee28459dab2665f89fc2d05ee5933128b283cca40aeadce81565dcb0",
-    "operation": "updated for the current manuscript"
+    "sha256": "d6db051be105a423459af4c4e4eaf58db58e7876de0ee2f0d9bb2ff37744e64c",
+    "operation": "updated for the current manuscript; public-release naming or path metadata updated"
   },
   {
-    "file": "experiments/recorded/paper1_cp5_matching.py",
-    "source_name": "paper1_cp5_matching.py",
+    "file": "experiments/recorded/accuracy_matching.py",
+    "source_name": "accuracy_matching.py",
     "source_sha256": "9f0b9df8ab0089944c924087d7ac4a61931e0580fb4e84cd7d71d6b02e1fb848",
-    "sha256": "9f0b9df8ab0089944c924087d7ac4a61931e0580fb4e84cd7d71d6b02e1fb848",
-    "operation": "unchanged copy"
+    "sha256": "05b0a125eccd98704b1b231e8043969289f09c348e0f78de73c95c1654c5e323",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
-    "file": "experiments/recorded/paper1_cp5_sun.py",
-    "source_name": "paper1_cp5_sun.py",
+    "file": "experiments/recorded/sun_training.py",
+    "source_name": "sun_training.py",
     "source_sha256": "372929c874899d5ddda11afcc5b74f98343caa1926e79f402ab6a0a18f26f176",
-    "sha256": "4bcd8a6f712a80b476109d5dcd6ac3ec664aadf764f3d4e6d800a4d3626a08f0",
-    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
+    "sha256": "453bcb62529d99464f5182a7a5a60be84a75b6a3252620baeceabd46792e8b6e",
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged); public-release naming or path metadata updated"
   },
   {
-    "file": "experiments/recorded/paper1_cp5_sun_evaluation.py",
-    "source_name": "paper1_cp5_sun_evaluation.py",
+    "file": "experiments/recorded/sun_evaluation.py",
+    "source_name": "sun_evaluation.py",
     "source_sha256": "fedcd3b3db1380ca4c2b042cff8cbae24b0ff3100d691ece569be578649d289e",
-    "sha256": "fedcd3b3db1380ca4c2b042cff8cbae24b0ff3100d691ece569be578649d289e",
-    "operation": "unchanged copy"
-  },
-  {
-    "file": "experiments/recorded/finalize_paper1_cp5_completion.py",
-    "source_name": "finalize_paper1_cp5_completion.py",
-    "source_sha256": "0329e52dfd90ae847c1990fa07e85d1f7eae2e5e94c1c79894f94a95e176ca6e",
-    "sha256": "ef0550c6c4f4b1c74c017ddb02e61dc915edef09dbdae82e7462e447eb339d99",
-    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
-  },
-  {
-    "file": "experiments/recorded/prepare_paper1_cp5_complete_repository.py",
-    "source_name": "prepare_paper1_cp5_complete_repository.py",
-    "source_sha256": "76c02dd55e1adecd01762125e174ae53dfb6e4a28146bc95aa8274e344c6eecf",
-    "sha256": "76c02dd55e1adecd01762125e174ae53dfb6e4a28146bc95aa8274e344c6eecf",
-    "operation": "unchanged copy"
-  },
-  {
-    "file": "experiments/recorded/finalize_paper1_checkpoint3.py",
-    "source_name": "finalize_paper1_checkpoint3.py",
-    "source_sha256": "d380064bc24ccec7a928c24328fd39b86471026e55deb010a30a6558d75292e9",
-    "sha256": "d380064bc24ccec7a928c24328fd39b86471026e55deb010a30a6558d75292e9",
-    "operation": "unchanged copy"
+    "sha256": "5d52880913c42396415da1bdf41530034bccf5853cb4e81e2ac75155945a233d",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "experiments/recorded/audit_dirichlet_exact_boundary.py",
     "source_name": "audit_dirichlet_exact_boundary.py",
     "source_sha256": "2af8345e777bf17caa59ac1da06279631315fa9945efb43ed00070796f204e3e",
-    "sha256": "c49b0f263d7a01280a1ecccc97e5e31aa14f37fa77174a55db1ba51ae8897a61",
-    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
-  },
-  {
-    "file": "experiments/recorded/verify_paper1_checkpoint5.py",
-    "source_name": "verify_paper1_checkpoint5.py",
-    "source_sha256": "897fc6eb5ba59a27c4f9e15fe99b00048d1bb1a4a5d0b2861326c7e31f41e057",
-    "sha256": "897fc6eb5ba59a27c4f9e15fe99b00048d1bb1a4a5d0b2861326c7e31f41e057",
-    "operation": "unchanged copy"
-  },
-  {
-    "file": "experiments/recorded/finalize_paper1_checkpoint5.py",
-    "source_name": "finalize_paper1_checkpoint5.py",
-    "source_sha256": "3c8c02bc4506c5eec9df38afa07afc59544ae37413f0927d9a79244e74c33318",
-    "sha256": "3c8c02bc4506c5eec9df38afa07afc59544ae37413f0927d9a79244e74c33318",
-    "operation": "unchanged copy"
-  },
-  {
-    "file": "experiments/recorded/prepare_paper1_cp5_lgnn_repository.py",
-    "source_name": "prepare_paper1_cp5_lgnn_repository.py",
-    "source_sha256": "076bde6e2d7ebe5fe657eecb43085d8a737d8f95591edd0d7da876ed2d298b76",
-    "sha256": "076bde6e2d7ebe5fe657eecb43085d8a737d8f95591edd0d7da876ed2d298b76",
-    "operation": "unchanged copy"
-  },
-  {
-    "file": "experiments/recorded/prepare_paper1_cp3_repository.py",
-    "source_name": "prepare_paper1_cp3_repository.py",
-    "source_sha256": "8f6f725f0edd1ba78969feb2e544f0544d7da5a00e075a865ef98fc8bd3bfb45",
-    "sha256": "8f6f725f0edd1ba78969feb2e544f0544d7da5a00e075a865ef98fc8bd3bfb45",
-    "operation": "unchanged copy"
+    "sha256": "344700d0e66896beab0e3a47bc9e552c0e296ca15913ed264cb65d36fe937cde",
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged); public-release naming or path metadata updated"
   },
   {
     "file": "experiments/frozen/definitions_00.py",
@@ -486,8 +437,8 @@
     "source_name": "runtime_cells.json",
     "source_index": 6,
     "source_sha256": "e3b492c3652071469d99c6fd70793b1875a1332204f606b5b90b1637d3aee4b5",
-    "sha256": "0659b647d12fb946acf489adc37bfb993a1739917a03e422670d2a47d135c207",
-    "operation": "AST definitions/config only; autorun and embedded cold-worker bundle omitted"
+    "sha256": "74144d88d5a5f130b9bd24445f93b1bc788d5db8ef8614e2e4abe98a4bb8ac37",
+    "operation": "AST definitions/config only; autorun and embedded cold-worker bundle omitted; public-release naming or path metadata updated"
   },
   {
     "file": "experiments/frozen/definitions_07.py",
@@ -543,8 +494,8 @@
     "file": "experiments/parity_oracle/definitions_06.py",
     "source_name": "four_parity_oracle/runtime_cells.json",
     "source_index": 6,
-    "sha256": "8c3aac0e272ed68ca78378c9552c308e185b61f6cf2b9ef83e20632521242557",
-    "operation": "AST definitions/config only"
+    "sha256": "ba749b2e826d27011e69c31dd8b26edf2641fedeba86f9c7c2f305ad8d46cc41",
+    "operation": "AST definitions/config only; public-release naming or path metadata updated"
   },
   {
     "file": "experiments/parity_oracle/definitions_07.py",
@@ -589,29 +540,29 @@
     "file": "experiments/frozen/cube_source.py",
     "source_name": "section46_current.py",
     "source_sha256": "876548713b44fc27dcde5621db2b69f378d7947547fca9aca177c29d456ce616",
-    "sha256": "876548713b44fc27dcde5621db2b69f378d7947547fca9aca177c29d456ce616",
-    "operation": "unchanged copy"
+    "sha256": "25d46756e518ed0413947676d1e52132cc4d1c40f0be5a6979b034809dcb42bf",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "experiments/revision/e0_compression.py",
     "source_name": "e0_compression.py",
     "source_sha256": "42ed7b5d4b9dcda81287d9ee5cba86541f44512efd11853747b4337a15238249",
-    "sha256": "8412e6ead50f7a9438f312431ba1ee798cc7b6ab61deba3480ac4328faa2a4be",
-    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
+    "sha256": "3db1ee576b603daa99e5cece13cd853f150c0fc396610bfb277ae01f194dc552",
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged); public-release naming or path metadata updated"
   },
   {
     "file": "experiments/revision/e1_plateau.py",
     "source_name": "e1_plateau.py",
     "source_sha256": "6d46e6ac93a6c4be518f47e9a102bdfbf516d711b8f75cc2507380d2fd21fe46",
-    "sha256": "b55921fd4d9245df4935b89aef13b83c405afac003303b5792981bc9e1f388b1",
-    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
+    "sha256": "2e98161bfe925e96c6e890457b10b33ed18fe2e6d60c749b6485d9be569b6f75",
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged); public-release naming or path metadata updated"
   },
   {
     "file": "experiments/revision/e2_profile.py",
     "source_name": "e2_profile.py",
     "source_sha256": "5641214e0e364c3b5879fe7871f202b508c12f8dca1d3756bb5f16cca4a3725f",
-    "sha256": "5641214e0e364c3b5879fe7871f202b508c12f8dca1d3756bb5f16cca4a3725f",
-    "operation": "unchanged copy"
+    "sha256": "e38f596f35da61a63dfe4ffb5f5f2a3bf7f1a9a60941ad2513d76cfd062e5931",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "experiments/revision/e4_memory.py",
@@ -624,29 +575,29 @@
     "file": "experiments/revision/e5_small.py",
     "source_name": "e5_small.py",
     "source_sha256": "e7f2035c3a2ad6b747689470d8bafa6d298a3c91355c76d9969cd5d1407f4f26",
-    "sha256": "e7f2035c3a2ad6b747689470d8bafa6d298a3c91355c76d9969cd5d1407f4f26",
-    "operation": "unchanged copy"
+    "sha256": "f89689cd14064d1adfb0857099731f48ce1f7f0563d99b6256ad4d9406322d40",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "experiments/flower/cp6_amend2_gpu.py",
     "source_name": "cp6_amend2_gpu.py",
     "source_sha256": "0436cc0302fe113485214f22b14d6fdbb0282bded6e5bf002813188561c22bd9",
-    "sha256": "bf4e68270e15604ab72d2b67b9f2c97fbdc0954145c6781b25dc8ecd65485e3c",
-    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
+    "sha256": "10c6a4f482e946b1e58d4cb3534060f9efa288f2891c8eeb9dd6d9e262ea0a49",
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged); public-release naming or path metadata updated"
   },
   {
     "file": "experiments/flower/cp6_amend2_records.py",
     "source_name": "cp6_amend2_records.py",
     "source_sha256": "581948f9fe79a7ca2b24268d2dacc7c7da05967f511ba678202dc37639e4479b",
-    "sha256": "425cf24c15affae954a1ae2898603ac8c6958650fe922ef9bb0214679067a108",
-    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
+    "sha256": "cf760cccd0cb103cde7e0ccbbcdde2e02801f08b61cfc77efd7627c3545c1b85",
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged); public-release naming or path metadata updated"
   },
   {
     "file": "experiments/flower/cp6_amendment1.py",
     "source_name": "cp6_amendment1.py",
     "source_sha256": "c7511b47488f2043dde38723957389706923283db24db6981862c01b2bc81cf2",
-    "sha256": "ad3012ae31f79af29300f92a20e5ec9fd466ab2186d58673071571f58e7fa08c",
-    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
+    "sha256": "513834aa690b8ead87f6f916ae4fb57aa4f2e30cdd90ece94c60497697486a7d",
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged); public-release naming or path metadata updated"
   },
   {
     "file": "experiments/flower/cp6_collect_generation_environment.py",
@@ -659,8 +610,8 @@
     "file": "experiments/flower/cp6_driver.py",
     "source_name": "cp6_driver.py",
     "source_sha256": "1a3e494c9ebe1027688550c5d2977534fc8f55dbe3a62f7acce25352a2092923",
-    "sha256": "5b22cc864277bda7cafb531deee44e6448c111e815180dfb50b00cf9ef7d1dcd",
-    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
+    "sha256": "12cc9bf59bc64edd2f97897ee0da8ce8c64ae6a16e0835af07ad1ec49f94bdf0",
+    "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged); public-release naming or path metadata updated"
   },
   {
     "file": "experiments/flower/cp6_e23.py",
@@ -694,8 +645,8 @@
     "file": "experiments/flower/cp6_flower_runtime.py",
     "source_name": "cp6_flower_runtime.py",
     "source_sha256": "412fe37a38b782c9b8a2d34432996e8f29549e0f7e6592242c5d1e9a1bd3eb11",
-    "sha256": "412fe37a38b782c9b8a2d34432996e8f29549e0f7e6592242c5d1e9a1bd3eb11",
-    "operation": "unchanged copy"
+    "sha256": "bef50e75abe9d8ccbb144d61f36a2db402ad928011040275b810bc875a45e351",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "experiments/flower/cp6_g0.py",
@@ -736,7 +687,7 @@
     "file": "experiments/flower/cp6_preflight.py",
     "source_name": "cp6_preflight.py",
     "source_sha256": "33f8cddb052299c39e283433a5040f8bb65ad5f181d18489e554ecf7725f8fa3",
-    "sha256": "ec17ca5ef1fa06a9e2243add9656cd61c14714fdf70427fdfc8528aa865a0f6a",
+    "sha256": "503d91d26a9fe8d6cc3d5493708e38d321e71e297e6346bdf41e1da656a229ff",
     "operation": "unchanged copy; comment/docstring cleanup (numerical code unchanged)"
   },
   {
@@ -750,8 +701,8 @@
     "file": "experiments/flower/cp6_remaining.py",
     "source_name": "cp6_remaining.py",
     "source_sha256": "14a9a12e3222509fecc2eb23501a6608f9d81e26ae57ef711673981fd36ce948",
-    "sha256": "14a9a12e3222509fecc2eb23501a6608f9d81e26ae57ef711673981fd36ce948",
-    "operation": "unchanged copy"
+    "sha256": "1e3489b74e18df0512ac7c580d50c1bec8425020b4c051e110626ef73ead7419",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "experiments/flower/cp6_remaining_common.py",
@@ -771,8 +722,8 @@
     "file": "experiments/flower/cp6_sun_flower.py",
     "source_name": "cp6_sun_flower.py",
     "source_sha256": "cd8cdf1be591acc009dd4926129d4a793a05a25744deee5fb75ec8577eb0bcc7",
-    "sha256": "cd8cdf1be591acc009dd4926129d4a793a05a25744deee5fb75ec8577eb0bcc7",
-    "operation": "unchanged copy"
+    "sha256": "692e0ac2cfcc1676f50b8d671ada7ace2fa12c530ea5bbc85d02518ec6cced5a",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "experiments/flower/cp6/materials/b1_standin_vc_core.py",
@@ -960,15 +911,15 @@
     "file": "data/published/revision/E0/config.json",
     "source_name": "config.json",
     "source_sha256": "c3f46e8b5882de6161b9e5e5bd098b0008d075412101faabe90528a249f70aff",
-    "sha256": "c3f46e8b5882de6161b9e5e5bd098b0008d075412101faabe90528a249f70aff",
-    "operation": "unchanged copy"
+    "sha256": "91b7143b4e0b072657dc300d705b321b636c8e68f60278442be69fcae443c413",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E0/E0a_summary.json",
     "source_name": "E0a_summary.json",
     "source_sha256": "8a8ad3d8b4601700d31f5563be429f9593eb035b648d60c3de4b72097b0dd3c8",
-    "sha256": "8a8ad3d8b4601700d31f5563be429f9593eb035b648d60c3de4b72097b0dd3c8",
-    "operation": "unchanged copy"
+    "sha256": "ced06d8d478fc684ae30c52045f0d55c27763b9816a56d9b63c76c6ec6c9442b",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E0/E0_decisions.csv",
@@ -981,8 +932,8 @@
     "file": "data/published/revision/E0/E0_FINAL_SUMMARY.json",
     "source_name": "E0_FINAL_SUMMARY.json",
     "source_sha256": "cd98dc5b4e55d2274fc19ad8516cf996cbd3bb4bd8adc84853a1e7fd7f2f8ee8",
-    "sha256": "cd98dc5b4e55d2274fc19ad8516cf996cbd3bb4bd8adc84853a1e7fd7f2f8ee8",
-    "operation": "unchanged copy"
+    "sha256": "37040657b2aaeabd25741327c160ca68c23c6e912a1501910ad5e0cb6c94b650",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E0/E0_POSTPROCESS_AUDIT.json",
@@ -1051,8 +1002,8 @@
     "file": "data/published/revision/E1/config.json",
     "source_name": "config.json",
     "source_sha256": "e5b294b2fa4b1827684fe3bb6cf4ecfaac2506ba92c3eff5aa7af7a9751107d5",
-    "sha256": "e5b294b2fa4b1827684fe3bb6cf4ecfaac2506ba92c3eff5aa7af7a9751107d5",
-    "operation": "unchanged copy"
+    "sha256": "719f6af5690f825682151c6848656cb2f2ef3542fc17e8f5cc0093b9afa244b1",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/E1a_disc_q16K3.csv",
@@ -1310,8 +1261,8 @@
     "file": "data/published/revision/E1/E1_FINAL_SUMMARY.json",
     "source_name": "E1_FINAL_SUMMARY.json",
     "source_sha256": "be99bb3745565e5b4ca310a691565f8dc39ab11e82b74bc10109fa2e67bbf46b",
-    "sha256": "be99bb3745565e5b4ca310a691565f8dc39ab11e82b74bc10109fa2e67bbf46b",
-    "operation": "unchanged copy"
+    "sha256": "e8768516263c018878b14b479486f004dff23d6a81e6af36e5fdd8641ae968d5",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/E1_POSTPROCESS_AUDIT.json",
@@ -1387,15 +1338,15 @@
     "file": "data/published/revision/E2/E2_FINAL_SUMMARY.json",
     "source_name": "E2_FINAL_SUMMARY.json",
     "source_sha256": "9a57f518a798439cc67ce8dfc235565357bb70f4060a76a683d9030eb1dfe257",
-    "sha256": "9a57f518a798439cc67ce8dfc235565357bb70f4060a76a683d9030eb1dfe257",
-    "operation": "unchanged copy"
+    "sha256": "7bc2ce16b1b361474945e02dc40909058cdc366f51232b5b9bf209be2aa14611",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E2/source_facts_no_code.json",
     "source_name": "source_facts_no_code.json",
     "source_sha256": "be810fb09e0e09c7290bac24ccfabdc8e88c91b24ae0aa309828c363567040b6",
-    "sha256": "be810fb09e0e09c7290bac24ccfabdc8e88c91b24ae0aa309828c363567040b6",
-    "operation": "unchanged copy"
+    "sha256": "6fe3ab78dd023a3bb444cf273746bf86fb18030d2ce4a350f01eac0c8d9aade9",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E4/E4_FINAL_SUMMARY.json",
@@ -1415,15 +1366,15 @@
     "file": "data/published/revision/E5/E5b_summary.json",
     "source_name": "E5b_summary.json",
     "source_sha256": "3a32a84e081afa456a89cfb2a2468f6f88fe3ea0e2ae264238a4fc76c5d580c2",
-    "sha256": "3a32a84e081afa456a89cfb2a2468f6f88fe3ea0e2ae264238a4fc76c5d580c2",
-    "operation": "unchanged copy"
+    "sha256": "a3522fdb665c8d5f56bd93fc038d481ec24150ee7286e3ffb74b1d24cbfbae7f",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E5/E5b_zero_online_bounds.csv",
     "source_name": "E5b_zero_online_bounds.csv",
     "source_sha256": "b27549cef450f3153b433fed439ef8a8cfdd77b1e83e22264794f0e1fe205e3a",
-    "sha256": "b27549cef450f3153b433fed439ef8a8cfdd77b1e83e22264794f0e1fe205e3a",
-    "operation": "unchanged copy"
+    "sha256": "c85140015e0dd49cd2f37ebc7bded12cd77c457f6724827d18be3bc71935bae8",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E5/E5c_probes.npz",
@@ -1450,127 +1401,127 @@
     "file": "data/published/revision/E0/cold/circle_q16K3_factor0.5_r0.json",
     "source_name": "circle_q16K3_factor0.5_r0.json",
     "source_sha256": "8903c46c371b5fafbec2a1ead07d2d08857990c095b14e7df0a0bb3c66be3b15",
-    "sha256": "8903c46c371b5fafbec2a1ead07d2d08857990c095b14e7df0a0bb3c66be3b15",
-    "operation": "unchanged copy"
+    "sha256": "da740c0531b4dcf092270dbfb6b3a56fda0e4566d7ec284d3416c2c74af4e122",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E0/cold/circle_q16K3_factor0.5_r1.json",
     "source_name": "circle_q16K3_factor0.5_r1.json",
     "source_sha256": "7b4b000478ba57207d32955a001ca5adc62a0baf79b742792f023b33e11a6c86",
-    "sha256": "7b4b000478ba57207d32955a001ca5adc62a0baf79b742792f023b33e11a6c86",
-    "operation": "unchanged copy"
+    "sha256": "8873eca48228862df914e593d7fa43854cbc8933e37b35cbccf1007b25d28880",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E0/cold/circle_q16K3_factor0.5_r2.json",
     "source_name": "circle_q16K3_factor0.5_r2.json",
     "source_sha256": "250e2ff295494c87d8a785d9471fc2252e6afe3d5f827e3ac83b55ecc0788098",
-    "sha256": "250e2ff295494c87d8a785d9471fc2252e6afe3d5f827e3ac83b55ecc0788098",
-    "operation": "unchanged copy"
+    "sha256": "9883e3a34e7cc9cd6b2e89e88615aa878d1b76793482f5b7b796f7caea53f482",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E0/cold/circle_q16K3_factor1_r0.json",
     "source_name": "circle_q16K3_factor1_r0.json",
     "source_sha256": "9b47b1174c374c8d394f13ec6671b423767c807a13c714999c3f28c3dcfbc976",
-    "sha256": "9b47b1174c374c8d394f13ec6671b423767c807a13c714999c3f28c3dcfbc976",
-    "operation": "unchanged copy"
+    "sha256": "a7b37d4082734106dd4b6316c4f0b26f087800cf291f664a9b4cd3aff7774305",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E0/cold/circle_q16K3_factor1_r1.json",
     "source_name": "circle_q16K3_factor1_r1.json",
     "source_sha256": "4017302570a0a5deea52e3d9ea14daca46699b9a9901ac8a74c7e4f1243a38ec",
-    "sha256": "4017302570a0a5deea52e3d9ea14daca46699b9a9901ac8a74c7e4f1243a38ec",
-    "operation": "unchanged copy"
+    "sha256": "9aae4ca209536e69fcbb33d4a89963c5bb97e264427eac2e725b68e4bb95d754",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E0/cold/circle_q16K3_factor1_r2.json",
     "source_name": "circle_q16K3_factor1_r2.json",
     "source_sha256": "88bb4f946c8ea1b5978c94107c05d392b16772f615e84a5ed7ffcbd9c1fc61ba",
-    "sha256": "88bb4f946c8ea1b5978c94107c05d392b16772f615e84a5ed7ffcbd9c1fc61ba",
-    "operation": "unchanged copy"
+    "sha256": "b6949a50df7c958714ccd90f1d45f1f3961fd1a2b62c43548aa4fa3b5d16a739",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E0/cold/circle_q16K3_factor2_r0.json",
     "source_name": "circle_q16K3_factor2_r0.json",
     "source_sha256": "39d91585a53d9a2b4a9bb90833d81602ac880314efa9468444337d906f188d87",
-    "sha256": "39d91585a53d9a2b4a9bb90833d81602ac880314efa9468444337d906f188d87",
-    "operation": "unchanged copy"
+    "sha256": "f00ce957d58c7c59bb58ca1f53a601fc566f2a27088e159e965277bbdf8401c3",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E0/cold/circle_q16K3_factor2_r1.json",
     "source_name": "circle_q16K3_factor2_r1.json",
     "source_sha256": "150b068ef6850caa1a255d3ee09c38d646a54ee3fb90d7e0aee34b36ea0875b5",
-    "sha256": "150b068ef6850caa1a255d3ee09c38d646a54ee3fb90d7e0aee34b36ea0875b5",
-    "operation": "unchanged copy"
+    "sha256": "8dd7d4919594cce64166d7547235f11295c4d04905c97a5edf5ba7ccbf12330a",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E0/cold/circle_q16K3_factor2_r2.json",
     "source_name": "circle_q16K3_factor2_r2.json",
     "source_sha256": "4614cb0f475395a7197627de6559763c582d314b196513a0ac72b5a697276176",
-    "sha256": "4614cb0f475395a7197627de6559763c582d314b196513a0ac72b5a697276176",
-    "operation": "unchanged copy"
+    "sha256": "ca4600244dfe8128bdee032c7592f7a13136dbc9202660f1290d2453b6c95fec",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E0/cold/triangle_q16K5_factor0.5_r0.json",
     "source_name": "triangle_q16K5_factor0.5_r0.json",
     "source_sha256": "eb476e34a5b5ef50504055f9305b505d6f9305bb8096ec731c754ac0456130c4",
-    "sha256": "eb476e34a5b5ef50504055f9305b505d6f9305bb8096ec731c754ac0456130c4",
-    "operation": "unchanged copy"
+    "sha256": "d4df64fe873751b624c2d42114e9a38e273927187faa99fa9ca5e0b2cb6fdc95",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E0/cold/triangle_q16K5_factor0.5_r1.json",
     "source_name": "triangle_q16K5_factor0.5_r1.json",
     "source_sha256": "c427812383e198157d5f06cfe71f8f834c93790db48f98fb2edb7343d98be836",
-    "sha256": "c427812383e198157d5f06cfe71f8f834c93790db48f98fb2edb7343d98be836",
-    "operation": "unchanged copy"
+    "sha256": "d18ecfb4afce2e68b3141831aee3a539ee1e809f68d92b3535f44b401deee217",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E0/cold/triangle_q16K5_factor0.5_r2.json",
     "source_name": "triangle_q16K5_factor0.5_r2.json",
     "source_sha256": "c324533f44814ef0c25d4cdf387bbcf4f341f99c5cac668f6e84fdd2a3456510",
-    "sha256": "c324533f44814ef0c25d4cdf387bbcf4f341f99c5cac668f6e84fdd2a3456510",
-    "operation": "unchanged copy"
+    "sha256": "6bacc9e2403adbd196874a6e8d5e5cb33a5c5d6e23770bd7dc3c8d687acb95d5",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E0/cold/triangle_q16K5_factor1_r0.json",
     "source_name": "triangle_q16K5_factor1_r0.json",
     "source_sha256": "dcbf18991072ccf395fd89a8b1a49a973facafd5df75b06097df2d6775192e63",
-    "sha256": "dcbf18991072ccf395fd89a8b1a49a973facafd5df75b06097df2d6775192e63",
-    "operation": "unchanged copy"
+    "sha256": "d2fef51bd9ad73dabb845fdc04fffaa02115e496a9bb839709471e293483a2f5",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E0/cold/triangle_q16K5_factor1_r1.json",
     "source_name": "triangle_q16K5_factor1_r1.json",
     "source_sha256": "f78c518a146b85ccdfeed4acc05277d8a5a3e3377e4073f3d23d81320b34d3a5",
-    "sha256": "f78c518a146b85ccdfeed4acc05277d8a5a3e3377e4073f3d23d81320b34d3a5",
-    "operation": "unchanged copy"
+    "sha256": "cfcb3e0b9241e1a594f0c45b75a5ba1c48306a7b4ad98b92013b2d14f5965ded",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E0/cold/triangle_q16K5_factor1_r2.json",
     "source_name": "triangle_q16K5_factor1_r2.json",
     "source_sha256": "c7def1b582d098732d7436e66f31012d2426a0ce60b4bdcde6b685a3243ff81e",
-    "sha256": "c7def1b582d098732d7436e66f31012d2426a0ce60b4bdcde6b685a3243ff81e",
-    "operation": "unchanged copy"
+    "sha256": "bdc300585796cfaa298d1ce77822df7a7dd892f01214dbb8a0cae00c6d800231",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E0/cold/triangle_q16K5_factor2_r0.json",
     "source_name": "triangle_q16K5_factor2_r0.json",
     "source_sha256": "7639a458e69bb96686a811376363ef22ac38ca5923ce5f223a679bf6335c97b9",
-    "sha256": "7639a458e69bb96686a811376363ef22ac38ca5923ce5f223a679bf6335c97b9",
-    "operation": "unchanged copy"
+    "sha256": "be1c307690aee6c58173ac041ee699cf2785e83ec4843cdeb20f202549c01c6d",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E0/cold/triangle_q16K5_factor2_r1.json",
     "source_name": "triangle_q16K5_factor2_r1.json",
     "source_sha256": "51a2bd317feca3b924243728269234aa16fd3e9055f40c0ef6ac4e53ddbe3443",
-    "sha256": "51a2bd317feca3b924243728269234aa16fd3e9055f40c0ef6ac4e53ddbe3443",
-    "operation": "unchanged copy"
+    "sha256": "e967c76b07ae3c12abbe0ac6263e496bf17c05eb10f51de55ca31012c769e120",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E0/cold/triangle_q16K5_factor2_r2.json",
     "source_name": "triangle_q16K5_factor2_r2.json",
     "source_sha256": "08b838f99606ec7f0d06dacbb2592e0b1924994d0d0c0b3eb5d1b02850b374d1",
-    "sha256": "08b838f99606ec7f0d06dacbb2592e0b1924994d0d0c0b3eb5d1b02850b374d1",
-    "operation": "unchanged copy"
+    "sha256": "9ff3f260a265ab70e3e65828403ec3bb60077e4dc740ed8f9c7d64a961703c0e",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E0/scores/E0b_circle_q16K3_factor0.5_heldout.csv",
@@ -2234,316 +2185,316 @@
     "file": "data/published/revision/E1/cold/circle_q16K3_r0.json",
     "source_name": "circle_q16K3_r0.json",
     "source_sha256": "708a0a310fb0b09155f14ff87d4df24ddc46ce4f1b788784850aaa4b5bcb1216",
-    "sha256": "708a0a310fb0b09155f14ff87d4df24ddc46ce4f1b788784850aaa4b5bcb1216",
-    "operation": "unchanged copy"
+    "sha256": "b52c9a7c823780f4e62214a9892e730c7231adaf6aa344604474e37383949554",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/circle_q16K3_r1.json",
     "source_name": "circle_q16K3_r1.json",
     "source_sha256": "5a3cfa83f7ef506b0a0997f69640f4d4cb05cbca62c81c91321453877f103b25",
-    "sha256": "5a3cfa83f7ef506b0a0997f69640f4d4cb05cbca62c81c91321453877f103b25",
-    "operation": "unchanged copy"
+    "sha256": "a056ae89d40ae0cbf1a76e35e3ef2b2a68ec88332dc710007927737d871cbe01",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/circle_q16K3_r2.json",
     "source_name": "circle_q16K3_r2.json",
     "source_sha256": "2be16a31eb9e68c9dc4cd66645f87a5a04da6bfadf5719e6f079e9b45dc6fabc",
-    "sha256": "2be16a31eb9e68c9dc4cd66645f87a5a04da6bfadf5719e6f079e9b45dc6fabc",
-    "operation": "unchanged copy"
+    "sha256": "a3d725c1ad13b25dad583d8c259ed7af35f4eb72fdcea5cd894afd876e49f528",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/circle_q1K3_r0.json",
     "source_name": "circle_q1K3_r0.json",
     "source_sha256": "a286e83f0b45f16bc83affd9887861e208f9786a63e302709f01294f7dc9f146",
-    "sha256": "a286e83f0b45f16bc83affd9887861e208f9786a63e302709f01294f7dc9f146",
-    "operation": "unchanged copy"
+    "sha256": "4010d1054a32022e3e7be7bce6b9c41f171f14040fb109ffbff4ddaf6b74b76e",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/circle_q1K3_r1.json",
     "source_name": "circle_q1K3_r1.json",
     "source_sha256": "e98ea5bd32e455e7bbf2b49b3d35e69312e9348f3d87e2db8d5fe8618d6116a5",
-    "sha256": "e98ea5bd32e455e7bbf2b49b3d35e69312e9348f3d87e2db8d5fe8618d6116a5",
-    "operation": "unchanged copy"
+    "sha256": "b80f382f840e219acacb533df246f7ca0764e9fc2ff42793487b1b0fd0e98d64",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/circle_q1K3_r2.json",
     "source_name": "circle_q1K3_r2.json",
     "source_sha256": "9cdca8ce199fda23a38da54341d86df8716f4e15f6bfcc455632facbe34811b0",
-    "sha256": "9cdca8ce199fda23a38da54341d86df8716f4e15f6bfcc455632facbe34811b0",
-    "operation": "unchanged copy"
+    "sha256": "2cfddf19be8b36d265a4edec5a963269ecb773f51283cbf122ac079e6727b96a",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/circle_q2K3_r0.json",
     "source_name": "circle_q2K3_r0.json",
     "source_sha256": "f3a20923b89fe5d88db703337ec2dcbce1cac8ca11e936fc7302b4b0e553f45b",
-    "sha256": "f3a20923b89fe5d88db703337ec2dcbce1cac8ca11e936fc7302b4b0e553f45b",
-    "operation": "unchanged copy"
+    "sha256": "9a83540906f7971c4b35cf3c1562736be5dd2837e0edaa57009da519cfae089a",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/circle_q2K3_r1.json",
     "source_name": "circle_q2K3_r1.json",
     "source_sha256": "d961ec334e89ff806feded5becf65a383b09fcda51d6c267d5a9e8a2384557de",
-    "sha256": "d961ec334e89ff806feded5becf65a383b09fcda51d6c267d5a9e8a2384557de",
-    "operation": "unchanged copy"
+    "sha256": "be68b2c21d44ccd665ad589a4f413fa5ba868c3360e3b317c37709ad7c2ce543",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/circle_q2K3_r2.json",
     "source_name": "circle_q2K3_r2.json",
     "source_sha256": "af4c79d1dff44e49d765c5adc382e569eba35cf39470d01e0410a79792294eb1",
-    "sha256": "af4c79d1dff44e49d765c5adc382e569eba35cf39470d01e0410a79792294eb1",
-    "operation": "unchanged copy"
+    "sha256": "f040fceb46fefd4a6c5408aee20d7dc2f34ef78a5776799d59674038cd67cfc4",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/circle_q4K3_r0.json",
     "source_name": "circle_q4K3_r0.json",
     "source_sha256": "97fcd5bc628e6e733ad8ec2f64f4e2f5beaf61b02912a5fd5025238e1190d2e5",
-    "sha256": "97fcd5bc628e6e733ad8ec2f64f4e2f5beaf61b02912a5fd5025238e1190d2e5",
-    "operation": "unchanged copy"
+    "sha256": "df18e2cd03dbc4980993acd10eb05cee48ac813024fd294a769a7a50f2fc9218",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/circle_q4K3_r1.json",
     "source_name": "circle_q4K3_r1.json",
     "source_sha256": "41b7c3dc2c82deca52f1e1bfb95c84ee84dd59bae9f0db0da63d7aae2e1de6a2",
-    "sha256": "41b7c3dc2c82deca52f1e1bfb95c84ee84dd59bae9f0db0da63d7aae2e1de6a2",
-    "operation": "unchanged copy"
+    "sha256": "8e02077814b13364bb7bdb64fa3c8b9c5570b3668683806995dcb6efdfd626ba",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/circle_q4K3_r2.json",
     "source_name": "circle_q4K3_r2.json",
     "source_sha256": "bb83fd4ee089c332ec64fb721b079bc4ccb87d8403bc617ac44750cef4a85a55",
-    "sha256": "bb83fd4ee089c332ec64fb721b079bc4ccb87d8403bc617ac44750cef4a85a55",
-    "operation": "unchanged copy"
+    "sha256": "f0f3e8253aca4f8507fd2127620a84e953dfe4bf83a143fd4bb5a444698a3c62",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/circle_q8K3_r0.json",
     "source_name": "circle_q8K3_r0.json",
     "source_sha256": "84db73f8bdd9a17387b1f0263dac4586da657c8db919c5ee99e4ea7f7d6f6e28",
-    "sha256": "84db73f8bdd9a17387b1f0263dac4586da657c8db919c5ee99e4ea7f7d6f6e28",
-    "operation": "unchanged copy"
+    "sha256": "108c2bc654c64aedaa3507f458dfbd936d17d9389052d8b2e0b2db9fbcd5e2e1",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/circle_q8K3_r1.json",
     "source_name": "circle_q8K3_r1.json",
     "source_sha256": "d9daf59f30900ef525cea77a565780fbb209afab10b82a5bd4a25d28b2ff1a2a",
-    "sha256": "d9daf59f30900ef525cea77a565780fbb209afab10b82a5bd4a25d28b2ff1a2a",
-    "operation": "unchanged copy"
+    "sha256": "4c5b5062330906998d3db4b185f8d62834a79debbef0980aabfe023f1f091864",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/circle_q8K3_r2.json",
     "source_name": "circle_q8K3_r2.json",
     "source_sha256": "1184fd1cc828e5b09962e4bf6bafce3aa3183ad483cea50ac6b9cad54dce3321",
-    "sha256": "1184fd1cc828e5b09962e4bf6bafce3aa3183ad483cea50ac6b9cad54dce3321",
-    "operation": "unchanged copy"
+    "sha256": "c943b3c2ec32b1e338aaef270c2c16b8260401c5022918adc9c31a4dca4f991c",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/square_q16K3_r0.json",
     "source_name": "square_q16K3_r0.json",
     "source_sha256": "71c26e431b587722b6e34217a8644c36c5f8c11af7cc3c6ab419754bd37c1764",
-    "sha256": "71c26e431b587722b6e34217a8644c36c5f8c11af7cc3c6ab419754bd37c1764",
-    "operation": "unchanged copy"
+    "sha256": "eb923ff9ffce4a7d9a2437d3fdbaa215f2f98e9a033959b67d855fda82f9a556",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/square_q16K3_r1.json",
     "source_name": "square_q16K3_r1.json",
     "source_sha256": "cabac7e0279ae40ca8df9c60a10aa989de2c88944dc6752ccadc6f0ca59f2b30",
-    "sha256": "cabac7e0279ae40ca8df9c60a10aa989de2c88944dc6752ccadc6f0ca59f2b30",
-    "operation": "unchanged copy"
+    "sha256": "7d3584c10b55eaa32ed0492792e4fe0c0a46ca7f196ccdee8d1a65bf9f811f9c",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/square_q16K3_r2.json",
     "source_name": "square_q16K3_r2.json",
     "source_sha256": "b89dd67d1e3d0c18d6bf01578156735731c428e2b171fb7e01d0c7bdc923d95f",
-    "sha256": "b89dd67d1e3d0c18d6bf01578156735731c428e2b171fb7e01d0c7bdc923d95f",
-    "operation": "unchanged copy"
+    "sha256": "ff11d413c12454443f62da06adb03a3322223d96deb9749e667d62f9acd6fe0a",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/square_q1K3_r0.json",
     "source_name": "square_q1K3_r0.json",
     "source_sha256": "59a0f0afaa8c0cc57d6b61f988e322d66aae026ef6af4a4b1c76cfad9a51c612",
-    "sha256": "59a0f0afaa8c0cc57d6b61f988e322d66aae026ef6af4a4b1c76cfad9a51c612",
-    "operation": "unchanged copy"
+    "sha256": "e9bec31147423d2a3e8669b2c067aa6abf1a56c41e3df1f819a3543ad88447b9",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/square_q1K3_r1.json",
     "source_name": "square_q1K3_r1.json",
     "source_sha256": "7a7a68f3e22101945f341d89f908c2cad1bf208f88e7f262ff2f0944834b1c68",
-    "sha256": "7a7a68f3e22101945f341d89f908c2cad1bf208f88e7f262ff2f0944834b1c68",
-    "operation": "unchanged copy"
+    "sha256": "2a9b55c9ab6f08f092c146ccf716e010bb8c8248add259efc8cd9bc1fe007b27",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/square_q1K3_r2.json",
     "source_name": "square_q1K3_r2.json",
     "source_sha256": "91e452bcd8baada3fe8006df6ea3b2dc58a3262f0b4113c118f40f23c04e4d43",
-    "sha256": "91e452bcd8baada3fe8006df6ea3b2dc58a3262f0b4113c118f40f23c04e4d43",
-    "operation": "unchanged copy"
+    "sha256": "2434a474f90444bcb97dd3138e87dd11b8c0c7ac27d435baf21d35c9dda7a00f",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/square_q2K3_r0.json",
     "source_name": "square_q2K3_r0.json",
     "source_sha256": "8af1aee7e24c87e6a2c852c78ec138063e44849908e89bc62e5ef1fe394125fd",
-    "sha256": "8af1aee7e24c87e6a2c852c78ec138063e44849908e89bc62e5ef1fe394125fd",
-    "operation": "unchanged copy"
+    "sha256": "fd9b643aa173923087d849bc16d263bafd3defb3b8201272e6eee2c022878d8e",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/square_q2K3_r1.json",
     "source_name": "square_q2K3_r1.json",
     "source_sha256": "46c02b532fe16e8ba3f18d8e702c45ed5eac27570fe845e684a33e8fd6aa134b",
-    "sha256": "46c02b532fe16e8ba3f18d8e702c45ed5eac27570fe845e684a33e8fd6aa134b",
-    "operation": "unchanged copy"
+    "sha256": "3e909568b0ae7feafa4c50c50776864b52ff1c1760c61c828c607b0f9c22f0a6",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/square_q2K3_r2.json",
     "source_name": "square_q2K3_r2.json",
     "source_sha256": "7227fb882dccb5241cf5195961c791cbb7958b6c96717ee0f2cd548412a152f9",
-    "sha256": "7227fb882dccb5241cf5195961c791cbb7958b6c96717ee0f2cd548412a152f9",
-    "operation": "unchanged copy"
+    "sha256": "303e9c76e471d4af88515b8350b4462586582095f319bd3f2738846db093da94",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/square_q4K3_r0.json",
     "source_name": "square_q4K3_r0.json",
     "source_sha256": "78eade422bf1fabe4ae446afdab1a7d6bb60c3314b9fb018358c2d7532c2bf16",
-    "sha256": "78eade422bf1fabe4ae446afdab1a7d6bb60c3314b9fb018358c2d7532c2bf16",
-    "operation": "unchanged copy"
+    "sha256": "eeba382e76edb5f369da9c0bca27e5a64c1679ad196da729f095335515f7035c",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/square_q4K3_r1.json",
     "source_name": "square_q4K3_r1.json",
     "source_sha256": "bafb3fad201e13f95abd8fbd1bf56e255434c64fe97c81332bd3fb22360e50cf",
-    "sha256": "bafb3fad201e13f95abd8fbd1bf56e255434c64fe97c81332bd3fb22360e50cf",
-    "operation": "unchanged copy"
+    "sha256": "0ab1b8cf434e0a473959db642c0af022e0a22bcdc1483318ed6e4cfbb8f52aae",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/square_q4K3_r2.json",
     "source_name": "square_q4K3_r2.json",
     "source_sha256": "60ba512a9acd97b24a726c01e6d517efa4bb00a9db23863878d84947177c4df5",
-    "sha256": "60ba512a9acd97b24a726c01e6d517efa4bb00a9db23863878d84947177c4df5",
-    "operation": "unchanged copy"
+    "sha256": "7d53bb5b4bad56190afdd06673dcd9a4157ec266ca8f55a778974c948d655aaf",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/square_q8K3_r0.json",
     "source_name": "square_q8K3_r0.json",
     "source_sha256": "5457321c022b4ebcae17206618ba281ef137683272bb5dc98e3c9b406e90f36a",
-    "sha256": "5457321c022b4ebcae17206618ba281ef137683272bb5dc98e3c9b406e90f36a",
-    "operation": "unchanged copy"
+    "sha256": "160cf210baf5a1ad6a53314352537f4259c74b42257e5b9f1d1f3be1bf309d2c",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/square_q8K3_r1.json",
     "source_name": "square_q8K3_r1.json",
     "source_sha256": "c39aab7614b6bb0d5b760cb84079a62c80731a2c95f676d8f59053d46542fa0c",
-    "sha256": "c39aab7614b6bb0d5b760cb84079a62c80731a2c95f676d8f59053d46542fa0c",
-    "operation": "unchanged copy"
+    "sha256": "cca483f98b005c8735620f998c3f08d2459d0e724b67fdd1019b5475b2df9d16",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/square_q8K3_r2.json",
     "source_name": "square_q8K3_r2.json",
     "source_sha256": "57cfcff3d55ab0ca90f486fb64fe9bf7a65415f79d7c6ced4ed88543f8378f0e",
-    "sha256": "57cfcff3d55ab0ca90f486fb64fe9bf7a65415f79d7c6ced4ed88543f8378f0e",
-    "operation": "unchanged copy"
+    "sha256": "8037fcfe0a840ecb89d2a90abc6791942d554627946c5c206eb28c9cab0fa151",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/triangle_q16K5_r0.json",
     "source_name": "triangle_q16K5_r0.json",
     "source_sha256": "580acc0fff3412095cdea7a56586c4ed32739ebf6f9fc5e130e46c1c188111ca",
-    "sha256": "580acc0fff3412095cdea7a56586c4ed32739ebf6f9fc5e130e46c1c188111ca",
-    "operation": "unchanged copy"
+    "sha256": "5d489f0aaf41a5506960099ebb26916b16820e8cf88de4ce2d537cb2a329b991",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/triangle_q16K5_r1.json",
     "source_name": "triangle_q16K5_r1.json",
     "source_sha256": "ff93bdc03c6b9f566d347f6a1059dfcde65ae8254ffd30d3ec8553a672890bf2",
-    "sha256": "ff93bdc03c6b9f566d347f6a1059dfcde65ae8254ffd30d3ec8553a672890bf2",
-    "operation": "unchanged copy"
+    "sha256": "243461b12e83fe2bc81fbbe59fa91ca26fa2e803b70ba6b24b7941dda1304ef5",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/triangle_q16K5_r2.json",
     "source_name": "triangle_q16K5_r2.json",
     "source_sha256": "7bfb00fee52a7967694876c75575f82f661beb6cae0db8c84e7e7974957c52cb",
-    "sha256": "7bfb00fee52a7967694876c75575f82f661beb6cae0db8c84e7e7974957c52cb",
-    "operation": "unchanged copy"
+    "sha256": "4a04a3178311c644ea1eb32a845d8723a563279c2e4d2ee63a8d67956d1e4bb2",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/triangle_q1K5_r0.json",
     "source_name": "triangle_q1K5_r0.json",
     "source_sha256": "211622fcabd924ad85fec81fd07e6600baff10612c28a41d2927955e762d0f9c",
-    "sha256": "211622fcabd924ad85fec81fd07e6600baff10612c28a41d2927955e762d0f9c",
-    "operation": "unchanged copy"
+    "sha256": "7215416495f1001c1f4867ec6ea6239eb07acf482d9708ff3827f07cf866b826",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/triangle_q1K5_r1.json",
     "source_name": "triangle_q1K5_r1.json",
     "source_sha256": "f8514be484a2210bf7737e89dfb6e147d2d8d1e7cc3085e94b23c40d721dd3f5",
-    "sha256": "f8514be484a2210bf7737e89dfb6e147d2d8d1e7cc3085e94b23c40d721dd3f5",
-    "operation": "unchanged copy"
+    "sha256": "34444656e95148e8e43881555458c856243955c92d4073f929db0be009e1c953",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/triangle_q1K5_r2.json",
     "source_name": "triangle_q1K5_r2.json",
     "source_sha256": "356bde237280a0193845df7a5e3807afe9fd80c57fd6c89906415583cc6c074d",
-    "sha256": "356bde237280a0193845df7a5e3807afe9fd80c57fd6c89906415583cc6c074d",
-    "operation": "unchanged copy"
+    "sha256": "62e3ba78761e955c4b128ec8d5189567eb272e8a4e2c61122b1169f7468a5913",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/triangle_q2K5_r0.json",
     "source_name": "triangle_q2K5_r0.json",
     "source_sha256": "a08f69e660c4c6b81519042fd20c4732bfa222b70c67ba0e31e5c7b4945f8bd1",
-    "sha256": "a08f69e660c4c6b81519042fd20c4732bfa222b70c67ba0e31e5c7b4945f8bd1",
-    "operation": "unchanged copy"
+    "sha256": "9287e75c383219097698637e0d0895ef507fdde7fe5574e304428d66985cf1b8",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/triangle_q2K5_r1.json",
     "source_name": "triangle_q2K5_r1.json",
     "source_sha256": "c3598f0df47f0d0f9560c9119871e779273367869706da8670670a067760c717",
-    "sha256": "c3598f0df47f0d0f9560c9119871e779273367869706da8670670a067760c717",
-    "operation": "unchanged copy"
+    "sha256": "7a48b83521519101582cb97b5a115ef1c183424fb6f026b426c730832152d257",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/triangle_q2K5_r2.json",
     "source_name": "triangle_q2K5_r2.json",
     "source_sha256": "35f0610b9c115dad8271cec2afad80ce203b2dd19aab1abf4a8b4eb5f29b63ae",
-    "sha256": "35f0610b9c115dad8271cec2afad80ce203b2dd19aab1abf4a8b4eb5f29b63ae",
-    "operation": "unchanged copy"
+    "sha256": "1c146ceca1cc6244bf073d1d3558dfe3eb358ade8ae069e0f208e323584c6f1c",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/triangle_q4K5_r0.json",
     "source_name": "triangle_q4K5_r0.json",
     "source_sha256": "e400d24e513c7c1e935c52d7f2ab6562cdf1e3da23e126545ebff2c5361f6bd8",
-    "sha256": "e400d24e513c7c1e935c52d7f2ab6562cdf1e3da23e126545ebff2c5361f6bd8",
-    "operation": "unchanged copy"
+    "sha256": "eccaaf71fcd81b2922e95152447302eb401006adbd11cdfb2ab589767058a037",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/triangle_q4K5_r1.json",
     "source_name": "triangle_q4K5_r1.json",
     "source_sha256": "f7e1e6b727bb4f5cc0575b99466a7c3f5fc4dca19e88797621fb3d37f3cfb391",
-    "sha256": "f7e1e6b727bb4f5cc0575b99466a7c3f5fc4dca19e88797621fb3d37f3cfb391",
-    "operation": "unchanged copy"
+    "sha256": "6b9c84297497fa1d970f496e79c5907490c52e2216360fb87fe2a75a2d9dc199",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/triangle_q4K5_r2.json",
     "source_name": "triangle_q4K5_r2.json",
     "source_sha256": "5324e81a6e627ac90454ecd483b3f07c96b3294a36c3002d72cb52564be0e16b",
-    "sha256": "5324e81a6e627ac90454ecd483b3f07c96b3294a36c3002d72cb52564be0e16b",
-    "operation": "unchanged copy"
+    "sha256": "1e2a34e1d069441a5d4f0c3e03def2e7b3342debc94417066cb1fc2ac68ecf4d",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/triangle_q8K5_r0.json",
     "source_name": "triangle_q8K5_r0.json",
     "source_sha256": "c77ee10b24355eab31c4ae1c78007f59e13b9386beac85ed844790f722253189",
-    "sha256": "c77ee10b24355eab31c4ae1c78007f59e13b9386beac85ed844790f722253189",
-    "operation": "unchanged copy"
+    "sha256": "0fb12af3b585953bead9366b739215c3a676dea681b039aa9dd1edc31262bd29",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/triangle_q8K5_r1.json",
     "source_name": "triangle_q8K5_r1.json",
     "source_sha256": "9e1ace19a0d43ec5c673039a04adf54726eb62cbeb430077a9dafbff6147e6ae",
-    "sha256": "9e1ace19a0d43ec5c673039a04adf54726eb62cbeb430077a9dafbff6147e6ae",
-    "operation": "unchanged copy"
+    "sha256": "7af401dd3e427cb6f8c30b4cc31e55834d3c0b18cdbc3840d36d1d98053e1264",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/cold/triangle_q8K5_r2.json",
     "source_name": "triangle_q8K5_r2.json",
     "source_sha256": "57126699c18035396d4e1e4fb371d6ad59648821b1c36d2534084cb40dc6a174",
-    "sha256": "57126699c18035396d4e1e4fb371d6ad59648821b1c36d2534084cb40dc6a174",
-    "operation": "unchanged copy"
+    "sha256": "4122a8646614a8d17883aea97404155772707992c8c79a171602cec56ee17cdd",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E1/scores/E1a_circle_q16K3_M128_n1000.json",
@@ -2682,64 +2633,64 @@
     "file": "data/published/revision/E2/cold/circle_r0.json",
     "source_name": "circle_r0.json",
     "source_sha256": "172005757f254215ec47449e94fb67412608960c4664fd1decaa75e752e62b94",
-    "sha256": "172005757f254215ec47449e94fb67412608960c4664fd1decaa75e752e62b94",
-    "operation": "unchanged copy"
+    "sha256": "c6dd52b432200301e2b96a4cbf355d2137dcd1af579fcd557592b882ca3aff81",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E2/cold/circle_r1.json",
     "source_name": "circle_r1.json",
     "source_sha256": "42fe6a8f08cd4dd05855ee062959864df319a96ab647b12810a5461169b4f181",
-    "sha256": "42fe6a8f08cd4dd05855ee062959864df319a96ab647b12810a5461169b4f181",
-    "operation": "unchanged copy"
+    "sha256": "b1963947e2cf8baa33cd5992e60f5a5b4c107b3d1622a907df31d2aefe9ed8de",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E2/cold/circle_r2.json",
     "source_name": "circle_r2.json",
     "source_sha256": "50323fef6c725802317ecc67bcbe937221bb3fa3c213b9723317e1fea6d1086e",
-    "sha256": "50323fef6c725802317ecc67bcbe937221bb3fa3c213b9723317e1fea6d1086e",
-    "operation": "unchanged copy"
+    "sha256": "50cbcc9a995cf638491de6512ce35baece8b2c2267cd9d0d9d47f750d82ecb34",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E2/cold/square_r0.json",
     "source_name": "square_r0.json",
     "source_sha256": "13d8906929849b7242efbc1f593f4fc61db405d09b5f1c958733ea181fb3587f",
-    "sha256": "13d8906929849b7242efbc1f593f4fc61db405d09b5f1c958733ea181fb3587f",
-    "operation": "unchanged copy"
+    "sha256": "6f253be81cd34511b6e78a742fa37a1e9f04184e5b177e3e8d09298c6c4dbc70",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E2/cold/square_r1.json",
     "source_name": "square_r1.json",
     "source_sha256": "1e33b891aec299381819f0640b8fd740920cb50cb675893fba482391514dac3a",
-    "sha256": "1e33b891aec299381819f0640b8fd740920cb50cb675893fba482391514dac3a",
-    "operation": "unchanged copy"
+    "sha256": "d65ca775763c1686a64a51b88d7ac644b596ddc16f246142f85174f9cdc112e1",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E2/cold/square_r2.json",
     "source_name": "square_r2.json",
     "source_sha256": "04ad0b6d921f74b499e1d9dd544db6fa59b7aef5aa9af20974dd1daaf8de7c65",
-    "sha256": "04ad0b6d921f74b499e1d9dd544db6fa59b7aef5aa9af20974dd1daaf8de7c65",
-    "operation": "unchanged copy"
+    "sha256": "2140abc4bbed20b1e47180d874beb5de391d06958cef508605475775b0970532",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E2/cold/triangle_r0.json",
     "source_name": "triangle_r0.json",
     "source_sha256": "ee335caeb2710d3c295a6c56ac3be9f0599d8115cba1ca94bbeea013c40fdeaa",
-    "sha256": "ee335caeb2710d3c295a6c56ac3be9f0599d8115cba1ca94bbeea013c40fdeaa",
-    "operation": "unchanged copy"
+    "sha256": "8bc5243d5bf6299f38b6147550da60abb95106fb33a1900e19ce5f6ff1dfb54d",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E2/cold/triangle_r1.json",
     "source_name": "triangle_r1.json",
     "source_sha256": "4536d00874afa873c4b129a1a171bdcf7e6d5ae675ef13a0c0c929698f566a0e",
-    "sha256": "4536d00874afa873c4b129a1a171bdcf7e6d5ae675ef13a0c0c929698f566a0e",
-    "operation": "unchanged copy"
+    "sha256": "eadb07e0b7764cdfb01f614e73da6544bdcc24b0fc478d20769bb8a578aa6377",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E2/cold/triangle_r2.json",
     "source_name": "triangle_r2.json",
     "source_sha256": "b44f9182067c043ba879d35c13358b2a0c729b63d5dc847d6452de7ee82fd2cc",
-    "sha256": "b44f9182067c043ba879d35c13358b2a0c729b63d5dc847d6452de7ee82fd2cc",
-    "operation": "unchanged copy"
+    "sha256": "0324cf306af825ba3e811ef9524bedc57a25a53311a4f6ca26b8d42e56016069",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/revision/E4/cold/dirichlet_100x100x50_r0.json",
@@ -2892,8 +2843,8 @@
     "file": "data/published/cp3/wp2c.csv",
     "source_name": "wp2c.csv",
     "source_sha256": "07b808149d2eade85240d786599d3d2491b6656fda9574ce5dfbdba2a68bf396",
-    "sha256": "07b808149d2eade85240d786599d3d2491b6656fda9574ce5dfbdba2a68bf396",
-    "operation": "unchanged copy"
+    "sha256": "fee021e4e81be1ffc20e4de89c43243d620ce296050b820b45d98b17fb1bf598",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/cp3/wp2c_backend_pairs.csv",
@@ -3193,8 +3144,8 @@
     "file": "data/published/cp4/wp1b_timings.csv",
     "source_name": "wp1b_timings.csv",
     "source_sha256": "f698a120d005c425fef2a64e4afafa0e4192d0dfd9eb078cb7af2a00bda5d3ca",
-    "sha256": "b8332ed24d3d5e5d3536ad731112131532858bc25240d35b528c5a0799c34c54",
-    "operation": "updated for the current manuscript"
+    "sha256": "487fbacead0901041066161657a6c976d3aceeb00a551df37b4a4a8e03877d9d",
+    "operation": "updated for the current manuscript; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/cp5/e3_sun_bands.csv",
@@ -3207,15 +3158,15 @@
     "file": "data/published/cp5/e3_sun_distributed.csv",
     "source_name": "e3_sun_distributed.csv",
     "source_sha256": "fea265ce42b673074d30f7f0f4e8cd101541d9b64fcb96eba4d31cdc9cf874a3",
-    "sha256": "fea265ce42b673074d30f7f0f4e8cd101541d9b64fcb96eba4d31cdc9cf874a3",
-    "operation": "unchanged copy"
+    "sha256": "4614140fc7d4555662deb6ec39fc63bde6aa249a470c89fafe0a8d5ad99642e1",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/cp5/e3_sun_pointload.csv",
     "source_name": "e3_sun_pointload.csv",
     "source_sha256": "1ea7fb6ebf154be566bb05c0cacf65a304c90ba8ea33ea14e0bdbc31995ab019",
-    "sha256": "1ea7fb6ebf154be566bb05c0cacf65a304c90ba8ea33ea14e0bdbc31995ab019",
-    "operation": "unchanged copy"
+    "sha256": "9f7591d1444cdabaa7f7effa9c77c884eee7cd88a81cde676bc5643e48ac1853",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/cp5/e3_sun_point_summary_EN.csv",
@@ -3228,29 +3179,29 @@
     "file": "data/published/cp5/e3_sun_timings.csv",
     "source_name": "e3_sun_timings.csv",
     "source_sha256": "a742a6e94539a312c25cad79e9201f49034a0a9014f82f0202952376b5578e10",
-    "sha256": "a742a6e94539a312c25cad79e9201f49034a0a9014f82f0202952376b5578e10",
-    "operation": "unchanged copy"
+    "sha256": "1fe021443d2254db5aaae4eda341bbd1807ec536ba4e2d91c11c468a8bd6fc4f",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/cp5/wp1b_bands_theta.csv",
     "source_name": "wp1b_bands_theta.csv",
     "source_sha256": "995099ae8f9405a365c84ee066b49b0ccc4a26555c33969c350e074f39e2081a",
-    "sha256": "d7cfc6b75bf3377099fa45336da9982e1054c618e25ee8ca03cd6940b0d847a3",
-    "operation": "updated for the current manuscript"
+    "sha256": "10e0f09dfcf3c627dd280dde247b6249cc294c518a8e18a7ef2f3acef36546c0",
+    "operation": "updated for the current manuscript; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/cp5/wp1b_corner_sources_theta.csv",
     "source_name": "wp1b_corner_sources_theta.csv",
     "source_sha256": "1ac1bfd706d696c39ce2880583b9ac4f79fe1427968eb9576711d0d66bb6deb9",
-    "sha256": "89dd86df0e14bc0ea7f4670fc9eb4830cdc3de8d30d4484be069f76f042730e0",
-    "operation": "updated for the current manuscript"
+    "sha256": "6d2f7fd32667d27488aa061d5a2c8f9d1e1d869e37207ed3ab5634e69e4bdfcd",
+    "operation": "updated for the current manuscript; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/cp5/wp1b_pointload_L_theta.csv",
     "source_name": "wp1b_pointload_L_theta.csv",
     "source_sha256": "a991f3e7a474e89be3a3b59371577947704fdd25fed340ca5d1ba1fcfaed3815",
-    "sha256": "a991f3e7a474e89be3a3b59371577947704fdd25fed340ca5d1ba1fcfaed3815",
-    "operation": "unchanged copy"
+    "sha256": "6d7f38e40e6d0bad38a910314fd96e359c4bcdd33d3e123d47425b9295168abd",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/cp6/e2_kgnetv_jcp_loads.csv",
@@ -6336,15 +6287,15 @@
     "file": "data/published/fixed/point128_square.csv",
     "source_name": "point128_square.csv",
     "source_sha256": "9b002291e2b97cf867b87b9a7c217140b2c61bacd4b6fd2ec6296d9084fecf5c",
-    "sha256": "9b002291e2b97cf867b87b9a7c217140b2c61bacd4b6fd2ec6296d9084fecf5c",
-    "operation": "unchanged copy"
+    "sha256": "a086cc2eef1228e6d4f9aa3ff80fe88d76cc5c59600906c88cbb6cef6d1cf7ad",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/fixed/point128_triangle.csv",
     "source_name": "point128_triangle.csv",
     "source_sha256": "26cfddc7e79ff79fa0a466f66d2ebacd0337e6269b70b2947fefeb14dddb0b79",
-    "sha256": "26cfddc7e79ff79fa0a466f66d2ebacd0337e6269b70b2947fefeb14dddb0b79",
-    "operation": "unchanged copy"
+    "sha256": "23d4148df0029d4fb8b3fda82ebda928b8b7cd41da6262cbcdd0bef2303273c1",
+    "operation": "unchanged copy; public-release naming or path metadata updated"
   },
   {
     "file": "data/published/fixed/recorded_tables/cell13_000.csv",

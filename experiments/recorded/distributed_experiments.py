@@ -21,16 +21,16 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 import torch
-import paper1_checkpoint2 as cp
+import constant_experiments as cp
 
 ROOT = Path(__file__).resolve().parent
-CP2 = ROOT / "paper1_checkpoint2_results" / "run_20261002"
-PACKAGE = ROOT / "paper1_data_20261003"
-REQUIREMENTS = Path("D:/博士/research/Article/Lattice Green's NN/Drafts/2026-10-02/paper1/checkpoint3_for_zexuan/checkpoint3_for_zexuan")
-PROTOCOL = "review-v5-paper1-20261005"
+CP2 = ROOT / "constant_experiments_results" / "run_20261002"
+PACKAGE = ROOT / "kgnet_data_20261003"
+REQUIREMENTS = ROOT / "inputs" / "protocol"
+PROTOCOL = "review-v5-kgnet-20261005"
 MERGED = "all-images-merged-v1"
 PARITY = "four-parity-CP1"
-LATEST = ROOT / "paper1_checkpoint3_latest.json"
+LATEST = ROOT / "distributed_experiments_latest.json"
 
 
 def dump(path, value):
@@ -50,11 +50,11 @@ def label(spec):
 
 
 def code(directory):
-    return Path(directory) / "paper1_checkpoint3.py"
+    return Path(directory) / "distributed_experiments.py"
 
 
 def new_run(directory=None):
-    directory = Path(directory or ROOT / "paper1_checkpoint3_results" / datetime.now().strftime("%Y%m%d_%H%M%S")).resolve()
+    directory = Path(directory or ROOT / "distributed_experiments_results" / datetime.now().strftime("%Y%m%d_%H%M%S")).resolve()
     directory.mkdir(parents=True, exist_ok=True)
     if (directory / "config.json").exists():
         return directory
@@ -75,9 +75,9 @@ def new_run(directory=None):
     shutil.copy2(CP2 / "wp2b.csv", directory / "inputs/accepted/wp2b.csv")
     shutil.copy2(CP2 / "runtime_cells.json", directory / "runtime_cells.json")
     shutil.copy2(CP2 / "four_parity_oracle/runtime_cells.json", directory / "four_parity_oracle/runtime_cells.json")
-    for name in ("paper1_checkpoint2.py", "paper1_checkpoint3.py", "geofno_official.py"):
+    for name in ("constant_experiments.py", "distributed_experiments.py", "geofno_official.py"):
         shutil.copy2(ROOT / name, directory / name)
-    shutil.copy2(ROOT / "plot_paper1_checkpoint3.py", directory / "plot_paper1_checkpoint3.py")
+    shutil.copy2(ROOT / "plot_distributed_experiments.py", directory / "plot_distributed_experiments.py")
     provenance = []
     for path in (CP2 / "models").glob("*_q*_K*.pt"):
         target = directory / "models" / path.name
@@ -473,7 +473,7 @@ def run(directory):
         delivery(directory)
     if failures:
         pd.DataFrame(failures).to_csv(directory / "failures.csv", index=False)
-    subprocess.run([sys.executable, str(directory / "plot_paper1_checkpoint3.py"), str(directory)], check=True)
+    subprocess.run([sys.executable, str(directory / "plot_distributed_experiments.py"), str(directory)], check=True)
     n, p = assemble(directory)
     delivery(directory, complete=True)
     dump(directory / "progress.json", dict(status="numerical_complete" if (n, p) == (28, 18) and not new_failures else "partial_with_failures", wp2c_rows=n, pair_rows=p, failures=len(failures), unresolved_failures=len(new_failures), time=stamp()))

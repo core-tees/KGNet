@@ -337,7 +337,7 @@ def training(args,out):
     out=runtime.prepare(out)
     ns=runtime.recorded(out)
     if args.case=="neural-distributed":
-        import paper1_cp5_neural as N
+        import neural_operators as N
         width,modes={"circle":(32,16),"square":(32,20),"triangle":(32,16)}[args.domain]
         M = args.M or 64
         if args.method=="FNO":
@@ -352,7 +352,7 @@ def training(args,out):
         vendor=ROOT/"external/SgEncd_Green_Function"
         if not vendor.exists():
             raise FileNotFoundError("Run python scripts/fetch_upstream.py --sun first")
-        import paper1_cp5_sun as S
+        import sun_training as S
         S.VENDOR=vendor;S.ORIGINAL=vendor/"Exp_Poisson2D/SgEncd_Green_Poisson2D"
         S.TRAIN_DIR=S.ORIGINAL/"Train_SgEncd_Green_Poisson2D"
         S.SCRIPT=S.TRAIN_DIR/"train_SgEncd_Green_Poisson2D.py"

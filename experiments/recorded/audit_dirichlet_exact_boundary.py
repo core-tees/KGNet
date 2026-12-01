@@ -5,7 +5,7 @@ import json
 import math
 import numpy as np
 import pandas as pd
-from paper1_cp3_dirichlet_diagnosis import exact_green, integrate_exact
+from dirichlet_diagnostics import exact_green, integrate_exact
 
 
 class Circle:

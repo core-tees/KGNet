@@ -126,7 +126,7 @@ def worker(root,name,q,K,repeat,destination,launch_tick):
     trained=ns["train_lgnn_cellwise_gpu"](ns["DOMAINS"][name],q=q,K=K,n_sources=1024,n_boundary=2000,
         seed=ns["SEED"],sources_per_cell=max(16,math.ceil(1024/q**2)),
         val_sources_per_cell=max(4,math.ceil(256/q**2)),rcond=1e-12)
-    import paper1_cp4_kernels as kernels
+    import fft_benchmarks as kernels
     plan=kernels.cached_fft_plan(ns,trained["model"],trained["model"].domain,128,sample_limit=8)
     torch.cuda.synchronize();A=time.perf_counter()-begin
     peak=torch.cuda.max_memory_allocated()

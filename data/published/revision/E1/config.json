@@ -1,7 +1,7 @@
 {
-  "protocol": "paper1-revision-E1-20261022-v1",
-  "accepted_snapshot": "C:\\Users\\Zexuan Xu\\Documents\\Codex\\2026-05-25\\files-mentioned-by-the-user-bin\\paper1_checkpoint4_results\\20261006_184904",
-  "accepted_E0": "C:\\Users\\Zexuan Xu\\Documents\\Codex\\2026-05-25\\files-mentioned-by-the-user-bin\\paper1_revision_20261021\\results\\20261021_224138",
+  "protocol": "kgnet-revision-E1-20261022-v1",
+  "accepted_snapshot": "Original run archive: 20261006_184904",
+  "accepted_E0": "Original run archive: 20261021_224138",
   "main_specs": [
     [
       "circle",

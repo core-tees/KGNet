@@ -5,7 +5,7 @@ arm, or a two-cell arm at acute corners, to the physical Dirichlet boundary.
 """
 import numpy as np
 from scipy.sparse import coo_matrix
-import paper1_cp3_sw_point as sw
+import shortley_weller_point as sw
 
 
 def interpolation_plan(system, targets):

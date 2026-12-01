@@ -1,4 +1,4 @@
-"""Cell-centre targets for the constant-coefficient Paper 1 neural baselines."""
+"""Cell-centre targets for the constant-coefficient KGNet neural baselines."""
 import hashlib
 import json
 import time
@@ -27,7 +27,7 @@ def _targets(data, train, val, description, start):
 
 def distributed(path, ns, name, M, repeat=0):
     """Original source family and splits, with exact manufactured targets."""
-    from paper1_checkpoint4 import load_fields
+    from benchmark_experiments import load_fields
 
     domain = ns['DOMAINS'][name]
     record = ROOT / 'data/frozen/training_parameters' / f'neural_{name}_M{M}_training_loads.json'
@@ -59,9 +59,9 @@ def distributed(path, ns, name, M, repeat=0):
 
 def point(path, ns, name):
     """Original source coordinates and Gaussian encoding, with analytic correctors."""
-    from paper1_cp3_point_geofno import encode_source
-    from paper1_cp3_point_addendum import geometry
-    from paper1_cp3_sw_point import grid
+    from geofno_point import encode_source
+    from point_experiments import geometry
+    from shortley_weller_point import grid
 
     start = time.perf_counter()
     points, mask, _ = grid(geometry(ns, name), 64)
